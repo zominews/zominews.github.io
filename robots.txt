@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zominews.github.io/sitemap.xml
