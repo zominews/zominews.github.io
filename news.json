@@ -1,6 +1,180 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "label": "18 December 2026",
+      "items": [
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Rakhine State / Paletwa, Chin State",
+          "title": "Arakan Army in galvan khah ding a nial hi",
+          "text": "Rakhine State ah Arakan Army (AA) in SAC makai Min Aung Hlaing in galvan khah ding a ngenna nial hi. Mipi te a kithahna a tawp masiah galmuanna thu kikum thei lo ding hi ci-in AA thugen mi in gen hi. AA in Rakhine khuapi 14 leh Chin State Paletwa uk hi ci-in thuthang te in gen uh a, ahi zongin kidona om lai a, mun pawlkhat kua in uk cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "m.CDM Domestic News",
+              "url": "https://moemaka.net/eng/2026/12/december-17-2026-m-cdm-domestic-news/"
+            },
+            {
+              "name": "RTI Talk",
+              "url": "https://www.rtitalk.tw/en/posts/2017"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Crimea / Ukraine",
+          "title": "Ukraine in Crimea lei (bridge) ka hi ci-in Russia ukpi in gen hi",
+          "text": "Friday ni-in Ukraine in Crimea a pai lei lianpi ka hi ci-in Russia in a koih Crimea ukpi in gen a, lei tungah mawtaw pai kham hi. Lei bangzah si hiam cih kician lo lai hi. December 24 pan January 8 dongin Christmas leh kum thak dingin ni nih sung kidona tawpna thum om ding gelna om hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Sweden",
+          "title": "Sweden in Ukraine dingin krona million 534 pia ding hi",
+          "text": "Sweden ukpi in Ukraine dingin a behlap in krona million 534 pia ding thukhen hi. Tua sum sung pan million 516 pen tha (energy) huhna dingin hi a, million 18 pen mipi huhna dingin hi. Hih huhna pen khuahun vot hunah Ukraine in a kisap mahmah hi.",
+          "sources": [
+            {
+              "name": "SVT Text",
+              "url": "https://texttv.nu/107-113"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Kathmandu, Nepal",
+          "title": "Nepal mite in Israel embassy mai ah lungphona bawl uh hi",
+          "text": "Kathmandu ah Nepal mite in Israel embassy mai ah lungphona bawl uh hi. Ni nih ma-in Syria leitaw lamah Israel kahna hangin UN galmuanna nasep Nepal mi 4 si-in mi 11 liam hi. Israel in hih kahna pen a ngim lo hi ci a, a kician in sui ding gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/nepalis-protest-israeli-embassy-against-strike-that-killed-peacekeepers-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Indonesia",
+          "title": "Indonesia in an a thawn a piakna sum kiam sak kik hi",
+          "text": "Indonesia ukpi in sangnaupang leh numei naupai te an a thawn a piakna gelna sum pen dollar billion 1.1 in kiam sak kik hi. Tu kum sung a piak ding sum pen a masa gelna sangin 37.5% kiam zaw hi. Ukpi in gam sum a kisapna a kham nadingin hih bangin bawl hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/emerging/indonesia-cuts-free-meals-budget-by-another-11-billion-ease-fiscal-pressures-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Washington, United States",
+          "title": "Congress in Trump veto nial a, Epstein laibu thukham suak hi",
+          "text": "America Congress in Jeffrey Epstein laibu te khahkhia ding thukham a khamna Trump veto pen nial uh hi. House ah 415-5 in, Senate ah 98-1 in thukim uh a, thukham suak ta hi. Tu-in Epstein a thuak mite leh ukpi te in laibu a kikhahkhia lo leh thukhenna ah a ngen thei ding uh hi.",
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill?cid=external-feeds_iluminar_meta"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/18/epstein-case-us-congress-overrides-trump-veto-imposes-greater-transparency_6806891_4.html"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Havana, Cuba",
+          "title": "Cuba in America tawh a buaina hangin a galdo gelna khauh sak hi",
+          "text": "Cuba in America tawh a buaina a khauh semsemna hangin a galdo gelna te a thak in en a, galkap gelna khauh sak hi ci hi. America vanleng in Cuba kim a enna khang hi ci-in Cuba galkap makai in gen hi. Cuba in a mun thupi te kem a, mipi galdo sinna 1,700 val bawl khin hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/cuba-bolsters-defenses-us-military-surveillance-intensifies-2026-12-17/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Southern Africa",
+          "title": "FAO leh WFP in Africa leitaw lam kial lauhuai hi ci uh hi",
+          "text": "FAO leh WFP in El Niño hangin Southern Africa ah kial lauhuaina khang hi ci-in hilh uh hi. Zimbabwe ah mi million 3, Malawi ah million 2.6 leh Mozambique ah million 1.8 in an kisapna lian ngah thei ding uh hi. Sudan, South Sudan, Somalia, Nigeria leitaw lam leh Yemen zong a lauhuai pen mun te hi lai hi.",
+          "sources": [
+            {
+              "name": "WFP USA / FAO-WFP",
+              "url": "https://wfpusa.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "DR Congo",
+          "title": "WHO makai Tedros in Ebola thu hangin DR Congo pai kik hi",
+          "text": "WHO makai Dr Tedros pen DR Congo ah a thumna veina pai kik hi. December 14 dongin Ebola natna ngah mi 13,346 om a, mi 6,678 si khin hi. Kidona hangin zato mi te in huhna piak haksa a, kha guk sung kidona tawpna om leh natna kham haksa lo zaw ding hi ci-in Tedros in gen hi.",
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Strait of Hormuz, Middle East",
+          "title": "Iran in ni khat sung tanker 8 ka hi ci-in thuthang om hi",
+          "text": "Middle East ah Iran in ni khat sung sathau tanker 8 ka hi ci-in tuipi galmuanna thu thei mite in gen uh hi. Hih pen February kha pan kidona a kipat khit a ni khat sung a tam pen kahna hi. Sathau man pen tu nipi sung 5% kim khang a, Brent sathau barrel khat dollar 89.54 kim pha hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "China",
+          "title": "Huawei in 2027 kumah AI chip million 2 val bawl ding ngim hi",
+          "text": "China company Huawei in 2027 kumah AI chip million 2 val a khak ding ngim hi ci-in thu thei mite in gen uh hi. Hih pen tu kum sangin a nih vei kim hi a, America company Nvidia tawh a kidem nading hi. Ahi zongin memory chip kisapna leh bawlna haksa na hangin a ngimna a pha zo ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Americas",
+          "title": "El Niño khauh a, America gamte ah guah leh tui kisapna om hi",
+          "text": "El Niño pen a khauh semsem a, December 2026 leh January 2027 kikal ah a khauh pen ding hi ci-in khuahun thu thei mite in gen uh hi. Peru leh Ecuador ah guah lian leh tui khangna om a, Central America leh Caribbean ah guah tawmna om hi. Hih khuahun in lo nasep leh cidamna a siasak thei hi.",
+          "sources": [
+            {
+              "name": "ReliefWeb / PAHO",
+              "url": "https://reliefweb.int/report/world/public-health-situation-analysis-el-nino-americas-2026-2027-updated-8-december-2026"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Vancouver, Canada",
+          "title": "Vancouver Whitecaps in MLS Cup a masa pen a ngah ding hanciam hi",
+          "text": "Vancouver Whitecaps in Friday ni-in New England Revolution tawh MLS Cup final kimawl ding hi. Whitecaps in a masa pen cup a ngah ding hanciam a, tu season playoff ah goal 9 khum-in goal 2 bek sang uh hi. New England zong a masa pen cup a ngah ding hanciam mah hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/whitecaps-seek-redemption-they-return-mls-cup-final-search-first-title-2026-12-17/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "label": "17 December 2026",
       "items": [
@@ -347,6 +521,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-17T08:38:33+01:00",
+  "updated": "2026-12-18T08:39:00+01:00",
   "url": "https://zominews.github.io/"
 }
