@@ -1,6 +1,180 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "label": "19 December 2026",
+      "items": [
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat, Chin State",
+          "title": "Mindat ah SAC vanleng in bomb khia hi",
+          "text": "December 17 ni-in Chin State leitaw lam Mindat khuapi leh a kim ah SAC galkapte vanleng nih in bomb khia uh hi ci-in khuamite in gen uh hi. Mindat, Kanpetlet leh Kyindwe lamah kidona khauh a, SAC in galkap tampi, thau lian, vanleng leh drone zang hi. Kanpetlet khuapi kua in uk taktak hiam cih thu pawlkhat kician lo lai hi.",
+          "sources": [
+            {
+              "name": "BNI / Khonumthung News",
+              "url": "https://www.bnionline.net/en/news/myanmar-junta-launches-airstrikes-mindat-amid-heavy-fighting-southern-chin-state"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Black Sea / Romania",
+          "title": "Black Sea ah long kikapna hangin Russia leh Ukraine kilem lo uh hi",
+          "text": "Russia in Ukraine in an puakna tuipi lampi pen galkap van puakna dingin zang hi ci-in mawhmat hi. Ukraine in Russia galkap van puakna bek ka hi ci a, mipi long ka lo hi ci hi. Romania tuipi sungah long nih drone in khak a, long makai khat kimu lo lai hi ci-in Romania in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russia-accuses-ukraine-black-sea-escalation-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Sweden / Brazil",
+          "title": "Brazil in Sweden Gripen vanleng 16 lei beh ding hi",
+          "text": "Sweden company Saab in Brazil tawh Gripen E galdo vanleng 16 a lei beh nading thuciam bawl hi. Hih sumzuakna pen krona billion 22.6 kim pha hi ci-in Saab in gen hi. Sweden dingin hih pen nasep leh sumzuakna thupi khat hi.",
+          "sources": [
+            {
+              "name": "SVT Text",
+              "url": "https://texttv.nu/107-113"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "West Bengal, India",
+          "title": "India meihol khuk puakna ah mi 42 si ta hi",
+          "text": "India West Bengal meihol khuk puakna ah a si mi 42 pha ta a, a nungta lai mi muh ding lametna kiam semsem hi. Huhna mite in gas sia leh a kisia vante lakah pai uh a, mi sawm val kimu lo lai hi. Hih pen 1995 khit a India meihol khuk siatna lian pen a suak thei hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Manila, Philippines",
+          "title": "Sara Duterte in a kiatna sang hi ci hi",
+          "text": "Philippines makai nihna Sara Duterte pen Senate in a sum a kician lo hang ci-in a nasep pan khia a, ukpi nasep a bawl kik thei nawn lo ding hi. Friday ni-in Duterte in hih thukhenna sang hi ci a, lungphona bawl dingin mite sam lo hi ci hi. 2028 kumah makai a suah ding a ngimna bei ta hi.",
+          "sources": [
+            {
+              "name": "CNN / Reuters",
+              "url": "https://www.cnn.com/2026/12/17/asia/philippines-sara-duterte-impeached-intl-hnk?cid=external-feeds_iluminar_meta"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Gaza",
+          "title": "Gaza ah huhna van lutna khamna om lai hi ci-in huhna pawlte in gen uh hi",
+          "text": "Israel ukpi thak om khit nipi khat khit zongin Gaza ah an leh zatui huhna lutna a kikheel lo hi ci-in UN leh huhna pawl guk in gen uh hi. Israel in huhna tampi lut khin a, nuntakna hoih zaw hi ci hi. Khuahun vot leh guah hangin puanbuk sunga om mite dingin lauhuaina om lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Washington, United States / Israel",
+          "title": "America in Israel dingin dollar billion 7 kim galvan pia ding ngim hi",
+          "text": "Trump ukpi in Israel dingin dollar billion 7 kim galvan a piak ding Congress kiangah gen hi ci-in New York Times in gen hi. Tua sungah bomb lian tampi leh vanleng kahna vante kihel hi. Congress makai pawlkhat in hih piakna sang lo uh hi.",
+          "sources": [
+            {
+              "name": "Reuters / New York Times",
+              "url": "https://www.reuters.com/legal/government/trump-administration-moved-send-7-billion-arms-israel-ny-times-reports-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "United States",
+          "title": "America in Somalia galtaite a hawlkhia thei ding lampi bawl hi",
+          "text": "America thugen makai Marco Rubio in Somalia pan galtaite pawlkhat pen gam pan a kihawlkhia thei ding hi ci-in thukhen hi. Green card a ngah nai lo mite a huam hi ci-in ukpi in gen hi. Bangzah mi a huam ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Sudan",
+          "title": "Sudan in 2030 World Cup ah a thawn a lut ding FIFA ngen hi",
+          "text": "Sudan bawlung pawlpi in 2030 World Cup ah a thawn a lut thei nadingin FIFA ngen hi. Gam sung kidona hangin mite tampi thuak a, bawlung in galmuanna leh lametna pia thei ding hi ci uh hi. FIFA in bang ci ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Middle East",
+          "title": "Brent sathau man barrel khat dollar 90 pha ta hi",
+          "text": "Middle East ah tanker kikapna hangin Brent sathau man pen barrel khat dollar 90.02 pha a, tu nipi sung 6.2% kim khang hi. America sathau pen dollar 81.25 hi. Sathau puakna a haksa leh man a khang semsem ding lauhuai hi ci-in sumzuak mite in ngaihsun uh hi.",
+          "sources": [
+            {
+              "name": "TradingView / Reuters",
+              "url": "https://www.tradingview.com/news/seekingalpha:f23e0e6a3094b:0-oil-prices-mixed-friday-after-ending-week-higher-on-middle-east-attacks/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "United States",
+          "title": "Anthropic in Claude AI kemna khauh sak hi",
+          "text": "America company Anthropic in Claude AI pen AI thak bawlna sinna dingin a kizang lo nadingin kemna khauh sak hi ci hi. A hong tung ding Opus model ah pretraining sinna kham ding uh hi. AI company liante in a kidem mite in amau AI a zang lo nadingin hanciam uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "Africa",
+          "title": "WHO in Africa gam 10 ah yellow fever mi 164 om hi ci hi",
+          "text": "WHO in tu kum sung Africa gam 10 ah yellow fever natna a kician mi 164 om a, mi 43 si hi ci hi. Côte d'Ivoire, Burkina Faso leh Ghana ah a tam pen hi. WHO in natna a kizel semsem thei hi ci-in hilh a, zin mite in vaccine a kap ding gen hi.",
+          "sources": [
+            {
+              "name": "WHO via News Unc",
+              "url": "https://www.newsunc.com/health/who-164-confirmed-yellow-fever-cases-43-deaths-in-10-african-countries/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "World",
+          "title": "El Niño pen 2027 kum kipat ah a khauh pen ding hi",
+          "text": "Reuters in 2026 kum khuahun thu a en kikna ah El Niño pen a khauh mahmah a, 2027 kum kipat ah a khauh pen ding hi ci hi. Tui khangna, guah tawmna, a sa mahmahna leh lo siatna om thei hi. Khuahun kikheelna hangin leitung a sa zaw semsem hi ci-in thu thei mite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sustainability/2026-climate-wrap-2026-12-18/"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Vancouver, Canada",
+          "title": "Vancouver Whitecaps in a masa pen MLS Cup ngah hi",
+          "text": "Vancouver Whitecaps in New England Revolution 1-0 in zo a, a masa pen MLS Cup ngah hi. Minute 63-na ah Mathias Laborda in goal khum hi. Mi 54,620 in kimawlna en uh a, Canada dingin 2017 khit a nihna MLS Cup hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/whitecaps-defeat-revolution-capture-first-mls-cup-title-2026-12-19/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "label": "18 December 2026",
       "items": [
@@ -521,6 +695,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-18T08:39:00+01:00",
+  "updated": "2026-12-19T08:38:47+01:00",
   "url": "https://zominews.github.io/"
 }
