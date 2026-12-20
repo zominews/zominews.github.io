@@ -1,6 +1,180 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "label": "20 December 2026",
+      "items": [
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat, Chin State",
+          "title": "Mindat ah SAC vanleng 10 in bomb tampi khia uh hi",
+          "text": "December 19 ni-in Chin State leitaw lam Mindat khuapi nisuahna lam khuate ah SAC vanleng 10 in bomb khia uh hi ci-in khuamite in gen uh hi. Vanleng 9 in bomb 20 val khia uh a, Y-12 vanleng khat zong kihel hi. Kidona om lai a, mipi bangzah liam hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "m.CDM Domestic News",
+              "url": "https://moemaka.net/eng/2026/12/december-20-2026-m-cdm-domestic-news/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Zaporizhzhia, Ukraine",
+          "title": "Russia in Ukraine ah drone 311 khah hi",
+          "text": "Zan lai-in Russia in Ukraine ah drone 311 khah a, Ukraine in 230 a kham thei hi ci hi. Zaporizhzhia ah mi 3 si-in mi 25 liam hi ci-in ukpite in gen uh hi. Mun 12 ah drone tu hi ci uh a, a kician pen thu kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Frontline Compass",
+              "url": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-20/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Innichen, Italy / Sweden",
+          "title": "Sweden mi nih in ski cross ah zo uh hi",
+          "text": "Italy Innichen ah ski cross World Cup kimawlna ah Sweden pan Sandra Näslund leh David Mobärg in numei leh pasal kimawlna zo uh hi. Hih pen Sweden dingin lungdamna lian khat hi. A nih un a masa pen mun ngah uh hi.",
+          "sources": [
+            {
+              "name": "Sweden Herald",
+              "url": "https://swedenherald.com/article/morning-roundup-sunday-20-december"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Japan / China / United States",
+          "title": "America in Japan galdo gelna thak sang a, China in nial hi",
+          "text": "Japan ukpi in galdo gelna thak bawl a, India pen a thupi lawm hi ci hi. America in hih gelna sang a, Japan in a galdo nasep a tamzaw a laakna lungdam hi ci hi. China in Japan in galdo na a khauh sak hi ci-in nial a, thu genna pia hi.",
+          "sources": [
+            {
+              "name": "New Kerala",
+              "url": "https://www.newkerala.com/news/a/us-backs-japans-new-defence-strategy-932.htm"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "West Bengal, India",
+          "title": "India meihol khuk ah tuiphum mite in zong uh hi",
+          "text": "India West Bengal meihol khuk puakna khit nipi khat khit ciangin galkap tuiphum mite in huhna nasep ah kihel uh hi. Mi 50 kim si hi ci-in ngaihsun a, luang 34 kimu khin hi. A nungta lai mi muh ding lametna tawm mahmah hi ci-in ukpite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/army-divers-join-india-coal-mine-rescue-scant-hope-survivors-week-2026-12-20/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Jeddah, Saudi Arabia / Yemen",
+          "title": "Houthi drone in Jeddah gas company kha hi",
+          "text": "Yemen pan Houthi drone khat in Saudi Arabia Jeddah khuapi a Khazeen Gas Company kha hi ci-in Saudi makai pawl in gen hi. Saudi Arabia leh Houthi te kikal kidona khauh semsem hi. Mi bangzah liam hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Caribbean Sea",
+          "title": "America in tuipi long khat ka a, mi 4 si hi",
+          "text": "America galkapte in Caribbean tuipi ah zatui sia puak hi ci-in a ngaihsun long khat ka uh a, mi 4 si hi. America in tua mite pen zatui puak mite hi ci hi. A kician pen thu tuam in kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us-strike-alleged-drug-boat-caribbean-kills-four-2026-12-20/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Costa Rica / United States",
+          "title": "Costa Rica in zatui makai hi ci-in a ngaihsun mi America ah khah hi",
+          "text": "Costa Rica in cocaine zatui leh sum sia puakna makai hi ci-in a ngaihsun Guobin Tam Zhang pen America ah khah hi. Mexico cartel pawlte tawh kizom hi ci-in ukpite in gen uh hi. America zatui ukpite tawh a kizom in a man uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/costa-rica-extradites-suspected-drug-trafficking-ringleader-us-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Nyala, Sudan",
+          "title": "Sudan Nyala ah drone kahna hangin mipi si uh hi",
+          "text": "Sudan leitaw Darfur Nyala khuapi ah drone in mipi omna camp a bawlung kimawlna mun leh zuakna munte kha hi. Bawlung munah naupang 4 kihel mi 10 kim si hi ci-in a mu mite in gen uh hi. A si mi a kician pen kician lo lai hi; pawl khat in a tamzaw hi ci uh hi.",
+          "sources": [
+            {
+              "name": "News Central TV / Reuters",
+              "url": "https://newscentraltv.com/sudan-army-drone-strike-kills-13-at-refugee-camp/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Colombia",
+          "title": "Colombia Congress in siah thukham thak sang uh hi",
+          "text": "Colombia Congress in gam sum a hoih nadingin siah thukham thak sang uh hi. Hih gelna pen dollar billion 14.5 kim pha a, a masa gelna sangin a kimkhat bek hi. IMF pan sum huhna a ngah nadingin hih thukham thupi hi ci uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/colombias-congress-passes-watered-down-tax-reform-bill-2026-12-19/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Shanghai, China",
+          "title": "China makai AI pawlpi thak Shanghai ah kipan hi",
+          "text": "China makai World Artificial Intelligence Cooperation Organization (WAICO) pen Shanghai ah a nasep kipan hi. Gam 38 pan makai te kikhawm uh a, Chen Jie pen a masa makai suak hi. AI thukham leh kizopna thu a kikum ding uh hi.",
+          "sources": [
+            {
+              "name": "AI Morning Brief",
+              "url": "https://ai.zhudong.net/en/2026-12-20.html"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "World",
+          "title": "WHO in nipi khat khat insulin kapna sang hi",
+          "text": "WHO in diabetes natna a nei mite dingin ni khat khat a kap kul lo, nipi khat khat bek a kap ding insulin pen a thupi zatui list ah koih hi ci-in thuthang om hi. Sinna ah ni khat khat kapna tawh a kibang in sisan sugar kem thei hi ci uh hi. Hih in mi tampi dingin a baihsam zaw ding hi.",
+          "sources": [
+            {
+              "name": "CaddyWalk",
+              "url": "https://caddywalk.com/blog/who-approves-once-weekly-insulin-after-trial-success-december-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Ecuador",
+          "title": "Ecuador ah tui khangna hangin mi 12 si hi",
+          "text": "Ecuador tuipi gei San Vicente leh Manta khuapi ah guah lian hangin tui khang a, mi 12 si-in mi 12 kimu lo lai hi. El Niño hangin guah khauh hi ci-in makai Daniel Noboa in gen hi. August kha panin Ecuador ah khuahun siatna hangin mi 74 si khin hi ci-in ukpite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Equator Post",
+              "url": "https://equatorpost.com/article/el-ni-o-fuelled-floods-kill-at-least-12-in-ecuador"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Liverpool, England",
+          "title": "Liverpool in Tottenham 2-1 in zo hi",
+          "text": "Premier League ah Liverpool in Tottenham 2-1 in zo hi. Cody Gakpo in goal nih khum a, a nunung goal pen a bei ding minute 10 a om lai-in khum hi. Tottenham dingin James Maddison in goal khat khum hi.",
+          "sources": [
+            {
+              "name": "The Football Newsroom",
+              "url": "https://www.thefootballnewsroom.com/archive/2026-12-20"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "label": "19 December 2026",
       "items": [
@@ -695,6 +869,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-19T08:38:47+01:00",
+  "updated": "2026-12-20T08:45:00+01:00",
   "url": "https://zominews.github.io/"
 }
