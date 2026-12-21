@@ -1,6 +1,168 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "label": "21 December 2026",
+      "items": [
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat, Chin State",
+          "title": "Mindat ah vanleng 17 in bomb 100 val khia uh hi",
+          "text": "December 19 ni-in SAC vanleng 17 leh Y-12 nih in Mindat khuapi leh khua guk ah bomb 100 val khia uh hi ci-in DVB thuthang a zui in khuamite in gen uh hi. Mipi 3 si-in mi 4 val liam a, inn 50 val si hi. December 20 ni zongin Mindat-Matupi lampi ah bomb khia kik uh a, a si mi bangzah hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Burma Insight / DVB",
+              "url": "https://burmainsight.com/mindat-airstrikes-southern-chin-state/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Crimea / Ukraine",
+          "title": "Ukraine kahna hangin Crimea lei tungah pai thei lo hi",
+          "text": "Ukraine in Crimea lei (Kerch Bridge) tungah vei 20 val ka a, rel lampi si hi ci hi. Tua hangin Crimea ah pai thei nawn lo hi ci-in Ukraine galkap makai te in gen uh hi. Russia in hih thu a kician in gen lo lai a, lei a hoih hiam cih en lai uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Sweden",
+          "title": "Sweden police in gang kahna kiam hi ci hi",
+          "text": "Sweden police makai in gang te kahna leh puakna kiam mahmah a, gang dingin a gamtang mino zong kum khat sungin a kimkhat kim kiam hi ci hi. Stockholm Slussen bus terminal thak zong kum 8 ngak khit ciangin hong ta hi. Christmas hunah lampi ah mawtaw tampi om ding hi ci-in ukpite in hilh uh hi.",
+          "sources": [
+            {
+              "name": "Sweden Herald",
+              "url": "https://swedenherald.com/article/the-weekend-in-sweden-monday-21-december"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Krabi, Thailand",
+          "title": "Thailand in tuikulh ah mi 240 honkhia hi",
+          "text": "Thailand ukpite in Krabi tuikulh a camp sungah a kikoih mi 240 honkhia uh hi. Bangladesh mi nih in tuipi a leu in khua khat ah thu gen uh a, tua panin honkhia uh hi. Malaysia ah nasep ngah ding ci-in a khem mite pen mi zuakna pawl hi ci-in ukpite in sui uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/thailand-rescues-240-migrants-island-camps-probes-human-trafficking-ring-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Manila, Philippines",
+          "title": "Marcos in Vicente Sotto makai nihna dingin teel hi",
+          "text": "Philippines makai Marcos in Sara Duterte a kiat khit nipi khat sungin Vicente Sotto pen makai nihna dingin teel hi. Duterte pen Senate in a nasep pan khia khin hi. Sotto a suah ding hiam cih thu kikum lai ding hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Seoul, South Korea",
+          "title": "South Korea sangnaupang te in lungphona bawl ding uh hi",
+          "text": "South Korea university 30 pan sangnaupang mi 5,000 kim in Wednesday ni-in lungphona bawl ding uh hi. Parliament in thukhen makai lian Jo Hee-de a khia ding a thukimna nial uh hi. Makai Lee a deih mi zong 30% nuai ah kiam khin hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korean-university-students-plan-march-against-impeachment-top-judge-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Washington, United States",
+          "title": "Senate in Trump a teel mi khat sang lo hi",
+          "text": "America Senate in Trump in Federal Trade Commission dingin a teel Christopher Mufarrige pen 51-47 in sang lo uh hi. Hih pen Trump dingin a lungkim lohna khat hi. Congress in sang kimawlna thu thukham thak zong sang uh a, Trump kiangah khah ding uh hi.",
+          "sources": [
+            {
+              "name": "CrispNG / Reuters",
+              "url": "https://crispng.com/us-morning-wrap-december-21-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Nyala, Sudan / New York",
+          "title": "UN in Sudan drone kahna thu kikum ding hi",
+          "text": "UN Security Council in Monday ni-in Sudan drone kahna, huhna khamna leh galmuanna thu kikum ding hi. Nyala Derig camp ah drone in zuakna mun leh bawlung mun kha a, mipi tampi si hi ci-in UN in gen hi. A si mi a kician pen thu tuamtuam om a, kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Holud Media / UN OCHA",
+              "url": "https://www.holudmedia.com/article/sudan-nyala-drone-strikes-displacement-camp-dozens-killed/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Middle East",
+          "title": "Brent sathau man barrel khat dollar 90.50 pha hi",
+          "text": "Middle East ah tanker leh sathau mun kikapna hangin Brent sathau man pen barrel khat dollar 90.50 pha hi. Tu nipi ma-in 6% kim khang khin hi. Strait of Hormuz lampi buaina hangin sathau puakna haksa ding lauhuai hi ci-in sumzuak mite in ngaihsun uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "United States",
+          "title": "Senate in AI chip khahkhia khamna thukham sang hi",
+          "text": "America Senate in AI chip leh chip bawlna vante gamdang a khahkhia khamna thukham sang uh hi. Tu-in House ah pai ding hi. OpenAI in zong a sunga a sinna model khat pen a ngim lo nasep a bawlna hangin tawp sak hi ci-in thuthang om hi.",
+          "sources": [
+            {
+              "name": "AI.info",
+              "url": "https://ai.info/daily/2026-12-21"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "Urumqi, China",
+          "title": "China ah MERS natna mi 3 om hi ci-in WHO in gen hi",
+          "text": "WHO in China Urumqi ah MERS natna a kician mi 3 om a, mi 1 si hi ci hi. A kizom mi 367 en uh a, a dang a kilawhna kimu lo lai hi. Natna a kipatna kician lo lai a, sui lai uh hi.",
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/hongkongchina/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-(mers)-reported-in-urumqi"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Ecuador",
+          "title": "Ecuador tui khangna ah a si mi 19 pha ta hi",
+          "text": "Ecuador leitaw lam San Vicente leh Manta ah tui khangna leh lei khiatna hangin a si mi 19 pha ta a, mi 1 kimu lo lai hi. Ukpi in gam bup ah lauhuaina tangko hi. El Niño hangin August kha panin Ecuador ah mi 85 val si khin hi ci-in ukpite in gen uh hi.",
+          "sources": [
+            {
+              "name": "BitCorner",
+              "url": "https://www.bitcorner.co/en/news/2026-12-21/floods-linked-to-el-nino-kill-19-in-western-ecuador-ddd1/"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "London, England",
+          "title": "Arsenal in Manchester United 3-2 in zo hi",
+          "text": "Premier League ah Arsenal in Manchester United 3-2 in zo a, a masa munah point 6 in a sang pen hi lai hi. Manchester United pen Christmas hunah a nuai pen munah om hi. Brighton in zong Ipswich 4-0 in zo hi.",
+          "sources": [
+            {
+              "name": "Sports Roundup",
+              "url": "http://tazakhabar24pk.blogspot.com/2026/12/sports-roundup-21-december-2026.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "label": "20 December 2026",
       "items": [
@@ -869,6 +1031,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-20T08:45:00+01:00",
+  "updated": "2026-12-21T08:45:00+01:00",
   "url": "https://zominews.github.io/"
 }
