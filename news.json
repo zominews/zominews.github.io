@@ -1,6 +1,184 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "label": "22 December 2026",
+      "items": [
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat, Chin State",
+          "title": "Mindat lamah SAC in thau lian tawh ka lai hi",
+          "text": "December 21 pan 22 dongin SAC galkapte in Mindat khuapi lamah 120mm thau lian tawh a kizom in ka uh hi ci-in Border News Agency in gen hi. Kanpetlet pan galkap pawl khat Mindat lam zuan in pai a, vanleng leh drone zong zang uh hi. Mindat khuapi pen Chin People's Army in uk lai hi ci uh a, kidona a bei nai lo hi; a kician pen thu kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Border News Agency",
+              "url": "https://bnanews.net/news/10112/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Zaporizhzhia, Ukraine",
+          "title": "Russia in Ukraine ah drone 154 khah hi",
+          "text": "Zan lai-in Russia in Ukraine ah drone 154 khah a, mun 19 ah tu hi ci-in Ukraine vanleng galkapte in gen uh hi. Zaporizhzhia ah lei khat leh tuipi long nih ka hi ci-in Russia in gen a, mi 2 liam hi. Ukraine in hih thu a kician in sang lo lai a, Christmas hun kidona tawpna ma-in lauhuaina om lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/"
+            },
+            {
+              "name": "Frontline Compass",
+              "url": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Sweden",
+          "title": "Sweden in mei siah khangna tawp sak ding hi",
+          "text": "Sweden ukpi in February 1 pan mei (electricity) siah a khang ding pen tawp sak ding ngim hi. Inn khat in 2027 kumah krona 44 kim a kem thei ding hi. January 1 pan thukham thak tampi zong kipan ding a, AI leh app hangin a siatna sum a ngenna a baihsam zaw ding hi.",
+          "sources": [
+            {
+              "name": "Sweden Herald",
+              "url": "https://swedenherald.com/article/morning-roundup-tuesday-22-december"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Pyongyang, North Korea",
+          "title": "Kim Jong Un in nuclear galvan khauh sak ding hi ci hi",
+          "text": "North Korea makai Kim Jong Un in 2027 kumah nuclear galvan a khauh sak semsem ding gen hi ci-in KCNA in gen hi. Gamdang in North Korea a mun a kikheel sak ding a hanciamna sang lo ding hi ci hi. Japan in missile thak a koihna zong a lungkim lohna khat hi.",
+          "sources": [
+            {
+              "name": "The Hindu BusinessLine",
+              "url": "https://www.thehindubusinessline.com/news/world/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843664.ece"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Gaza",
+          "title": "Gaza ah UN huhna mun kahna hangin mi 3 si hi",
+          "text": "Gaza khuapi Tuffah ah UNRWA huhna van koihna mun pen Israel thau in kha a, naupang khat kihel mi 3 si hi ci-in Gaza ukpite in gen uh hi. A tuam in vanleng kahna ah mi 3 si hi. Israel galkapte in hih thu en lai uh hi ci a, a kician pen kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-shells-hit-un-warehouse-gaza-killing-three-gaza-civil-defence-says-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Fiji",
+          "title": "Fiji in February 3 ni-in teelna bawl ding hi",
+          "text": "Fiji makai in February 3, 2027 ni-in gam teelna leh thukham lianpi kikheelna thu dotna bawl ding tangko hi. Parliament pen makai Sitiveni Rabuka a genna bangin khak khin hi. Mipi in 2013 thukham lianpi a kikheel ding hiam cih a teel ding uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/fiji-set-vote-new-government-february-3-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Florida, United States / Israel",
+          "title": "Trump leh Israel makai Eisenkot kimu ding uh hi",
+          "text": "America makai Trump in Israel makai thak Gadi Eisenkot pen Tuesday ni-in Florida Mar-a-Lago ah a masa pen a kimu ding hi. Iran, Gaza, Syria leh Lebanon thu kikum ding uh hi. Eisenkot in America galdo huhna dollar billion 3.8 kum sim a om lai ding a ngen ding hi ci-in thuthang om hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Guantanamo Bay, Cuba",
+          "title": "America galkapte in Cuba kiangah sinna bawl uh hi",
+          "text": "America galkapte in Caribbean tuipi leh Cuba a Guantanamo Bay kiangah tuipi leh lei galdo sinna bawl uh hi ci-in Southern Command in gen hi. Cuba in America kahna a om thei hi ci-in a galdo gelna khauh sak khin hi. Gam nih kikal buaina khang semsem hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/us-military-holds-drills-near-guantanamo-bay-cuba-tension-rises-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Nigeria / Niger",
+          "title": "Nigeria in Niger tawh gamgi lampi pawlkhat khak hi",
+          "text": "Nigeria makai Bola Tinubu in Niger tawh gamgi lampi pawlkhat a manlang in khak ding thukhen hi. Niger pan a kihawlkhia Mahamid Arab mi 20,000 val Yobe leh Borno ah om khin uh hi. Gal pawlte in hih buaina a zang thei ding lauhuai hi ci-in ukpite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Senegal",
+          "title": "IMF in Senegal dingin dollar billion 2 pia ding hi",
+          "text": "IMF makai pawl in Senegal dingin kha 36 sung dollar billion 2 huhna sang uh hi. Tu-in dollar million 365.6 kim a la thei ding hi. Hih sum in gam sum buaina a hoih sak nadingin huh ding hi ci-in IMF in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/imf-approves-2-billion-loan-arrangement-senegal-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Washington, United States",
+          "title": "House in AI chip khamna thukham 331-0 in sang hi",
+          "text": "America House in AI chip leh chip bawlna vante China ah a khahkhia khamna thukham pen 331-0 in sang uh hi. Senate in zong a masa ni-in sang khin a, tu-in Trump kiangah pai ding hi. Trump in minthuh ding hiam cih kician lo lai hi; Asia sumzuakna mun te kiam hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "India / South-East Asia",
+          "title": "WHO in El Niño hangin dengue leh tui kisapna hilh hi",
+          "text": "WHO in El Niño hangin India leh South-East Asia ah guah tawmna, a sa mahmahna leh dengue natna khang thei hi ci-in hilh hi. India ah October kha sung dengue mi 33,864 om hi. El Niño pen February 2027 dong a om lai ding hi ci-in khuahun thu thei mite in gen uh hi.",
+          "sources": [
+            {
+              "name": "World Wired News / WHO",
+              "url": "https://worldwirednews.com/news/el-nino-drought-and-dengue-what-who-s-latest-south-east-asia-warning-signals-for-india"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Dar es Salaam, Tanzania",
+          "title": "Tanzania tui khangna ah a si mi 7 pha ta hi",
+          "text": "Tanzania Dar es Salaam ah guah lian hangin tui khang a, a si mi 7 pha ta hi ci-in police in gen uh hi. A masa in naupang 5 si a, tu-in pasal nih behlap si hi. Ukpite in El Niño hangin guah lian hi ci-in mite a kidawm ding hilh uh hi.",
+          "sources": [
+            {
+              "name": "AFP via Taiwan Weekly",
+              "url": "https://furmaninasia.taiwanweekly.com/detail/2612220022"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "London, England",
+          "title": "Aston Villa in Chelsea 2-0 in zo hi",
+          "text": "Premier League ah Aston Villa in mi 10 bek tawh Chelsea 2-0 in zo hi. Alysson in goal nih khum hi. Christmas hunah Arsenal pen point 37 tawh a masa pen hi a, Manchester United pen a nuai pen munah om hi. Boxing Day December 26 ni-in kimawlna kipan kik ding hi.",
+          "sources": [
+            {
+              "name": "Soccer Signal Desk",
+              "url": "https://soccersignaldesk.pages.dev/news/premier-league-today-aston-villa-chelsea-arsenal-christmas-december-22-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "label": "21 December 2026",
       "items": [
@@ -1031,6 +1209,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-21T08:45:00+01:00",
+  "updated": "2026-12-22T08:39:58+01:00",
   "url": "https://zominews.github.io/"
 }
