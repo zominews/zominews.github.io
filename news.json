@@ -1,6 +1,192 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "label": "23 December 2026",
+      "items": [
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat, Chin State",
+          "title": "Mindat ah December 22 ni bomb 100 val khia kik uh hi",
+          "text": "December 22 ni-in SAC vanlengte in Mindat khuapi leh a kiim ah bomb 100 val khia uh hi ci-in HKL-Mindat a zui in m.CDM in gen hi. Christmas a ding a gelna lai-in biakinn khat zong kahna tuak a, mi 2 si-in inn 17 si hi ci uh hi. A si mi leh a siatna a kician pen kician lo lai hi.",
+          "sources": [
+            {
+              "name": "m.CDM",
+              "url": "https://moemaka.net/eng/2026/12/december-23-2026-m-cdm-domestic-news/"
+            },
+            {
+              "name": "The Irrawaddy",
+              "url": "https://www.crphsupportgroup.no/post/myanmar-regime-bombs-kill-24-as-coup-leader-preaches-christmas-peace"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Kyiv leh Zaporizhzhia, Ukraine",
+          "title": "Christmas kidona tawpna ma-in Ukraine ah mi 7 si hi",
+          "text": "Russia in Kyiv ah missile tawh ka a, mi 1 si-in mi tampi liam hi; Zaporizhzhia ah zong mi 6 si hi ci-in Ukraine ukpite in gen uh hi. Christmas, Kum Thak leh Orthodox Christmas a ding kidona tawpna thum a kipat ding hun nai ta hi. A masa pen pen Wednesday zan a kipan ding hi.",
+          "sources": [
+            {
+              "name": "Frontline Compass",
+              "url": "https://thefrontlinecompass.com/news/ukraine-war-briefing-2026-12-23/"
+            },
+            {
+              "name": "Red Hot Singapore / AFP",
+              "url": "https://www.redhot.sg/russian-attacks-kill-seven-in-ukraine-hours-before-christmas-truce-753286.html"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Sweden",
+          "title": "Sweden makai in Christmas thu gen hi",
+          "text": "Sweden Prime Minister in a Christmas thugenna ah gang kahna a si mi 70% val kiam a, Sweden in EU sungah inflation a niam pen hi ci hi. Ahi zongin Middle East gal hangin mei leh thau man khang a, innkuante a ding haksatna om lai hi ci hi. Ukpi thak in security, khantohna leh mipi cidamna a thupi pen in koih hi.",
+          "sources": [
+            {
+              "name": "Government.se",
+              "url": "https://government.se/speeches/2026/12/the-prime-ministers-christmas-speech-2026/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Sanaa, Yemen",
+          "title": "Sanaa kahna ah mi 17 si hi, kua in ka hiam kician lo hi",
+          "text": "Yemen khuapi Sanaa kiang a zawng innkuante omna camp kahna ah mi 17 si-in mi 30 liam hi ci-in Houthi ukpite in gen uh hi. Saudi a huh Yemen ukpi in Houthi missile a tu hi ci a, Reuters in kua in ka hiam cih a kician in thei lo hi. Hih thu kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Seoul, South Korea",
+          "title": "South Korea sangnaupangte in parliament zuan in pai ding uh hi",
+          "text": "South Korea sang 20 val pan sangnaupang tul tampi in Wednesday ni-in Seoul ah kihel in parliament zuan in pai ding uh hi. Supreme Court makai Jo Hee-de a kihemkhia thu a lungkim lo uh hi. Sangnaupangte in thukhenna a suahtakna a humbit ding uh gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Kathmandu, Nepal",
+          "title": "Nepal in UN galkap a si 4 luang sang hi",
+          "text": "Syria ah UN mun kahna a si Nepal galkap 4 luang Wednesday ni-in Kathmandu tung hi. December 16 kahna ah galkap dang 11 zong liam uh hi. Israel in hih thu en ding a, a thuthak gen ding mi Nepal ah khah ding hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/nepal-receives-bodies-four-peacekeepers-killed-israeli-strike-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Brazil / United States",
+          "title": "Brazil leh America in ambassador thu hoih sak kik uh hi",
+          "text": "Brazil in America ambassador Daniel Perez a sang ding a, America in Brazil ambassador Maria Luiza Viotti visa a pia kik ding hi. Gam nih foreign minister te Tuesday ni-in kikum khit ciangin hih thu tangko uh hi. Gam nih kikal hoihna a kipat kikna khat hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/brazil-grant-approval-us-ambassador-us-restore-brazilian-diplomats-visa-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Puno, Peru",
+          "title": "Peru lei kiasukna ah mi 23 si hi",
+          "text": "Peru gam Puno ah Monday zan lei kiasuk in mawtaw pawlkhat vuk a, mi 23 si-in mi tampi liam hi. Hih pen hapta nih sunga lei kiasukna lian a nihna hi. UN khuahun pawl in El Niño pen January kha ah a hat pen ding hi ci hi.",
+          "sources": [
+            {
+              "name": "World Watch Media",
+              "url": "https://worldwatch.media/en/theme/climate"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Lagos, Nigeria",
+          "title": "Lagos ah Detty December pawi nuam mahmah hi",
+          "text": "Nigeria khuapi Lagos ah December pawi 'Detty December' ah mi tul tampi in Afrobeats la ngai in lam uh hi. Gamdang a om innkuante zong ciah uh a, sum zong tampi ki zang hi. January 16 ni-in gam teelna om ding a, mipi in tu laitak pawi a nuam sak uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/afrobeats-parties-lagos-revels-detty-december-before-nigeria-election-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Asia / United States",
+          "title": "AI lauhuaina hangin Asia sumzuakna kiam hi",
+          "text": "Wednesday ni-in Asia sumzuakna mun te kiam a, Taiwan a thupi pen index 3.3% kiam hi ci-in Reuters in gen hi. AI chip khamna thukham hangin mipi lunghimawh uh hi. America inflation thu thak zong Wednesday ni-in a kilang ding a, 2027 kum interest thu a theih nadingin en uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Germany / Europe",
+          "title": "Germany in TikTok Europe neihna thu kikum ding ngen hi",
+          "text": "Germany media minister in TikTok pen 2027 kum a masa kha thum sung Europe sum nei mite tawh Europe a sepna a neihna thu kikum ding ngen hi. Europe mite in 51% val a nei ding a deih hi. TikTok in EU thukham a zui khin hi ci-in sang lo hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/german-minister-urges-tiktok-open-european-ownership-talks-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "Bangladesh / leitung",
+          "title": "Measles natna leitungah lauhuai lai hi",
+          "text": "ESCMID in December 22 thu ah measles natna leitungah lauhuai lai a, Bangladesh ah a ngah mi 280,000 val om hi ci hi. Bolivia, Mexico leh America in measles a bei khin cihna a mansuah uh hi. Naupangte a ding vaccine a thupi mahmah hi.",
+          "sources": [
+            {
+              "name": "ESCMID Epi Alert",
+              "url": "https://www.escmid.org/science-research/emerging-infections/epi-alert/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Leitung",
+          "title": "WMO: El Niño January ah a hat pen ding hi",
+          "text": "UN khuahun pawl WMO in El Niño pen January kha ah a hat pen a, March dong a hat lai ding hi ci hi. Hih El Niño pen 1950 pan a kipan a hat pente lakah khat hi. Tui khangna, guah tawmna leh a sa mahmahna hangin gam tampi ah haksatna om thei hi.",
+          "sources": [
+            {
+              "name": "Daily World Today / WMO",
+              "url": "https://www.dailyworldtoday.live/articles/environment-el-nino-nears-peak-wmo-risks-extend-into-2027"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Milan, Italy",
+          "title": "Lazio in Inter 2-1 in zo in Supercoppa la hi",
+          "text": "Italy Supercoppa ah Lazio in Inter Milan 2-1 in zo hi. Gustav Isaksen in goal nih khum a, Christos Mandas in a tawpna lamah a humbit hoih mahmah hi. Lazio a ding hih pen a thupi mahmah zawhna khat hi.",
+          "sources": [
+            {
+              "name": "PenaltyPros / ESPN",
+              "url": "https://www.penaltypros.com/news"
+            },
+            {
+              "name": "MyKhel",
+              "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "label": "22 December 2026",
       "items": [
@@ -1209,6 +1395,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-22T08:39:58+01:00",
+  "updated": "2026-12-23T08:38:15+01:00",
   "url": "https://zominews.github.io/"
 }
