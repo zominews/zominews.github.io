@@ -1,6 +1,212 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "label": "26 December 2026",
+      "items": [
+        {
+          "category": "Europe",
+          "place": "Kyiv, Ukraine / Russia",
+          "title": "Ukraine Christmas kidona tawpna bei ta a, a lang nih in mawhsak tuak uh hi",
+          "text": "America in a bawl Ukraine leh Russia Christmas ni nih kidona tawpna pen Friday zanin bei ta hi. Ukraine in December 24 ni Donetsk ah Russia kahna hangin mi 2 si a, mi 6 liam hi ci a, Russia in Ukraine in tawpna a palsatna 3,000 val om hi ci hi; a lang nih genna kician sakna om lo hi. A lian long-range kahna om lo a, tawpna a tangpi in om hi ci uh a, December 31 pan January 2 dong leh January 6 pan 8 dong tawpna dang nih bawl ding geel uh hi.",
+          "sources": [
+            {
+              "name": "AP via Isla Public",
+              "url": "https://www.islapublic.org/2026-12-25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/world/europe/article/russia-ukraine-ceasefire-christmas-2026-76nl56nlt"
+            }
+          ]
+        },
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat, Chin State / Myanmar",
+          "title": "Mindat kua in uk hiam kician lo lai a, SAC Christmas tawpna bei ding hi",
+          "text": "Myanmar SAC in vanleng kahna hat khit ciangin Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna bek hi-in a tuam in kician sakna om lo lai hi, khuapi kua in uk taktak hiam cih kician lo lai hi. Chinland Brotherhood in December 24 dong khuapi sungah kidona om lai hi ci khin a, Mindat Township vanleng kahna ah mipi 8 si hi cih zong thuthang khat bek pan hi. SAC in a tangko Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ding a, December 28 pan 30 dong kilemna thu kikumna kipat ding ci uh hi.",
+          "sources": [
+            {
+              "name": "The Irrawaddy via Intel Mapper",
+              "url": "https://intelmapper.com/e/rss_irrawaddy_1fc381936309.html"
+            },
+            {
+              "name": "Burma News International via Intel Mapper",
+              "url": "https://intelmapper.com/e/tg_bnionline_9080.html"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Benapole, Bangladesh / India",
+          "title": "Sheikh Hasina December 28 ni ciah kik ding a, Bangladesh in venna khauhsak hi",
+          "text": "Bangladesh makai lui Sheikh Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl Awami League in gen hi. Hasina pen 2024 kum lungphona khit ciangin India ah tai a, a om lohna ah thukhenna in sihna thu a khensat khin hi. A ciah kikna a ding Bangladesh in gamgi leh vanleng khua venna khauhsak a, bang piang ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Sulawesi, Indonesia",
+          "title": "Indonesia Sulawesi ah zinling hatna 5.5 om hi",
+          "text": "Indonesia Sulawesi gam Minahasa kiangah Saturday zingsang zinling hatna 5.5 om hi ci-in European-Mediterranean Seismological Centre (EMSC) in gen hi. Zinling pen lei nuai km 35 thukna ah piang a, Palu khuapi saklam km 199 kiang ahi hi. Tu dongin mi sihna ahi zongin inn siatna lian genna om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Gedaref, Sudan / Ethiopia",
+          "title": "Sudan in Ethiopia tawh gamgi khak a, Gedaref ah kidona om hi",
+          "text": "Sudan galkapte in Rapid Support Forces (RSF) te Ethiopia pan gamgi kan in Gedaref gam a ka uh hi ci a, Gallabat gamgi lutna khak uh hi. Gedaref khuapi ah drone kahna in inn khat a kap a, mi 3 si hi ci-in zatopi pan mi khat in AFP kiangah gen hi. Ethiopia in RSF a huhna nial a, a lang nih genna kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Semantic News (Reuters, Al Jazeera, AFP)",
+              "url": "https://semantic.news/?place=Africa"
+            },
+            {
+              "name": "MinuteWire (Reuters, Al Jazeera, AFP)",
+              "url": "https://minutewirenews.com/sections/africa"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Cuba / United States",
+          "title": "Trump: Cuba thu nipi nih sungin khensat ding hi a, China in nial hi",
+          "text": "America President Donald Trump in Cuba tungah galkap tawh bang hih ding hiam cih nipi nih sungin khensat ding hi ci a, Secretary of State Marco Rubio in Cuba tawh thu kikum lai hi ci hi. Cuba in a kidona ding kiging khauhsak a, December 25 ni China in America in Cuba a galkap tawh a lausakna leh a khakna tawp ding hi ci-in gen hi. Galkap lutna thu khensatna taktak om lo lai hi.",
+          "sources": [
+            {
+              "name": "NRB (NBC, Al Jazeera)",
+              "url": "https://nrb.bg/en/trump-weighs-us-military-action-on-cuba-within-weeks/"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Strait of Hormuz / Oman",
+          "title": "Hormuz ah long kahna om ahi zongin sathau man $90.80 ah om hi",
+          "text": "Brent sathau man pen barrel khat $90.80 in nipi bei a, America sathau $80.93 ahi hi. Oman kiangah sathau long khat kahna a thuak a, India long nasep mi 2 kimu lo a, mi 3 liam hi. Iran in long tampi in mine a su kha hi ci a, America in hih genna man lo hi ci a, kician lo lai hi; Hormuz kantanna long a kiam hi.",
+          "sources": [
+            {
+              "name": "StockVolt (The National)",
+              "url": "https://stockvolt.com/stories/oil-settles-roughly-flat-for-the-week-as-gulf-ship-attacks-continue-and-the-us-d-8fd65f"
+            },
+            {
+              "name": "WiseWallet",
+              "url": "https://wisewallet.eu/news/iran-guards-threaten-gulf-oil-output-tanker-mine-claims-bessent-dec-25-2026"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Kinshasa, DR Congo",
+          "title": "Kinshasa tui khangna ah mi 115 si a, mi 12 kimu lo lai hi",
+          "text": "DR Congo khuapi Kinshasa ah ni tampi guah zu mahmah hangin tui khang a, mi 115 si a, mi 12 kimu lo lai hi ci-in cidamna vaihawmte thuthang Reuters in mu hi. A si mi 81 pen Wednesday leh Thursday ni-in si uh hi. Tui khangna in inn tampi a susia a, huhna nasep om lai hi.",
+          "sources": [
+            {
+              "name": "MinuteWire (Reuters)",
+              "url": "https://minutewirenews.com/sections/africa"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Tripoli, Libya",
+          "title": "Libya Tripoli vanleng khua kum 12 khit ciangin hong kik hi",
+          "text": "Libya in Tripoli International Airport pen kum 12 val khak khit ciangin December 24 ni-in hong kik hi. Makai Abdulhamid Dbeibah in Terminal 1 pen mipi a ding kiging khin a, Terminal 2 bawlna kipan ding hi ci hi. December 25 ni Benghazi pan vanleng masa tung ding a, gamdang vanleng a ding hun tangko om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters via MWC Radio",
+              "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/1564382/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Stockholm, Sweden",
+          "title": "Sweden kumpipa Christmas thugen: kilemna leh khuahun a ding kithuah ding hi",
+          "text": "Sweden Kumpipa Carl XVI Gustaf in a Christmas thugenna ah gamdang thukham zahtakna, kidona venna leh khuahun kikhelna a ding gamte kithuah ding hi ci hi. Sweden ah thau kahna pen kum nihna a kimkhat kiam a, 2026 kum kha 11 sungin kahna 71 om hi ci-in police thuthang in gen hi. Uppsala ah Christmas ni-in tui pipe sia hangin mi tul tampi in tui ngah lo uh hi.",
+          "sources": [
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/106-134"
+            },
+            {
+              "name": "World in Summary (Sweden)",
+              "url": "https://worldinsummary.com/se/en/sections/sweden/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Thangsko, Meghalaya, India",
+          "title": "India meihol khuk puakna ah a si mi 8 pha ta hi ci uh hi",
+          "text": "India Meghalaya gam Thangsko kiang a kham lo meihol khuk puakna ah nasep mi a si zah 8 pha ta hi ci-in ANI thuthang in gen hi. A si mite pen Assam gam pan ahi uh a, a dangte khuk sungah om lai thei hi ci uh hi. Meghalaya ah hih bang meihol khuk pen 2014 kum pan kham khin ahi zongin om lai hi; a si zah taktak kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Smart Seithi (ANI)",
+              "url": "https://smartseithi.com/news/2026-12-25/meghalaya-mine-blast-toll-eight/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "Nairobi, Kenya / DR Congo",
+          "title": "Kenya Ebola bei ta a, Congo ah natna om lai hi",
+          "text": "Kenya in ni 42 sung Ebola natna thak om loh khit ciangin a Ebola natna bei ta hi ci-in tangko hi; mi 9 in natna ngah a, mi 2 si a, mi 7 dam kik uh hi. WHO in a kiang gamte ah kidop lai ding hi ci hi. DR Congo ah Ebola om lai a, December 23 dong mi 13,875 in natna ngah a, mi 6,974 si khin hi ci uh hi.",
+          "sources": [
+            {
+              "name": "UN News (WHO)",
+              "url": "https://news.un.org/en/story/2026/12/1169060"
+            },
+            {
+              "name": "Ebola.help",
+              "url": "https://ebola.help/en/updates/2026-12-24/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Milan, Italy",
+          "title": "Italy Nexi sum piakna thuthang hacker te in gu hi",
+          "text": "Italy sum piakna pawl Nexi in December 10 ni a theih hacker lutna ah sum piakna thuthang leh card thuthangte kigu hi ci-in a blog ah gen hi. Italy gam technology venna vaihawmte in kum bei pawi hunin AI a zang hacker kahna a tam ding hi ci-in kidop ding gen uh hi. Kua in a gu hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Boston / New York, United States",
+          "title": "NBA Christmas: Celtics in Heat 131-85 in zo a, Spurs in Knicks zo hi",
+          "text": "NBA Christmas kimawlna ah Boston Celtics in Miami Heat 131-85 in zo mahmah hi. San Antonio Spurs in New York Knicks 93-91 in zo a, Victor Wembanyama in point 41 leh rebound 13 ngah hi. Knicks pen a zawh lohna li a zom a, Spurs in Sunday ni Atlanta tawh kimawl ding hi.",
+          "sources": [
+            {
+              "name": "USA Today",
+              "url": "https://www.usatoday.com/story/sports/nba/2026/12/25/nba-christmas-games-winners-losers-analysis/93378655007/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/basketball/spurs-hold-off-knicks-win-nba-finals-rematch--flm-2026-12-25/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {
@@ -1803,6 +2009,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-25T22:17:23+01:00",
+  "updated": "2026-12-26T00:19:32+01:00",
   "url": "https://zominews.github.io/"
 }
