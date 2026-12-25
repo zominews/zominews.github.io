@@ -20,6 +20,18 @@
           "title": "Mindat vanleng kahna ah mipi 8 si hi ci uh a, kician lo lai hi"
         },
         {
+          "category": "Africa",
+          "place": "Calabar, Nigeria",
+          "title": "Nigeria Christmas an hawmna thu man lo hangin mi 19 si hi",
+          "text": "Nigeria leitaw-lam Calabar khuapi ah Friday ni-in Christmas buh hawmna om ding hi cih thu man lo a kizel hangin mihing tampi kikhawm a, a kinelna ah mi 19 si-in mi 12 liam hi ci-in Reuters in gen hi. A si mite sungah numei 15 leh pasal 4 om a, khat pen naupang hi ci-in police in gen uh hi. Buh hawmna om taktak lo a, bang hangin mihing a kinel uh hiam cih police in sui lai uh hi; a masa kumte ah hawmna a bawl ngei senator khat zong thu dong lai uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Finland / Sweden",
           "sources": [
@@ -32,7 +44,7 @@
               "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta"
             }
           ],
-          "text": "Finland makai Alexander Stubb in Friday ni-in Wednesday ni Finland vanah a kapkhiat pen puakna a nei Russia Kh-101 cruise missile hi thei mahmah hi ci hi. Missile pen Russia pan lut in nai kimkhat val Finland vanah leng a, mi liam om lo hi. Finland a ngim in a ka hi cih thu om lo a, ahi zongin thu lian mahmah leh a tuam mahmah hi ci a, Sweden in Finland tawh a din khawmna gen hi.",
+          "text": "Finland makai Alexander Stubb in Friday ni-in Wednesday ni Finland vanah a kapkhiat pen puakna a nei Russia Kh-101 cruise missile hi thei mahmah hi ci hi. Missile pen Haapajärvi a galvan koihna lian lam zuan in leng a, tua hangin kapkhiat kul hi ci-in Finland vanleng galkap makai in gen hi; mi liam om lo hi. Finland in Russia ambassador sam a, NATO makai Rutte in hih pen Russia in Ukraine a kahna hangin a lauhuai thu dang khat hi ci a, Finland a ngim in a ka hi cih thu om lo lai hi ci uh hi.",
           "title": "Finland in a kapkhiat pen Russia cruise missile hi ci hi"
         },
         {
@@ -46,9 +58,13 @@
             {
               "name": "CNN",
               "url": "https://www.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl?cid=external-feeds_iluminar_meta"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/limited-traffic-resumes-crimea-bridge-russia-says-2026-12-25/"
             }
           ],
-          "text": "Christmas kidona tawpna a tawp ni Friday ni-in Zaporizhzhia ah drone, thau lian leh missile kahna hangin nai 24 sung mi 4 liam hi ci-in Ukraine ukpite in gen uh hi; Russia lam ukpa in kum 15 pasalno khat zong drone kahna ah liam hi ci hi. Zelenskiy in missile lian leh drone tampi tawh kahna om lo a, mun tampi ah dai hi ci a, a lang nih in kidona tawpna palsatna thu mawhmat uh hi. Kremlin in January 8 dong a zom ding sang lo a, a kithukim khin kidona tawpna thum bek om hi ci hi.",
+          "text": "Christmas kidona tawpna a tawp ni Friday ni-in Zaporizhzhia ah drone, thau lian leh missile kahna hangin nai 24 sung mi 4 liam hi ci-in Ukraine ukpite in gen uh a, Russia lam in kum 15 pasalno khat liam hi ci hi. America makai Trump in kidona tawpna om lai a, a kisat loh ding a lametna gen a, Ukraine dingin Patriot missile pen NATO gamte sum tawh a khah ding gen hi. Russia in Crimea lei (Kerch Bridge) tungah mawtaw tawm a pai kik theihna tangko a, truck leh electric mawtawte a pai thei lo lai hi; Kremlin in January 8 dong a zom ding sang lo hi.",
           "title": "Ukraine Christmas kidona tawpna a tawp ni-in kahna om lai hi"
         },
         {
@@ -78,9 +94,13 @@
             {
               "name": "Sweden Herald",
               "url": "https://swedenherald.com/article/swedens-shootings-halve-for-second-straight-year-as-gun-violence-falls-unexpectedly-fast"
+            },
+            {
+              "name": "SVT Text",
+              "url": "https://texttv.nu/106/kungen-har-hallit-sitt-jultal-37555667"
             }
           ],
-          "text": "2026 kum kha 11 masa sung Sweden ah thau kahna 71 bek om a, a masa kum a kimkhat kim hi ci-in police thuthang in gen hi; 2022 kumah 400 kim om hi. Thau kahna ah mi 15 si-in mi 22 liam hi. Uppsala ah Christmas ni tui pipe sia hangin innkuan tul tampi in tui ngah lo a, nai 11 kimah a kham khin a, tui a ngah kik ta uh hi ci-in khuapi ukpite in gen uh hi.",
+          "text": "2026 kum kha 11 masa sung Sweden ah thau kahna 71 bek om a, a masa kum a kimkhat kim hi ci-in police thuthang in gen hi; mi 15 si-in mi 22 liam hi. King Carl XVI Gustaf in a Christmas thugenna ah gamdang thukham a zahtak ding leh mihingte a hanthawn ding gen a, Sweden in teelna kum a bei khit ciangin ukpi thak a nei hi ci hi. Uppsala ah Christmas ni tui pipe sia hangin innkuan tul tampi in tui ngah lo a, nai 11 kimah a hoih kik ta hi.",
           "title": "Sweden ah thau kahna kum nihna a kimkhat kiam hi"
         },
         {
@@ -146,18 +166,6 @@
           ],
           "text": "America makai Trump in Thursday ni-in Secretary of State Marco Rubio pen Cuba tawh thu kikum lai a, Cuba pen a hat lo mahmah hunah om hi ci hi. Venezuela pan Cuba ah sathau a pai pen a kham khin thu zong gen hi. Havana ah America in galkap tawh a ka thei ding thuthang hangin mipi lunghimawh uh a, ahi zongin America ukpite in tua gelna a kician in sang lo lai uh hi; hih thu kician lo lai hi.",
           "title": "Trump: Rubio in Cuba tawh thu kikum a, Cuba hat lo mahmah hi"
-        },
-        {
-          "category": "Africa",
-          "place": "Congo khuapi",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/"
-            }
-          ],
-          "text": "Congo khuapi ah guah lian hangin tui khang a, hih hapta sung mi 115 si hi ci-in cidamna ukpi a thuthang Reuters in mu hi. Wednesday leh Thursday ni bek in mi 81 si a, mi 12 kimu lo lai hi. Innkuan 5,600 val in haksatna tuak a, cidamna mun 10 val si a, tui leh ek inn zong si hi ci uh hi.",
-          "title": "Congo khuapi tui khangna ah hapta khat sung mi 115 si hi"
         },
         {
           "category": "Technology",
@@ -1799,6 +1807,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-25T14:17:15+01:00",
+  "updated": "2026-12-25T16:17:07+01:00",
   "url": "https://zominews.github.io/"
 }
