@@ -5,6 +5,18 @@
       "label": "26 December 2026",
       "items": [
         {
+          "category": "Asia",
+          "place": "Gaza",
+          "title": "Gaza ah Israel kahna in naupang khat kihel mi 8 si hi",
+          "text": "Saturday ni-in Gaza ah Israel kahna hangin naupang neu khat kihel Palestinian mi 8 si hi ci-in Gaza Civil Defense in gen a, Israel galkapte in galvan a nei mite a ka uh hi ci uh hi. December 10 ni-in Prime Minister Gadi Eisenkot a kipat khit panin Gaza ah mi 57 val si khin a, tua sungah naupang 7 leh numei 4 kihel hi ci-in Palestine cidamna ukpite in gen uh a, Israel in Hamas mi 20 val a ngim uh hi ci hi. America leh Board of Peace in Hamas in galvan a khah ding a hanciam lai uh a, a si mite kua hiam cih a tuam in kician sakna om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Russia",
           "title": "Kyiv ah missile kahna in mi 1 si a, mi 13 liam hi",
@@ -31,12 +43,32 @@
         {
           "category": "Asia",
           "place": "Baghdad, Iraq",
-          "title": "Iraq ah Kataib Hezbollah in America embassy kiang mite gamla ding gen hi",
-          "text": "Iran a huh galvan pawl Kataib Hezbollah in Saturday ni-in Baghdad a America embassy kiang a om mite pen nitak nai 6 pan metre 250 sangin a nai lo ding gen a, Prime Minister Ali al-Zaidi tawh kisai sum bawlna mite zong a lauhuai sak hi ci-in Reuters in gen hi. Pawl in a mite a kiman hangin Zaidi mawhsak a, a bank a sum koih mite in ni 3 sung a sum a lakkhia ding leh a company nasep mite in nasep a khawl ding gen hi. Iraq innkuan vaihawm ukpi in Baghdad ah venna mite a koih ding gen a, embassy lam genna om lo lai a, kahna piang taktak ding hiam cih kician lo lai hi.",
+          "title": "Iraq ah Kataib Hezbollah thu hangin galkapte kidopna a sang penah koih uh hi",
+          "text": "Iran a huh galvan pawl Kataib Hezbollah in Saturday ni-in Baghdad a America embassy kiang a om mite pen nitak nai 6 pan metre 250 sangin a nai lo ding gen a, Prime Minister Ali al-Zaidi tawh kisai sum bawlna mite zong a lauhuai sak hi ci-in Reuters in gen hi. Pawl in a mite a kiman hangin Zaidi mawhsak a, a bank a sum koih mite in ni 3 sung a sum a lakkhia ding gen hi. Tua khit ciangin Iraq ukpi in gam bup a venna leh galkapte kidopna pen a sang penah koih ding leh a suina a hat sak ding gen a, embassy lam genna om lo lai a, kahna piang taktak ding hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Taiz, Yemen / Riyadh, Saudi Arabia",
+          "title": "Yemen Taiz sang kahna ah mi 7 si a, Riyadh ah missile khamna in numei 2 si hi",
+          "text": "Saturday ni-in Yemen Taiz khuapi a inn a nusia mite a omna sang khat kahna tuak a, a om mite mi 7 si hi ci-in zatui lam mite nih in Reuters kiangah gen uh hi; kua in ka hiam cih Reuters in kician sak lo lai a, Yemen galkapte in Houthi te mawhsak uh hi ci-in thuthang dangte in gen uh a, Houthi lam genna om lo lai hi. Tua ni mahin Saudi Arabia Riyadh gamah Houthi cruise missile a khamna pan a kitheh khia nate hangin numei 2 si-in mi 24 liam hi ci-in Saudi Civil Defence in gen hi. Houthi te in Riyadh a mei bawlna mun nih leh Khamis Mushait radar a ka uh hi ci uh ahi zongin a siatna a kician om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
             }
           ]
         },
@@ -85,18 +117,6 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Pakistan",
-          "title": "Pakistan in Al Jazeera nasep kham hi",
-          "text": "Pakistan ukpi in Qatar thuthang pawl Al Jazeera pen a gam sungah nasep a khawl sak hi ci-in Reuters in Saturday ni-in gen hi; December 24 thukhenna pen Saturday ni-in Reuters in mu hi. Ukpi in Al Jazeera in thukham a zui lo hi ci a, thuthang ukpi Attaullah Tarar in December 4 Reko Diq Barrick khuk kahna thu a genna ah a kah mite pen 'fighters' ci-in a gen pen a hoih lo hi ci hi. Tua kahna ah gamdang mi 3 leh Pakistan mi 5 si a, Baloch Liberation Front in a bawl hi ci hi; Al Jazeera in December 5 pan a TV leh website a nawngkai hi ci hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/"
             }
           ]
         },
@@ -173,34 +193,6 @@
           ]
         },
         {
-          "category": "Khuahun",
-          "place": "Gurez / Srinagar, Indian Kashmir, India",
-          "title": "Indian Kashmir vukpi ah mi 7 si hi",
-          "text": "Indian Kashmir ah Saturday ni-in vuk a kiasukna (avalanche) hangin Gurez munah mi 3 si a, lampi ah suang lian khat in mawtaw a tuhna hangin zin mi 4 si hi ci-in Reuters in gen hi. December kha sung guah leh vuk a zu pen kum tampi sunga a tam pen khat hi a, December 28 dong vuk a zu lai thei hi ci-in khuahun ukpite in gen uh hi. Srinagar vanleng khua ah Saturday ni vanleng zinna khawl sak uh a, inn 7-8 kim sia hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/"
-            }
-          ]
-        },
-        {
-          "category": "America",
-          "place": "Porto Belo, Santa Catarina, Brazil",
-          "title": "Brazil a upate omna inn mei in ka a, mi 14 si hi",
-          "text": "Brazil leitaw-lam Santa Catarina gam Porto Belo khuapi a Lírio do Campo upate omna inn pen Christmas ni Friday nitak nai 7:24 kimah mei in ka a, mi 14 si-in mi 8 liam hi ci-in a gam ukpite in gen uh hi. Mei pen a kem khin uh a, bang hangin a kipan hiam cih kician lo lai a, suina om lai hi. Porto Belo in ni 7 sung dahna tangko hi.",
-          "sources": [
-            {
-              "name": "Reuters (AFP)",
-              "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-            },
-            {
-              "name": "BBC via Everywhere News",
-              "url": "https://www.everywherenews.net/news/articles/cmy5530nvexxo"
-            }
-          ]
-        },
-        {
           "category": "Europe",
           "place": "Stockholm, Sweden",
           "title": "Sweden: Norrland ah lampi namna kidopna khang a, hemvändarkväll stökig hi",
@@ -213,6 +205,22 @@
             {
               "name": "SVT Text via TextTV",
               "url": "https://texttv.nu/107-114"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Birmingham, England",
+          "title": "Boxing Day: Aston Villa in Leeds United 2-0 in zo hi",
+          "text": "England Premier League Boxing Day kimawlna masa penah Aston Villa in Leeds United pen Villa Park ah 2-0 in zo hi. Nicolas Jackson in minute 16-na ah goal khat khum a, minute 28-na ah Ilia Gruev in ama goal ah a khum khial hi. Villa pen league ah a kizom in kimawlna 13 sung lel lo a, a nga-na munah kah to hi.",
+          "sources": [
+            {
+              "name": "Aston Villa",
+              "url": "https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds/"
+            },
+            {
+              "name": "Premier League",
+              "url": "https://www.premierleague.com/en/matchweek/2026_17/blog/saturday?tab=reporting"
             }
           ]
         }
@@ -2021,6 +2029,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T14:18:32+01:00",
+  "updated": "2026-12-26T16:17:51+01:00",
   "url": "https://zominews.github.io/"
 }
