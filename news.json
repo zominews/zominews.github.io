@@ -8,7 +8,7 @@
           "category": "Europe",
           "place": "Kyiv, Ukraine / Russia",
           "title": "Kyiv ah missile kahna in mi 1 si a, mi 13 liam hi",
-          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, zingsang nai 2:15 kimah a nihvei kahna om kik hi. Ukraine ukpite in mi 1 si-in mi 13 liam hi ci uh a, Desnianskyi leh Dniprovskyi veng ah inn sia in khuapi mun tampi ah tui leh mei tawp hi. Russia in ballistic missile leh drone 73 khah a, drone 56 kapkhiat hi ci-in Ukraine vanleng galkapte in gen uh a, Russia in Kyiv a mei leh sa bawlna ka hi ci ahi zongin a tuam in kician sakna om lo lai hi. December 30 zan pan leh January 5 zan pan kidona tawpna dang nih bawl ding geel uh hi.",
+          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, zingsang nai 2:15 kimah a nihvei kahna om kik hi. Ukraine ukpite in mi 1 si-in mi 13 liam hi ci uh a, Desnianskyi leh Dniprovskyi veng ah inn sia in khuapi mun tampi ah tui leh mei tawp hi; zingsang lamah inn 265,000 kim ah mei a hoih kik ta hi ci uh hi. Russia in ballistic missile leh drone 73 khah a, drone 56 kapkhiat hi ci-in Ukraine vanleng galkapte in gen uh a, Russia in Kyiv a mei leh sa bawlna ka hi ci ahi zongin a tuam in kician sakna om lo lai hi. December 30 zan pan leh January 5 zan pan kidona tawpna dang nih bawl ding geel uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -61,6 +61,38 @@
           ]
         },
         {
+          "category": "Asia",
+          "place": "Faridpur / Benapole, Bangladesh",
+          "title": "Hasina a huh mite 15,000 kim Faridpur ah lungphona bawl uh hi",
+          "text": "Bangladesh makai lui Sheikh Hasina a huh Awami League mite 15,000 kim Saturday ni-in Faridpur ah kikhawm uh a, pawlkhat in Molotov cocktail khia in lampi sum lakna mun leh nate mei tawh ka uh hi ci-in police in AFP kiangah gen hi. Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl in gen a, police in gamgi ah venna khauhsak in a langpang BNP pawl in a huh mite a kham ding gen uh hi. Hasina pen a om lohna ah sihna thu a khensat khin a, a ciah kik ciangin bang piang ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "AFP via Malay Mail",
+              "url": "https://www.bangsar.net.my/molotov-cocktails-machetes-thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Ethiopia / Sudan gamgi",
+          "title": "Sudan: Ethiopia kahna pen gal tangkona hi; Ethiopia in nial hi",
+          "text": "Sudan gamdang vaihawm ukpi Mohieddin Salem in Saturday ni-in RSF pawlte tungtawnin Ethiopia in a gam a kahna pen gal tangkona hi ci a, gamdang huhna a ngen hi. Sudan galkapte in Friday ni-in RSF te in Ethiopia pan gamgi kan in Gedaref a ka uh hi ci uh ahi zongin Ethiopia in a gam pan kahna a kipan hi cih nial a, kidona tawpna leh thu kikumna a ngen hi. UN Security Council in December 28 ni-in hih thu a ding kikhopna bawl ding hi ci uh a, kua genna man hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Addis Standard",
+              "url": "https://addisstandard.com/sudans-foreign-minister-calls-border-attack-declaration-of-war-military-says-army-prepares-rsf-counterattacks/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/"
+            }
+          ]
+        },
+        {
           "category": "Africa",
           "place": "Chad / Nigeria",
           "title": "Chad ah Boko Haram kahna in galkap 56 si hi",
@@ -73,26 +105,58 @@
           ]
         },
         {
-          "category": "Africa",
-          "place": "Ethiopia / Sudan gamgi",
-          "title": "Ethiopia in Sudan gamgi kidona lauhuai hi ci a, a gam pan kahna nial hi",
-          "text": "Ethiopia in Saturday ni-in a nitumna lam gamgi kiangah Sudan galkapte leh RSF pawlte kidona a khang semsem pen lauhuai hi ci hi. Sudan galkapte in RSF te in Ethiopia gam panin a ka uh hi ci uh ahi zongin Ethiopia gamdang vaihawm ukpite in hih genna nial uh a, a gam pen kidona a ding zang lo ding hi ci uh hi. Ethiopia in tu laitak kidona tawpna leh thu kikumna a ngen hi; kua genna man hiam cih kician lo lai hi.",
+          "category": "Khuahun",
+          "place": "Esmeraldas, Ecuador / San Gabán, Peru",
+          "title": "Ecuador lei kiasukna ah mi 17 si a, Peru ah mi 73 si hi",
+          "text": "Ecuador leitaw-lam Esmeraldas gamah guah lian hangin lei kiasuk in mi 17 si hi ci-in ukpi Roberto Luque in Friday ni-in gen hi; guah pen Thursday pan Friday dong zu a, tui khang in inn sia in lampi kham hi. Ecuador ukpi in El Niño hangin ni 90 gam bup haksatna tangko khin a, mi tul tampi a tuak uh hi. Peru San Gabán kiang lei kiasukna ah zong a si mi 73 pha ta a, mi 60 kimu lo lai in guah zu lai hangin huhna mite in a zong zom lai uh hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/"
+              "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+            },
+            {
+              "name": "AFP via Malay Mail",
+              "url": "https://www.bangsar.net.my/peru-mudslide-death-toll-climbs-to-73-with-60-still-missing-as-heavy-rain-hampers-rescuers/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Playa Covarrubias, Cuba / United States",
+          "title": "Cuba kiangah America galkap long kimu a, kahna lauhuaina khang hi",
+          "text": "America galkap long Hershel “Woody” Williams pen Christmas hunin Cuba tuipi kiangah kimu a, December 24 ni a kilak video pen Reuters in a man hi ci-in kician sak hi. Long pen Playa Covarrubias pan kilometre 12 kimah om a, a tungah helicopter zong kimu hi. America in Cuba a ka thei ding thuthang hangin mipi lunghimawh uh ahi zongin America galkap ukpite in long a omna hang gen lo lai uh a, kahna gelna a kician om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Ras Isa, Yemen",
+          "title": "Yemen Ras Isa ah sathau long ka uh a, a si mi zah kician lo hi",
+          "text": "Friday ni-in Yemen Ras Isa tuipi khua ah sathau a suahkhia long khat vanleng in ka hi ci-in Yemen galkap thuthang mite in Reuters kiangah gen uh hi. Houthi thuthang Al Masirah in mi 2 si-in mi 10 liam hi ci a, Xinhua in mi 1 si-in mi 10 liam hi ci-in gen a, a si mi zah kician lo lai hi. Saudi a makaih pawlte in Saturday ni-in thukham a zui lo in a lut long thum tungah nasep bawl hi ci uh a, mipi a ngim in ka lo hi ci-in nial uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/vessel-struck-yemens-ras-isa-port-military-sources-say-2026-12-25/"
             }
           ]
         },
         {
           "category": "Cidamna",
           "place": "DR Congo",
-          "title": "Congo Ebola natna ah a si mi 7,000 val pha ta hi",
-          "text": "DR Congo ah Ebola natna hangin a si mi pen 7,000 val pha ta hi ci-in ukpite thuthang a zui in Reuters in Saturday ni-in gen hi. Hih pen a si mi zah a khang semsemna kilang a, natna a bei nai lo hi. A kician a si mi zah leh a ngah mi zah thak pen hih thuthang ah gen lo lai uh hi.",
+          "title": "Congo Ebola natna ah mi 7,021 si ta hi",
+          "text": "DR Congo ah Ebola natna hangin a si mi pen 7,021 pha ta a, a ngah mi 13,946 om hi ci-in cidamna ukpite thuthang a zui in AP leh Reuters in Saturday ni-in gen uh hi. December 15 ni-in a si mi 6,635 leh a ngah mi 13,278 om a, natna pen gam 8 sungah kizel in a khang semsem hi. Hih Bundibugyo Ebola a ding a kician vaccine leh zatui om lo lai hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+            },
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/article_75cc792f-54e3-570d-9225-9c5eac997cb0.html"
             }
           ]
         },
@@ -125,22 +189,6 @@
           ]
         },
         {
-          "category": "Khuahun",
-          "place": "San Gabán, Puno, Peru",
-          "title": "Peru lei kiasukna ah mi 73 si a, mi 60 kimu lo lai hi",
-          "text": "Peru leitaw-nisuahna lam San Gabán kiangah Monday zan lei kiasuk in lampi a mawtawte a vuk khit ciangin, a si mi 73 pha ta hi ci-in khuapi makai Antonio Escobar in Friday ni-in AFP kiangah gen hi. Mi 71 liam a, mi 60 kimu lo lai hi ci-in ukpite in gen uh a, inn 19 sia in lampi kilometre 2 kim si hi; guah zu lai hangin huhna mite in a zong zom lai uh hi. Ukpi pawl tuamtuamte a si mi zah genna kibang lo a, a zah a tawpna kician lo lai hi.",
-          "sources": [
-            {
-              "name": "AFP via Malay Mail",
-              "url": "https://www.bangsar.net.my/peru-mudslide-death-toll-climbs-to-73-with-60-still-missing-as-heavy-rain-hampers-rescuers/"
-            },
-            {
-              "name": "Xinhua",
-              "url": "https://www.havananews.net/news/279525218/death-toll-from-mudslide-in-southern-peru-rises-to-73"
-            }
-          ]
-        },
-        {
           "category": "America",
           "place": "Porto Belo, Santa Catarina, Brazil",
           "title": "Brazil a upate omna inn mei in ka a, mi 14 si hi",
@@ -157,62 +205,18 @@
           ]
         },
         {
-          "category": "Asia",
-          "place": "Benapole, Bangladesh / India",
-          "title": "Sheikh Hasina December 28 ni ciah kik ding a, Bangladesh in venna khauhsak hi",
-          "text": "Bangladesh makai lui Sheikh Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl Awami League in gen hi. Hasina pen 2024 kum lungphona khit ciangin India ah tai a, a om lohna ah thukhenna in sihna thu a khensat khin hi. A ciah kikna a ding Bangladesh in gamgi leh vanleng khua venna khauhsak a, bang piang ding hiam cih kician lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Seoul, South Korea / United States",
-          "title": "South Korea in nuclear submarine bawl kipan ding hi",
-          "text": "South Korea in nuclear hatna a zang tuipi nuai long (submarine) bawlna kipan ding a, a ding sum leh a gelna kipan khin hi ci-in Makai Lee Jae Myung in Saturday ni-in gen hi. Hih long a ding enriched uranium pen America pan a ngah kul a, gam nih ukpite in thu kikum zom ding uh hi. North Korea in zong tuipi nuai long leh missile a bawl hangin South Korea in a gam venna khauhsak nadingin hih nasep bawl hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/"
-            }
-          ]
-        },
-        {
           "category": "Europe",
           "place": "Stockholm, Sweden",
-          "title": "Sweden kumpipa Christmas thugen: kilemna leh khuahun a ding kithuah ding hi",
-          "text": "Sweden Kumpipa Carl XVI Gustaf in a Christmas thugenna ah gamdang thukham zahtakna, kidona venna leh khuahun kikhelna a ding gamte kithuah ding hi ci hi. Sweden ah thau kahna pen kum nihna a kimkhat kiam a, 2026 kum kha 11 sungin kahna 71 om hi ci-in police thuthang in gen hi. SMHI in Saturday nitak pan Sunday dong Norrland mun tampi, Gävleborg mun neu khat zong kihel, lampi a namna (ishalka) a ding a eng kidopna pia a, Uppsala ah Christmas ni-in tui pipe sia hangin mi tul tampi in tui ngah lo uh hi.",
+          "title": "Sweden: Norrland ah lampi namna kidopna khang a, hemvändarkväll stökig hi",
+          "text": "SMHI in Saturday nitak pan Sunday dong Norrland mun tampi, Gävleborg mun neu khat zong kihel, lampi a namna (ishalka) a ding a eng kidopna a khang sak hi; guah a khal thei pen a khal lampi tungah a zu ding hangin kidawm ding hi ci uh hi. Christmas ni zan hemvändarkväll ah polisregion Väst ah mi 70 kim zu khamna hangin man uh a, mi 30 val kiman in kisualna thu 30 kim om hi ci-in police in gen hi. Sweden Kumpipa Carl XVI Gustaf in a Christmas thugenna ah gamdang thukham zahtakna, kilemna leh khuahun a ding kithuah ding gen hi.",
           "sources": [
             {
               "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/106-134"
-            },
-            {
-              "name": "World in Summary (Sweden)",
-              "url": "https://worldinsummary.com/se/en/sections/sweden/"
+              "url": "https://texttv.nu/106/stokig-hemvandarkvall-i-vast-37556664"
             },
             {
               "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/106-134"
-            }
-          ]
-        },
-        {
-          "category": "Kimawlna",
-          "place": "England",
-          "title": "Boxing Day: Premier League kimawlna sagih om ding hi",
-          "text": "Saturday December 26 Boxing Day ni-in England Premier League kimawlna sagih om ding hi: Aston Villa leh Leeds United pen England hun nai 12:30 (Sweden hun nai 13:30) ah kimawl ding a, Hull City leh Liverpool nai 17:30, Newcastle United leh Manchester City nai 20:00 ah kimawl ding uh hi. Arsenal pen Manchester City sangin point 6 in sang zaw a, Sunday ni-in Crystal Palace ah pai ding hi.",
-          "sources": [
-            {
-              "name": "football.london",
-              "url": "https://www.football.london/premier-league/boxing-day-premier-league-fixtures-35100106"
-            },
-            {
-              "name": "UK Wire (Sky Sports, Premier League)",
-              "url": "https://ukwire.uk/2026/12/26/boxing-day-premier-league-2026/"
+              "url": "https://texttv.nu/107-114"
             }
           ]
         }
@@ -2021,6 +2025,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T10:24:00+01:00",
+  "updated": "2026-12-26T12:24:00+01:00",
   "url": "https://zominews.github.io/"
 }
