@@ -7,12 +7,12 @@
         {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Russia",
-          "title": "Ukraine Christmas kidona tawpna bei ta a, a lang nih in mawhsak tuak uh hi",
-          "text": "America in a bawl Ukraine leh Russia Christmas ni nih kidona tawpna pen Friday zanin bei ta hi. Ukraine in December 24 ni Donetsk ah Russia kahna hangin mi 2 si a, mi 6 liam hi ci a, Russia in Ukraine in tawpna a palsatna 3,000 val om hi ci hi; a lang nih genna kician sakna om lo hi. A lian long-range kahna om lo a, tawpna a tangpi in om hi ci uh a, December 31 pan January 2 dong leh January 6 pan 8 dong tawpna dang nih bawl ding geel uh hi.",
+          "title": "Christmas kidona tawpna bei khit nai khat ah Kyiv ah ballistic missile ka uh hi",
+          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim, Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, khuapi makai Vitali Klitschko in mipi bukna munah om ding gen hi. Klitschko in khuapi a thupi vante kahna tuak hi ci a, a kician gen lo a, mi si leh liam genna om lo lai hi. Tawpna hun sungin a gamla pan kahna lian om lo ahi zongin a lang nih in khat in khat palsatna tampi mawhsak tuak uh a, December 31 pan January 2 dong leh January 6 pan 8 dong tawpna dang nih bawl ding geel uh hi.",
           "sources": [
             {
-              "name": "AP via Isla Public",
-              "url": "https://www.islapublic.org/2026-12-25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
             },
             {
               "name": "The Times",
@@ -23,8 +23,8 @@
         {
           "category": "Myanmar / Zogam",
           "place": "Mindat, Chin State / Myanmar",
-          "title": "Mindat kua in uk hiam kician lo lai a, SAC Christmas tawpna bei ding hi",
-          "text": "Myanmar SAC in vanleng kahna hat khit ciangin Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna bek hi-in a tuam in kician sakna om lo lai hi, khuapi kua in uk taktak hiam cih kician lo lai hi. Chinland Brotherhood in December 24 dong khuapi sungah kidona om lai hi ci khin a, Mindat Township vanleng kahna ah mipi 8 si hi cih zong thuthang khat bek pan hi. SAC in a tangko Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ding a, December 28 pan 30 dong kilemna thu kikumna kipat ding ci uh hi.",
+          "title": "Mindat kua in uk hiam kician lo lai a, SAC Christmas tawpna bei ta hi",
+          "text": "Myanmar SAC in vanleng kahna hat khit ciangin Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna bek hi-in a tuam in kician sakna om lo lai hi, khuapi kua in uk taktak hiam cih kician lo lai hi. Chinland Brotherhood in December 24 dong khuapi sungah kidona om lai hi ci khin a, Mindat Township vanleng kahna ah mipi 8 si hi cih zong thuthang khat bek pan hi. SAC in a tangko Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 (Myanmar hun) in bei ta a, kahna thak genna om lo lai a, December 28 pan 30 dong kilemna thu kikumna kipat ding ci uh hi.",
           "sources": [
             {
               "name": "The Irrawaddy via Intel Mapper",
@@ -33,6 +33,22 @@
             {
               "name": "Burma News International via Intel Mapper",
               "url": "https://intelmapper.com/e/tg_bnionline_9080.html"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Porvoo / Gulf of Finland, Finland",
+          "title": "Finland vanah Russia galkap vanleng lut hi ci-in ummawhna thak om hi",
+          "text": "Finland in Wednesday ni a kapkhiat pen puakna a nei Russia Kh-101 cruise missile hi thei mahmah hi ci-in Friday ni-in gen khit nai tawmkhat ah, Friday nitak Porvoo kiang Gulf of Finland tungah Russia galkap vanleng khat in Finland van gamgi a kan hi ci-in ummawhna thak om hi. Venna vaihawm makai Antti Häkkänen in hih thu thupi sak a, suina kipan pah hi ci hi. Moscow in hih thu nihte tungah genna pia lo lai a, missile pen Finland a ngim in a ka hi cih thu om lo lai hi ci-in Makai Alexander Stubb in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters via KWSN",
+              "url": "https://kwsn.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-a-russian-cruise-missile/"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/world/europe/article/finland-suspected-drone-russia-pqr90g8g3"
             }
           ]
         },
@@ -93,6 +109,18 @@
           ]
         },
         {
+          "category": "Asia",
+          "place": "Damascus, Syria",
+          "title": "Damascus taxi puakna ah mi 3 si a, mi 7 liam hi",
+          "text": "Syria khuapi Damascus a Mazzeh veng, gamdang zum leh UN zum omna munah, venna mun kiangah taxi khat puak a, mi 3 si-in mi 7 liam hi ci-in Syria cidamna vaihawmte thu SANA in gen hi. Venna thuthang mi khat in AFP kiangah taxi nunglam ah puakna van koih hi ci a, ukpite in a kiim khak in sui uh hi. Kua in a bawl hiam cih kician lo lai a, pawl khat in zong a bawlna sang lo lai hi.",
+          "sources": [
+            {
+              "name": "AFP via Newsgather",
+              "url": "https://newsgather.com/news/three-dead-as-syria-security-source-reports-damascus-car-bomb-c632722a61d74f760fa1ec97aef89f2a"
+            }
+          ]
+        },
+        {
           "category": "Sum leh pai",
           "place": "Strait of Hormuz / Oman",
           "title": "Hormuz ah long kahna om ahi zongin sathau man $90.80 ah om hi",
@@ -121,22 +149,10 @@
           ]
         },
         {
-          "category": "Africa",
-          "place": "Tripoli, Libya",
-          "title": "Libya Tripoli vanleng khua kum 12 khit ciangin hong kik hi",
-          "text": "Libya in Tripoli International Airport pen kum 12 val khak khit ciangin December 24 ni-in hong kik hi. Makai Abdulhamid Dbeibah in Terminal 1 pen mipi a ding kiging khin a, Terminal 2 bawlna kipan ding hi ci hi. December 25 ni Benghazi pan vanleng masa tung ding a, gamdang vanleng a ding hun tangko om lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters via MWC Radio",
-              "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/libyan-authorities-reopen-tripoli-international-airport-after-12-years-of-closure/1564382/"
-            }
-          ]
-        },
-        {
           "category": "Europe",
           "place": "Stockholm, Sweden",
           "title": "Sweden kumpipa Christmas thugen: kilemna leh khuahun a ding kithuah ding hi",
-          "text": "Sweden Kumpipa Carl XVI Gustaf in a Christmas thugenna ah gamdang thukham zahtakna, kidona venna leh khuahun kikhelna a ding gamte kithuah ding hi ci hi. Sweden ah thau kahna pen kum nihna a kimkhat kiam a, 2026 kum kha 11 sungin kahna 71 om hi ci-in police thuthang in gen hi. Uppsala ah Christmas ni-in tui pipe sia hangin mi tul tampi in tui ngah lo uh hi.",
+          "text": "Sweden Kumpipa Carl XVI Gustaf in a Christmas thugenna ah gamdang thukham zahtakna, kidona venna leh khuahun kikhelna a ding gamte kithuah ding hi ci hi. Sweden ah thau kahna pen kum nihna a kimkhat kiam a, 2026 kum kha 11 sungin kahna 71 om hi ci-in police thuthang in gen hi. SMHI in Saturday nitak pan Sunday dong Norrland mun tampi, Gävleborg mun neu khat zong kihel, lampi a namna (ishalka) a ding a eng kidopna pia a, Uppsala ah Christmas ni-in tui pipe sia hangin mi tul tampi in tui ngah lo uh hi.",
           "sources": [
             {
               "name": "SVT Text via TextTV",
@@ -145,6 +161,10 @@
             {
               "name": "World in Summary (Sweden)",
               "url": "https://worldinsummary.com/se/en/sections/sweden/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/106-134"
             }
           ]
         },
@@ -173,18 +193,6 @@
             {
               "name": "Ebola.help",
               "url": "https://ebola.help/en/updates/2026-12-24/"
-            }
-          ]
-        },
-        {
-          "category": "Technology",
-          "place": "Milan, Italy",
-          "title": "Italy Nexi sum piakna thuthang hacker te in gu hi",
-          "text": "Italy sum piakna pawl Nexi in December 10 ni a theih hacker lutna ah sum piakna thuthang leh card thuthangte kigu hi ci-in a blog ah gen hi. Italy gam technology venna vaihawmte in kum bei pawi hunin AI a zang hacker kahna a tam ding hi ci-in kidop ding gen uh hi. Kua in a gu hiam cih kician lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/"
             }
           ]
         },
@@ -2009,6 +2017,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T00:19:32+01:00",
+  "updated": "2026-12-26T02:20:00+01:00",
   "url": "https://zominews.github.io/"
 }
