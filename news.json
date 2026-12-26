@@ -7,8 +7,8 @@
         {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Russia",
-          "title": "Kyiv ah missile kahna nihvei om a, mi 11 liam hi",
-          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, zingsang nai 2:15 kimah a nihvei kahna om kik hi. Desnianskyi veng a dawl 5 inn khat sia a, mi 11 liam hi ci-in khuapi galkap ukpite in gen uh a, khuapi a thupi vante kahna tuak in mun tampi ah mei leh tui tawp hi. Russia in Kyiv a Darnytsia mei leh sa bawlna ka hi ci ahi zongin Ukraine ukpite in tua mun taktak hi cih a kician in sang lo lai uh hi; Ukraine in Russia in kidona tawpna vei 7,383 palsat hi ci a, Russia in Ukraine in vei 3,556 palsat hi ci-in khat in khat mawhsak uh a, a zah taktak kician lo lai hi. December 30 pan leh January 6 pan tawpna dang nih bawl ding geel uh hi.",
+          "title": "Kyiv ah missile kahna in mi 1 si a, mi 13 liam hi",
+          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, zingsang nai 2:15 kimah a nihvei kahna om kik hi. Ukraine ukpite in mi 1 si-in mi 13 liam hi ci uh a, Desnianskyi leh Dniprovskyi veng ah inn sia in khuapi mun tampi ah tui leh mei tawp hi. Russia in ballistic missile leh drone 73 khah a, drone 56 kapkhiat hi ci-in Ukraine vanleng galkapte in gen uh a, Russia in Kyiv a mei leh sa bawlna ka hi ci ahi zongin a tuam in kician sakna om lo lai hi. December 30 zan pan leh January 5 zan pan kidona tawpna dang nih bawl ding geel uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -73,6 +73,42 @@
           ]
         },
         {
+          "category": "Africa",
+          "place": "Ethiopia / Sudan gamgi",
+          "title": "Ethiopia in Sudan gamgi kidona lauhuai hi ci a, a gam pan kahna nial hi",
+          "text": "Ethiopia in Saturday ni-in a nitumna lam gamgi kiangah Sudan galkapte leh RSF pawlte kidona a khang semsem pen lauhuai hi ci hi. Sudan galkapte in RSF te in Ethiopia gam panin a ka uh hi ci uh ahi zongin Ethiopia gamdang vaihawm ukpite in hih genna nial uh a, a gam pen kidona a ding zang lo ding hi ci uh hi. Ethiopia in tu laitak kidona tawpna leh thu kikumna a ngen hi; kua genna man hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "DR Congo",
+          "title": "Congo Ebola natna ah a si mi 7,000 val pha ta hi",
+          "text": "DR Congo ah Ebola natna hangin a si mi pen 7,000 val pha ta hi ci-in ukpite thuthang a zui in Reuters in Saturday ni-in gen hi. Hih pen a si mi zah a khang semsemna kilang a, natna a bei nai lo hi. A kician a si mi zah leh a ngah mi zah thak pen hih thuthang ah gen lo lai uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Gurez / Srinagar, Indian Kashmir, India",
+          "title": "Indian Kashmir vukpi ah mi 7 si hi",
+          "text": "Indian Kashmir ah Saturday ni-in vuk a kiasukna (avalanche) hangin Gurez munah mi 3 si a, lampi ah suang lian khat in mawtaw a tuhna hangin zin mi 4 si hi ci-in Reuters in gen hi. December kha sung guah leh vuk a zu pen kum tampi sunga a tam pen khat hi a, December 28 dong vuk a zu lai thei hi ci-in khuahun ukpite in gen uh hi. Srinagar vanleng khua ah Saturday ni vanleng zinna khawl sak uh a, inn 7-8 kim sia hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Porvoo / Gulf of Finland, Finland",
           "title": "Finland vanah Russia galkap vanleng lut hi ci-in ummawhna thak om hi",
@@ -85,18 +121,6 @@
             {
               "name": "The Times",
               "url": "https://www.thetimes.com/world/europe/article/finland-suspected-drone-russia-pqr90g8g3"
-            }
-          ]
-        },
-        {
-          "category": "Khuahun",
-          "place": "Esmeraldas, Ecuador",
-          "title": "Ecuador lei kiasukna ah mi 17 si hi",
-          "text": "Ecuador nisuahna-lam Esmeraldas gam, Esmeraldas leh Atacames munah guah lian hangin lei kiasuk a, mi 17 si hi ci-in vaihawm makai Roberto Luque in Friday ni-in gen hi. Thursday pan Friday dong guah zu a, tui khang in inn sia a, lampi khak hi. El Niño hangin Ecuador in ni 90 sung gam bup lauhuaina tangko khin a, huhna nasep om lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
             }
           ]
         },
@@ -145,34 +169,14 @@
           ]
         },
         {
-          "category": "Technology",
-          "place": "Washington, United States / Beijing, China",
-          "title": "Trump in AI chip thukham khutpih ding a, China in a lehdoh ding gen hi",
-          "text": "America President Donald Trump in China in America a AI chip hat penpen te a ngah zawh loh nading thukham khutpih ding hi ci a, Congress in hih thukham pen khatvei zong nialna om loin khensat khin hi. China in hih pen sum leh technology thu a galkapna bangin zang hi ci a, thukham a kipat leh a lehdohna khauhtak bawl ding hi ci hi. China in rare earth khakna khauhsak thei hi ci-in Reuters in gen a, a taktak bang hih ding hiam cih kician lo lai hi.",
+          "category": "Asia",
+          "place": "Seoul, South Korea / United States",
+          "title": "South Korea in nuclear submarine bawl kipan ding hi",
+          "text": "South Korea in nuclear hatna a zang tuipi nuai long (submarine) bawlna kipan ding a, a ding sum leh a gelna kipan khin hi ci-in Makai Lee Jae Myung in Saturday ni-in gen hi. Hih long a ding enriched uranium pen America pan a ngah kul a, gam nih ukpite in thu kikum zom ding uh hi. North Korea in zong tuipi nuai long leh missile a bawl hangin South Korea in a gam venna khauhsak nadingin hih nasep bawl hi ci uh hi.",
           "sources": [
             {
-              "name": "Reuters via MWC Radio",
-              "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports/1564372/"
-            },
-            {
-              "name": "AP via WVLT",
-              "url": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/"
-            }
-          ]
-        },
-        {
-          "category": "Sum leh pai",
-          "place": "Strait of Hormuz / Oman",
-          "title": "Hormuz ah long kahna om ahi zongin sathau man $90.80 ah om hi",
-          "text": "Brent sathau man pen barrel khat $90.80 in nipi bei a, America sathau $80.93 ahi hi. Oman kiangah sathau long khat kahna a thuak a, India long nasep mi 2 kimu lo a, mi 3 liam hi. Iran in long tampi in mine a su kha hi ci a, America in hih genna man lo hi ci a, kician lo lai hi; Hormuz kantanna long a kiam hi.",
-          "sources": [
-            {
-              "name": "StockVolt (The National)",
-              "url": "https://stockvolt.com/stories/oil-settles-roughly-flat-for-the-week-as-gulf-ship-attacks-continue-and-the-us-d-8fd65f"
-            },
-            {
-              "name": "WiseWallet",
-              "url": "https://wisewallet.eu/news/iran-guards-threaten-gulf-oil-output-tanker-mine-claims-bessent-dec-25-2026"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/"
             }
           ]
         },
@@ -193,22 +197,6 @@
             {
               "name": "SVT Text via TextTV",
               "url": "https://texttv.nu/106-134"
-            }
-          ]
-        },
-        {
-          "category": "Cidamna",
-          "place": "Bangladesh",
-          "title": "Bangladesh measles natna ah mi 1,495 si ta hi",
-          "text": "Bangladesh ah measles natna hangin a si mi pen 1,495 pha ta hi ci-in cidamna ukpite (DGHS) in December 25 ni-in gen uh hi: mi 107 pen a kician measles hi a, mi 1,388 pen measles bang natna hi ci-in koih uh hi. Nai 24 sungin a ngah ummawh mi 858 thak om a, a vekin ummawh mi 291,823 pha ta hi. Naupang million 22 kim vaccine pia khin uh ahi zongin natna a bei nai lo hi.",
-          "sources": [
-            {
-              "name": "The Business Standard",
-              "url": "https://www.tbsnews.net/bangladesh/health/measles-death-toll-reaches-1495-2-more-children-die-24hrs-1642846"
-            },
-            {
-              "name": "Gavi",
-              "url": "https://www.gavi.org/vaccineswork/bangladesh-fighting-hard-quell-nine-month-old-measles-epidemic"
             }
           ]
         },
@@ -2033,6 +2021,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T08:18:45+01:00",
+  "updated": "2026-12-26T10:24:00+01:00",
   "url": "https://zominews.github.io/"
 }
