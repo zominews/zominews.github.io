@@ -7,8 +7,8 @@
         {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Russia",
-          "title": "Christmas kidona tawpna bei khit nai khat ah Kyiv ah ballistic missile ka uh hi",
-          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim, Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, khuapi makai Vitali Klitschko in mipi bukna munah om ding gen hi. Klitschko in khuapi a thupi vante kahna tuak hi ci a, a kician gen lo a, mi si leh liam genna om lo lai hi. Tawpna hun sungin a gamla pan kahna lian om lo ahi zongin a lang nih in khat in khat palsatna tampi mawhsak tuak uh a, December 31 pan January 2 dong leh January 6 pan 8 dong tawpna dang nih bawl ding geel uh hi.",
+          "title": "Kyiv ah missile kahna nihvei om a, inn sia in mei leh tui tawp hi",
+          "text": "America in a bawl Ukraine leh Russia Christmas nai 48 kidona tawpna pen Friday zan nai 11:01 (Kyiv hun) in bei a, tua khit nai khat kim Saturday zingsang nai 12:05 kimah Kyiv ah puakna aw kiza a, zingsang nai 2:15 kimah a nihvei kahna om kik hi. Desnianskyi veng a dawl 5 inn khat sia a, khuapi a thupi vante kahna tuak in mun tampi ah mei leh tui tawp hi ci-in ukpite in gen uh hi. Tu dongin mi si leh liam genna om lo lai a, December 30 pan leh January 6 pan tawpna dang nih bawl ding geel uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -17,6 +17,10 @@
             {
               "name": "The Times",
               "url": "https://www.thetimes.com/world/europe/article/russia-ukraine-ceasefire-christmas-2026-76nl56nlt"
+            },
+            {
+              "name": "AFP via NAMPA",
+              "url": "https://www.nampa.org/text/23098844"
             }
           ]
         },
@@ -33,6 +37,18 @@
             {
               "name": "Burma News International via Intel Mapper",
               "url": "https://intelmapper.com/e/tg_bnionline_9080.html"
+            }
+          ]
+        },
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Guilin, China / Naypyidaw, Myanmar",
+          "title": "Min Aung Hlaing December 27 pan 29 dong China ah zin ding hi",
+          "text": "Myanmar galkap ukna makai Min Aung Hlaing pen December 27 pan 29 dong China gam Guilin khuapi ah gam tampi kikhopna ah pai ding a, China ukpite tawh thu kikum ding hi ci-in Reuters in gen hi. February 5 pan 9 dong Naypyidaw ah kilemna thu kikumna lian bawl ding geel uh a, hih zinna in China tawh kizopna khauhsakna kilang hi. Kidona a tawp nading taktak piang ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/myanmars-military-backed-leader-visit-china-ahead-peace-conference-2026-12-26/"
             }
           ]
         },
@@ -65,18 +81,6 @@
           ]
         },
         {
-          "category": "Asia",
-          "place": "Sulawesi, Indonesia",
-          "title": "Indonesia Sulawesi ah zinling hatna 5.5 om hi",
-          "text": "Indonesia Sulawesi gam Minahasa kiangah Saturday zingsang zinling hatna 5.5 om hi ci-in European-Mediterranean Seismological Centre (EMSC) in gen hi. Zinling pen lei nuai km 35 thukna ah piang a, Palu khuapi saklam km 199 kiang ahi hi. Tu dongin mi sihna ahi zongin inn siatna lian genna om lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/"
-            }
-          ]
-        },
-        {
           "category": "Africa",
           "place": "Gedaref, Sudan / Ethiopia",
           "title": "Sudan in Ethiopia tawh gamgi khak a, Gedaref ah kidona om hi",
@@ -105,6 +109,22 @@
             {
               "name": "Fox News",
               "url": "https://foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Washington, United States / Beijing, China",
+          "title": "Trump in AI chip thukham khutpih ding a, China in a lehdoh ding gen hi",
+          "text": "America President Donald Trump in China in America a AI chip hat penpen te a ngah zawh loh nading thukham khutpih ding hi ci a, Congress in hih thukham pen khatvei zong nialna om loin khensat khin hi. China in hih pen sum leh technology thu a galkapna bangin zang hi ci a, thukham a kipat leh a lehdohna khauhtak bawl ding hi ci hi. China in rare earth khakna khauhsak thei hi ci-in Reuters in gen a, a taktak bang hih ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters via MWC Radio",
+              "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports/1564372/"
+            },
+            {
+              "name": "AP via WVLT",
+              "url": "https://www.wvlt.tv/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-advanced-us-computing-chips/"
             }
           ]
         },
@@ -193,22 +213,6 @@
             {
               "name": "Ebola.help",
               "url": "https://ebola.help/en/updates/2026-12-24/"
-            }
-          ]
-        },
-        {
-          "category": "Kimawlna",
-          "place": "Boston / New York, United States",
-          "title": "NBA Christmas: Celtics in Heat 131-85 in zo a, Spurs in Knicks zo hi",
-          "text": "NBA Christmas kimawlna ah Boston Celtics in Miami Heat 131-85 in zo mahmah hi. San Antonio Spurs in New York Knicks 93-91 in zo a, Victor Wembanyama in point 41 leh rebound 13 ngah hi. Knicks pen a zawh lohna li a zom a, Spurs in Sunday ni Atlanta tawh kimawl ding hi.",
-          "sources": [
-            {
-              "name": "USA Today",
-              "url": "https://www.usatoday.com/story/sports/nba/2026/12/25/nba-christmas-games-winners-losers-analysis/93378655007/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/sports/basketball/spurs-hold-off-knicks-win-nba-finals-rematch--flm-2026-12-25/"
             }
           ]
         }
@@ -2017,6 +2021,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T02:20:00+01:00",
+  "updated": "2026-12-26T04:18:47+01:00",
   "url": "https://zominews.github.io/"
 }
