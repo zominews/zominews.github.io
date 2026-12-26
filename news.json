@@ -1,6 +1,236 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "label": "27 December 2026",
+      "items": [
+        {
+          "category": "Europe",
+          "place": "Belgrade, Serbia",
+          "title": "Serbia in tuni president thak teel ding uh hi",
+          "text": "Sunday ni-in Serbia mipi million 6.4 val in president thak a teel ding uh hi; sangnaupangte a huh chemistry sangsia Radomir Saicic pen a zo ding a kilamen pen hi ci-in Reuters in gen hi. A kidemte pen ukpi lui Ivica Dacic leh sumbawl mi Bogoljub Karic hi uh hi. December 12 ni Belgrade kiang galvan bawlna puakna ah mi 20 si-in inn tampi sia a, hih thu in teelna a tuam sak hi; teelna pen zingsang nai 7 pan nitak nai 8 dong om ding hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Tel Aviv / Gaza / Beirut, Lebanon",
+          "title": "Tel Aviv lungphona ah police tawh kidawng a, Gaza ah mi 8 si hi",
+          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, lampi lian kham in mei tawh ka in police tawh kidawng uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona pen a satna om lo ding gen ahi zongin, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah zong Saturday ni Israel kahna hangin naupang neu khat kihel Palestinian mi 8 si hi ci-in Gaza Civil Defense in gen a, Israel in galvan a nei mite a ka uh hi ci hi; Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Mietkie-Kolonia, Poland / Kyiv, Ukraine",
+          "title": "Poland ah Russia drone kia a, Kyiv ah tui leh mei haksatna om lai hi",
+          "text": "Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi. Ukraine makai Zelenskiy in Russia in North Korea ballistic missile 11 zang a, Kum Thak ma-in kahna lian dang a gel lai uh hi ci-in a thuthang ukpi in hilh hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/"
+            },
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk?cid=external-feeds_iluminar_meta"
+            }
+          ]
+        },
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat / Falam, Chin State",
+          "title": "Mindat kua in uk hiam kician lo lai a, Falam kilemna kikhopna zingciang kipan ding hi",
+          "text": "Myanmar SAC in December 24 ni-in Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna hi-in a tuam in kician sakna om lo lai hi; galdo pawl tawh a nai mi khat in tua nitak kidona aw a tawp khit ciangin khuapi a la khin uh hi ci-in a um thu gen ahi zongin, khuapi kua in uk taktak hiam cih kician lo lai hi. Chin People's Army leh Arakan Army lam genna a kician om lo lai a, Matupi lamah galkap nawkna khang hi ci-in thuthangte in gen uh hi. December 28 pan 30 dong Falam ah Chin State kilemna thu kikumna om ding ci uh a, SAC Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ta hi.",
+          "sources": [
+            {
+              "name": "Burma Insight (The Irrawaddy)",
+              "url": "https://burmainsight.com/junta-retakes-mindat-southern-chin-matupi-under-pressure/"
+            },
+            {
+              "name": "m.CDM",
+              "url": "https://moemaka.net/eng/2026/12/december-26-2026-m-cdm-domestic-news/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Lake Chad, Chad",
+          "title": "Boko Haram kahna ah Chad galkap 56 si hi",
+          "text": "Thursday ni-in Lake Chad gam, Niger gamgi kiangah Boko Haram mite in Chad galkap pawl khat ka uh a, galkap 56 si-in mi 145 liam hi ci-in Chad galkap thugen mi in Friday zan gen hi. Kidona pen nai 5 kim om a, a mun ukpi General Baradine Souleymane Ahmat zong liam hi. Chad galkapte in Boko Haram mi 200 val si hi ci uh ahi zongin hih a si mi zah pen a tuam in kician sakna om lo lai hi.",
+          "sources": [
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/a-boko-haram-raid-kills-56-chadian-soldiers/article_99078ba4-ef4a-5847-b3f3-f66a5b1dd465.html"
+            },
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/26/africa/boko-haram-attack-kills-56-chadian-soldiers-intl?cid=external-feeds_iluminar_meta"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Baghdad, Iraq",
+          "title": "Iraq galkapte kidopna a sang penah om lai uh hi",
+          "text": "Iran a huh galvan pawl Kataib Hezbollah in Baghdad a America embassy kiang a om mite pen metre 250 sangin a nai lo ding gen khit ciangin, Iraq ukpi in gam bup a venna leh galkapte kidopna pen a sang penah koih hi. Pawl in a mite a kiman hangin Prime Minister Ali al-Zaidi mawhsak a, a bank a sum koih mite in ni 3 sung a sum a lakkhia ding gen hi. Kahna piang taktak ding hiam cih kician lo lai a, embassy lam genna om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Taiz, Yemen / Riyadh, Saudi Arabia",
+          "title": "Yemen sang kahna ah mi 7 si a, Riyadh ah numei 2 si hi",
+          "text": "Saturday ni-in Yemen Taiz khuapi a inn a nusia mite a omna sang khat kahna tuak a, a om mite mi 7 si hi ci-in zatui lam mite nih in Reuters kiangah gen uh hi; kua in ka hiam cih kician lo lai hi. Tua ni mahin Saudi Arabia Riyadh gamah Houthi cruise missile a khamna pan a kitheh khia nate hangin numei 2 si-in mi 24 liam hi ci-in Saudi Civil Defence in gen hi. Houthi te in Riyadh a mei bawlna mun nih leh Khamis Mushait radar a ka uh hi ci uh ahi zongin a siatna a kician om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Faridpur / Benapole, Bangladesh",
+          "title": "Hasina ciah kik ding hun nai a, Bangladesh ah lungphona om lai hi",
+          "text": "Bangladesh makai lui Sheikh Hasina a huh Awami League mite 15,000 kim Saturday ni-in Faridpur ah kikhawm uh a, Bhanga ah thau kahna hangin tangval khat si-in mi 3 liam hi ci-in thuthangte in gen uh hi. A pawl in ni 48 nai 'lockdown' tangko a, lampi khamna hangin leitaw-lam gam 21 kim pen Dhaka tawh kikhen hi. Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl in gen a, police in Benapole ah venna khauhsak uh hi; a ciah kik ciangin bang piang ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/crime/one-killed-three-injured-gunfire-amid-al-lockdown-faridpur-1643356"
+            },
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise/article_acff348d-93b1-580e-8d1d-05d3347a7b70.html"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Porto Belo, Brazil / Florida, United States / Ecuador",
+          "title": "Brazil tek inn kangna ah mi 14 si a, Florida ah naupang 3 si hi",
+          "text": "Christmas ni nitak Brazil leitaw-lam Porto Belo a tek mite omna inn khat kang a, mi 14 si-in mi 7 zatui inn ah puak uh hi ci-in ukpite in gen uh hi; mei a kipatna hang kician lo lai a, President Lula in tek innte a en ding ngen hi. America Florida St. Petersburg ah zong Saturday zingsang inn khat sungah naupang 3 leh numei khat thau tawh a kisat si in kimu a, a sat hi ci-in a gen pasal khat zatui inn ah om hi ci-in police in gen uh hi. Ecuador leitaw-lam Esmeraldas gamah guah lian hangin lei kiasuk in mi 17 si hi ci-in ukpite in gen uh hi.",
+          "sources": [
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say/article_9290fa75-d7e3-5aa6-a9dd-642032d26abd.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Helsingborg / Västerås, Sweden",
+          "title": "Sweden: Helsingborg mei bei a, mi liam om lo hi; Västerås pasal khahkhia uh hi",
+          "text": "Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) khat hat mahmah in kang a, meikhu hangin Ängelholmsleden lampi a nih lam tuak kham uh hi; nitak nai 9 kimah huhna nasep bei a, mi liam om lo hi ci-in SVT Text in gen hi. Police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh a, lampi zong a hoih kik ta hi. Västerås ah Christmas Eve ni numei khat a si in kimu na thu ah a kiman pasal pen a mawhna a kiam sak khit ciangin khahkhia uh a, suina om lai hi ci-in ukpite in gen uh hi.",
+          "sources": [
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/108"
+            },
+            {
+              "name": "Polisen",
+              "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-18.36-brand-helsingborg/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/106-134"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Davos, Switzerland / Brazil",
+          "title": "Lula kum 20 khit ciangin Davos ah pai kik ding hi",
+          "text": "Brazil President Luiz Inacio Lula da Silva in Switzerland Davos a World Economic Forum kikhopna ah kum 20 khit ciangin a masa pen dingin pai ding hi ci-in Saturday ni-in gen hi. Amah in gamte a kithuah khopna, gal in a zawng mite a tuakna leh Brazil thu a gen ding hi ci hi. Lula in Brazil sum a koihna pen GDP a 16% pan 21% dong a khang sak ding deih a, Brazil sum pen a khang hat lo lai hi ci-in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Washington, United States / China",
+          "title": "Trump in China AI chip khamna thukham a thukim ding gen hi",
+          "text": "America makai Trump in China kiangah a hat pen AI chip a zuakna a kham ding thukham pen a thukim ding gen a, a nial lo ding hi ci hi. Congress in hih thukham pen a kithukim in a khensat khin a, company te in chip a omna a en ding leh a gu khia lo nadingin a bawl ding uh hi. China in hih thukham pen gam nih makai te kithukimna pan a kikhen hi ci-in a lehdo ding gen hi; Trump in a thukim taktak hiam cih om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters via The Business Standard",
+              "url": "https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "DR Congo",
+          "title": "Congo Ebola natna ah mi 7,021 si ta hi",
+          "text": "DR Congo ah Ebola natna hangin a si mi pen 7,021 pha ta a, a ngah mi 13,946 om hi ci-in cidamna ukpite thuthang a zui in AP leh Reuters in gen uh hi. December 15 ni-in a si mi 6,635 leh a ngah mi 13,278 om a, natna pen gam 8 sungah kizel in a khang semsem hi. Hih Bundibugyo Ebola a ding a kician vaccine leh zatui om lo lai hi ci uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+            },
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/article_75cc792f-54e3-570d-9225-9c5eac997cb0.html"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Newcastle / London, England",
+          "title": "Boxing Day: Man City in Newcastle 2-1 in zo a, nihna mun la kik hi",
+          "text": "England Premier League Boxing Day nitak kimawlna ah Manchester City in Newcastle United pen 2-1 in zo hi; Haaland in minute 17 ah a masa goal khum a, Murphy in Donnarumma a khialna pan a kikim sak khit ciangin Doku in minute 44 ah a zo na goal khum hi. City pen point 34 tawh nihna munah om kik a, a makai Arsenal sangin point 3 in niam hi. Brighton in zong Fulham pen 4-0 in zo a, Aston Villa in Leeds United 2-0 in zo hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/man-city-regain-second-place-despite-donnarumma-error-newcastle-2026-12-26/"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/6528898058633215232"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "label": "26 December 2026",
       "items": [
@@ -2041,6 +2271,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T22:18:02+01:00",
+  "updated": "2026-12-27T00:16:36+01:00",
   "url": "https://zominews.github.io/"
 }
