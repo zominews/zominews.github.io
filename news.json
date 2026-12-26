@@ -29,6 +29,18 @@
           ]
         },
         {
+          "category": "Asia",
+          "place": "Baghdad, Iraq",
+          "title": "Iraq ah Kataib Hezbollah in America embassy kiang mite gamla ding gen hi",
+          "text": "Iran a huh galvan pawl Kataib Hezbollah in Saturday ni-in Baghdad a America embassy kiang a om mite pen nitak nai 6 pan metre 250 sangin a nai lo ding gen a, Prime Minister Ali al-Zaidi tawh kisai sum bawlna mite zong a lauhuai sak hi ci-in Reuters in gen hi. Pawl in a mite a kiman hangin Zaidi mawhsak a, a bank a sum koih mite in ni 3 sung a sum a lakkhia ding leh a company nasep mite in nasep a khawl ding gen hi. Iraq innkuan vaihawm ukpi in Baghdad ah venna mite a koih ding gen a, embassy lam genna om lo lai a, kahna piang taktak ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
+            }
+          ]
+        },
+        {
           "category": "Myanmar / Zogam",
           "place": "Mindat, Chin State / Myanmar",
           "title": "Mindat kua in uk hiam kician lo lai a, SAC Christmas tawpna bei ta hi",
@@ -64,7 +76,7 @@
           "category": "Asia",
           "place": "Faridpur / Benapole, Bangladesh",
           "title": "Hasina a huh mite 15,000 kim Faridpur ah lungphona bawl uh hi",
-          "text": "Bangladesh makai lui Sheikh Hasina a huh Awami League mite 15,000 kim Saturday ni-in Faridpur ah kikhawm uh a, pawlkhat in Molotov cocktail khia in lampi sum lakna mun leh nate mei tawh ka uh hi ci-in police in AFP kiangah gen hi. Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl in gen a, police in gamgi ah venna khauhsak in a langpang BNP pawl in a huh mite a kham ding gen uh hi. Hasina pen a om lohna ah sihna thu a khensat khin a, a ciah kik ciangin bang piang ding hiam cih kician lo lai hi.",
+          "text": "Bangladesh makai lui Sheikh Hasina a huh Awami League mite 15,000 kim Saturday ni-in Faridpur ah kikhawm uh a, pawlkhat in Molotov cocktail khia in lampi sum lakna mun leh nate mei tawh ka uh hi ci-in police in AFP kiangah gen hi. A pawl in Saturday leh Sunday ni 48 nai 'lockdown' tangko a, lampi khamna hangin gam bup mun 12 val pen Dhaka tawh kikhen hi ci-in thuthangte in gen uh a, November panin pawl nih kisualna ah mi 26 val si khin hi. Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl in gen a, police in Benapole ah venna mun 6 val bawl in thong mawtaw 4 koih uh a, a langpang BNP pawl in a huh mite a kham ding gen uh hi; a ciah kik ciangin bang piang ding hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "AFP via Malay Mail",
@@ -73,6 +85,18 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Pakistan",
+          "title": "Pakistan in Al Jazeera nasep kham hi",
+          "text": "Pakistan ukpi in Qatar thuthang pawl Al Jazeera pen a gam sungah nasep a khawl sak hi ci-in Reuters in Saturday ni-in gen hi; December 24 thukhenna pen Saturday ni-in Reuters in mu hi. Ukpi in Al Jazeera in thukham a zui lo hi ci a, thuthang ukpi Attaullah Tarar in December 4 Reko Diq Barrick khuk kahna thu a genna ah a kah mite pen 'fighters' ci-in a gen pen a hoih lo hi ci hi. Tua kahna ah gamdang mi 3 leh Pakistan mi 5 si a, Baloch Liberation Front in a bawl hi ci hi; Al Jazeera in December 5 pan a TV leh website a nawngkai hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/"
             }
           ]
         },
@@ -133,18 +157,6 @@
           ]
         },
         {
-          "category": "Asia",
-          "place": "Ras Isa, Yemen",
-          "title": "Yemen Ras Isa ah sathau long ka uh a, a si mi zah kician lo hi",
-          "text": "Friday ni-in Yemen Ras Isa tuipi khua ah sathau a suahkhia long khat vanleng in ka hi ci-in Yemen galkap thuthang mite in Reuters kiangah gen uh hi. Houthi thuthang Al Masirah in mi 2 si-in mi 10 liam hi ci a, Xinhua in mi 1 si-in mi 10 liam hi ci-in gen a, a si mi zah kician lo lai hi. Saudi a makaih pawlte in Saturday ni-in thukham a zui lo in a lut long thum tungah nasep bawl hi ci uh a, mipi a ngim in ka lo hi ci-in nial uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/vessel-struck-yemens-ras-isa-port-military-sources-say-2026-12-25/"
-            }
-          ]
-        },
-        {
           "category": "Cidamna",
           "place": "DR Congo",
           "title": "Congo Ebola natna ah mi 7,021 si ta hi",
@@ -169,22 +181,6 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/"
-            }
-          ]
-        },
-        {
-          "category": "Europe",
-          "place": "Porvoo / Gulf of Finland, Finland",
-          "title": "Finland vanah Russia galkap vanleng lut hi ci-in ummawhna thak om hi",
-          "text": "Finland in Wednesday ni a kapkhiat pen puakna a nei Russia Kh-101 cruise missile hi thei mahmah hi ci-in Friday ni-in gen khit nai tawmkhat ah, Friday nitak Porvoo kiang Gulf of Finland tungah Russia galkap vanleng khat in Finland van gamgi a kan hi ci-in ummawhna thak om hi. Venna vaihawm makai Antti Häkkänen in hih thu thupi sak a, suina kipan pah hi ci hi. Moscow in hih thu nihte tungah genna pia lo lai a, missile pen Finland a ngim in a ka hi cih thu om lo lai hi ci-in Makai Alexander Stubb in gen hi.",
-          "sources": [
-            {
-              "name": "Reuters via KWSN",
-              "url": "https://kwsn.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-a-russian-cruise-missile/"
-            },
-            {
-              "name": "The Times",
-              "url": "https://www.thetimes.com/world/europe/article/finland-suspected-drone-russia-pqr90g8g3"
             }
           ]
         },
@@ -2025,6 +2021,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-26T12:24:00+01:00",
+  "updated": "2026-12-26T14:18:32+01:00",
   "url": "https://zominews.github.io/"
 }
