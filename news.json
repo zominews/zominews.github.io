@@ -77,6 +77,22 @@
           ]
         },
         {
+          "category": "Europe",
+          "place": "Vienna, Austria / Switzerland",
+          "title": "OSCE makai ding Norway, Azerbaijan, Austria leh Armenia thukim uh hi",
+          "text": "Saturday ni-in Europe venna pawl OSCE a ukpi council in kum li sung a makai ding gamte a thukim uh hi ci-in tu-a makai Switzerland in gen hi: 2027 ah Norway, 2028 ah Azerbaijan, 2029 ah Austria leh 2030 ah Armenia hi ding hi. Hih thukimna pen Russia-Ukraine kidona hangin a sawt a kilem theih lohna a bei sak a, Ukraine ah kidona tawpna a om leh a en ding a ding zong thupi hi. Ahi zongin ni 5 sung gam khat in a nial theihna hun om lai a, tua hun a bei ma-in a kician pen thukimna hi lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/osce-agrees-four-year-plan-future-chairs-switzerland-says-2026-12-26/"
+            },
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/european-security-body-breaks-leadership-stalemate-that-could-hamper-monitoring-in-ukraine/article_22ec05a7-6596-5b05-ac51-68ff11c28260.html"
+            }
+          ]
+        },
+        {
           "category": "Africa",
           "place": "Lake Chad, Chad",
           "title": "Boko Haram kahna ah Chad galkap 56 si hi",
@@ -163,8 +179,8 @@
         {
           "category": "Europe",
           "place": "Helsingborg / Västerås, Sweden",
-          "title": "Sweden: Helsingborg mei bei a, mi liam om lo hi; Västerås pasal khahkhia uh hi",
-          "text": "Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) khat hat mahmah in kang a, meikhu hangin Ängelholmsleden lampi a nih lam tuak kham uh hi; nitak nai 9 kimah huhna nasep bei a, mi liam om lo hi ci-in SVT Text in gen hi. Police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh a, lampi zong a hoih kik ta hi. Västerås ah Christmas Eve ni numei khat a si in kimu na thu ah a kiman pasal pen a mawhna a kiam sak khit ciangin khahkhia uh a, suina om lai hi ci-in ukpite in gen uh hi.",
+          "title": "Sweden: Helsingborg mei bei a, Norrland lampi a nam ding kidopna om hi",
+          "text": "Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) khat hat mahmah in kang a, meikhu hangin Ängelholmsleden lampi a nih lam tuak kham uh hi; nitak nai 9 kimah huhna nasep bei a, mi liam om lo hi ci-in SVT Text in gen hi. Police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh a, lampi zong a hoih kik ta hi. Västerås ah Christmas Eve ni numei khat a si in kimu na thu ah a kiman pasal pen a mawhna a kiam sak khit ciangin khahkhia uh a, suina om lai hi ci-in ukpite in gen uh hi. SMHI in Sunday nitak lam Norrland tuipi kiang lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak a, a tuam in a khal guah hangin kidawm ding hi ci uh hi.",
           "sources": [
             {
               "name": "SVT Text via TextTV",
@@ -177,18 +193,26 @@
             {
               "name": "SVT Text via TextTV",
               "url": "https://texttv.nu/106-134"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/110-132"
             }
           ]
         },
         {
           "category": "Sum leh pai",
-          "place": "Davos, Switzerland / Brazil",
-          "title": "Lula kum 20 khit ciangin Davos ah pai kik ding hi",
-          "text": "Brazil President Luiz Inacio Lula da Silva in Switzerland Davos a World Economic Forum kikhopna ah kum 20 khit ciangin a masa pen dingin pai ding hi ci-in Saturday ni-in gen hi. Amah in gamte a kithuah khopna, gal in a zawng mite a tuakna leh Brazil thu a gen ding hi ci hi. Lula in Brazil sum a koihna pen GDP a 16% pan 21% dong a khang sak ding deih a, Brazil sum pen a khang hat lo lai hi ci-in gen hi.",
+          "place": "United States / China",
+          "title": "Musk in America naupangte SpaceX share nih pia ding a, China nasep sum khang hi",
+          "text": "Elon Musk in Saturday ni-in, a masa hawmna khit ciangin a account a la America naupang khempeuh kiangah SpaceX share nih a manlang in a pia ding hi ci hi. A masa penin Monday ni-in naupang million 9.2 account sungah dollar billion 2.8 man share a koih khin uh hi ci-in Reuters in gen hi. China lamah zong January pan November dong nasep company liante a sum ngahna pen a masa kum sangin 14.8% in khang hi ci-in ukpi thuthang in Sunday ni-in gen a, January pan October dong 16% a khan na sangin a khangna a nuam zaw hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/"
+              "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
             }
           ]
         },
@@ -205,22 +229,6 @@
             {
               "name": "Reuters via The Business Standard",
               "url": "https://www.tbsnews.net/worldbiz/usa/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation"
-            }
-          ]
-        },
-        {
-          "category": "Cidamna",
-          "place": "DR Congo",
-          "title": "Congo Ebola natna ah mi 7,021 si ta hi",
-          "text": "DR Congo ah Ebola natna hangin a si mi pen 7,021 pha ta a, a ngah mi 13,946 om hi ci-in cidamna ukpite thuthang a zui in AP leh Reuters in gen uh hi. December 15 ni-in a si mi 6,635 leh a ngah mi 13,278 om a, natna pen gam 8 sungah kizel in a khang semsem hi. Hih Bundibugyo Ebola a ding a kician vaccine leh zatui om lo lai hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
-            },
-            {
-              "name": "AP via Reflector",
-              "url": "https://www.reflector.com/news/national/death-toll-in-congo-s-ebola-outbreak-surpasses-7-000-people/article_75cc792f-54e3-570d-9225-9c5eac997cb0.html"
             }
           ]
         },
@@ -2287,6 +2295,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-27T02:16:36+01:00",
+  "updated": "2026-12-27T04:16:36+01:00",
   "url": "https://zominews.github.io/"
 }
