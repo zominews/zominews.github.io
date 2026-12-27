@@ -5,6 +5,22 @@
       "label": "27 December 2026",
       "items": [
         {
+          "category": "Asia",
+          "place": "Nabi Chit / Bekaa Valley, Lebanon",
+          "title": "Israel in Lebanon Bekaa ah kahna bawl a, mipi a tai ding gen masa hi",
+          "text": "Sunday ni-in Israel in Lebanon nisuahna-lam Bekaa Valley a Nabi Chit khua a inn khat vanleng tawh nihvei ka uh hi ci-in venna lam mi thum in Reuters kiangah gen uh hi. Kahna ma-in Israel galkapte in tua inn leh a kiang innte a om mite pen metre 300 sangin a gamla ding gen uh a, hih pen September kha a kipat pan Lebanon ah a tai ding genna a masa pen hi. Israel in Shaara Heights ah zong vanleng 8 tawh kahna 17 val bawl uh hi ci-in thuthang mite in gen uh hi; mi si leh liam om hiam cih kician lo lai hi. Lebanon makai Joseph Aoun in hih kahna pen a lauhuai khanna leh Lebanon ukna a palsatna hi ci hi. A masa ni-in Israel in Beirut leitaw-lam ah Hezbollah galkap makai lian khat a ka uh hi ci uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+            },
+            {
+              "name": "Reuters via KSEV",
+              "url": "https://ksevradio.com/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Belgrade, Serbia",
           "title": "Serbia ah president thak teelna kipan ta hi",
@@ -17,6 +33,22 @@
             {
               "name": "AP via WMConnect",
               "url": "https://www.wmconnect.com:443/politics/story/0001/20261227/f1614757a0eecef97e35f4d5d737ae8d"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Gedaref / Gallabat, Sudan / Ethiopia",
+          "title": "Sudan in Ethiopia a thu pen gal tangkona hi ci a, Ethiopia in nial hi",
+          "text": "Sudan galkapte in Friday zingsang RSF pawlte Ethiopia pan gamgi kan in Gedaref State a Gallabat kiang a mun uh a ka uh hi ci uh a, Sudan ukpi in Gallabat gamgi lampi kham hi. Sudan gamdang ukpi Mohieddin Salem in Saturday ni-in Ethiopia in RSF zangin Sudan a ka pen gal tangkona hi ci a, gam tampi a kihel gal a piang thei hi ci-in hilh hi. Ethiopia gamdang ukna in hih thu nial a, RSF a nasep pen Ethiopia ukpi a nasep hi lo hi ci-in kidona tawpna a ngen hi. Kua genna a man taktak hiam leh a si mi zah cih kician lo lai hi. UN Security Council in Monday December 28 ni-in hih gamgi thu a ding kikhopna a bawl ding hi.",
+          "sources": [
+            {
+              "name": "Signal 24",
+              "url": "https://signal24.info/article/sudan-accuses-ethiopia-declaration-of-war"
+            },
+            {
+              "name": "The Global Analyst",
+              "url": "https://www.theglobalanalyst.com/articles/2026-12-27-sudan-calls-the-attack-from-ethiopia-a-declaration-of-war"
             }
           ]
         },
@@ -46,9 +78,9 @@
         },
         {
           "category": "Europe",
-          "place": "Mietkie-Kolonia, Poland / Kyiv, Ukraine / Porvoo, Finland",
-          "title": "Poland ah Russia drone kia a, Finland in Russia vanleng thu sui hi",
-          "text": "Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Finland in zong Christmas nitak Porvoo kiang Gulf of Finland tungah Russia An-124 vanleng in minute 2 kim a van uh palsat hi ci-in a um uh a, suina kipan ta hi; a palsat taktak hiam cih kician lo lai a, Russia lam genna om lo lai hi. Finland leh Russia gamgi ukpite in a hong tung ding pawi sungin December 23 ni Finland in a kapkhiat Russia cruise missile thu a kikum ding uh hi ci-in Yle in gen hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi.",
+          "place": "Mietkie-Kolonia, Poland / Odesa, Ukraine / Porvoo, Finland",
+          "title": "Poland ah Russia drone kia a, Russia in Odesa kiang long ka hi ci hi",
+          "text": "Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Finland in zong Christmas nitak Porvoo kiang Gulf of Finland tungah Russia An-124 vanleng in minute 2 kim a van uh palsat hi ci-in a um uh a, suina kipan ta hi; a palsat taktak hiam cih kician lo lai a, Russia lam genna om lo lai hi. Finland leh Russia gamgi ukpite in a hong tung ding pawi sungin December 23 ni Finland in a kapkhiat Russia cruise missile thu a kikum ding uh hi ci-in Yle in gen hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi. Russia venna ukna in Sunday ni-in zan sung Ukraine a galvan leh mei bawlna mun leh Odesa khuapi nisuahna-lam kilometre 26 a gamla Black Sea a van puak long khat a ka uh hi ci a, long in Ukraine a ding galvan a puak hi ci uh hi; Reuters in hih Russia genna a tuam in kician sak zo lo hi, a siatna leh mi si om hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -61,6 +93,10 @@
             {
               "name": "SVT Text via TextTV",
               "url": "https://texttv.nu/131-136"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/"
             }
           ]
         },
@@ -85,66 +121,34 @@
           ]
         },
         {
-          "category": "Khuahun",
-          "place": "Tarija / La Paz, Bolivia",
-          "title": "Bolivia sa mahmahna hangin mi 13 si a, La Paz ah tui khang hi",
-          "text": "Bolivia leitaw-lam Tarija gamah ni 3 sung a sa mahmah hangin mi 13 si hi ci-in makai Rodrigo Paz in Saturday ni-in gen hi; Bermejo ah mi 8 leh Villa Montes ah mi 5 si uh hi. December 21 pan 25 dong a sa pen 36 pan 42 degree Celsius pha a, Paz in hih pen El Niño hangin hi ci hi. Gam nisuahna-lam La Paz ah zong guah leh tui khangna hangin mi 9 si-in innkuan 2,000 kim a tuak uh hi ci-in ukpite in gen uh hi.",
+          "category": "Cidamna",
+          "place": "DR Congo",
+          "title": "Congo Ebola natna ah a ngah mi 14,001 pha a, mi 7,066 si ta hi",
+          "text": "DR Congo ah Ebola natna a ngah mi pen 14,001 pha ta a, a si mi 7,066 pha hi ci-in ukpi thuthang a zui in Reuters in Sunday ni-in gen hi. Natna pen gam 8 sungah om a, May 15 ni-in Ituri gamah a kipan hi ci-in tangko uh hi; hih pen Congo a Ebola natna 17-na leh a sia pen hi. Bundibugyo Ebola a ding a kician vaccine leh zatui om lo lai a, a ngah mite a kimkhat val si uh hi. WHO in gam 8 sung pan gam 4 ah ni 42 sung a ngah thak om lo hi ci a, a dang gamte ah natna a kizel lai hi.",
           "sources": [
             {
-              "name": "AFP via CDS News",
-              "url": "https://cdsnews.com/article/bolivia-heatwave-kills-13-in-three-days-president-says-655470/"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/"
             },
             {
-              "name": "AFP/EFE via WorldPin",
-              "url": "https://worldpin.news/event/2026-12-26-bolivia-heatwave-kills-13-tarija-la-paz-flood-disaster"
-            }
-          ]
-        },
-        {
-          "category": "Africa",
-          "place": "Lake Chad, Chad",
-          "title": "Boko Haram kahna ah Chad galkap 56 si hi",
-          "text": "Thursday ni-in Lake Chad gam, Niger gamgi kiangah Boko Haram mite in Chad galkap pawl khat ka uh a, galkap 56 si-in mi 145 liam hi ci-in Chad galkap thugen mi in Friday zan gen hi. Kidona pen nai 5 kim om a, a mun ukpi General Baradine Souleymane Ahmat zong liam hi. Chad galkapte in Boko Haram mi 200 val si hi ci uh ahi zongin hih a si mi zah pen a tuam in kician sakna om lo lai hi.",
-          "sources": [
-            {
-              "name": "AP via Reflector",
-              "url": "https://www.reflector.com/news/national/a-boko-haram-raid-kills-56-chadian-soldiers/article_99078ba4-ef4a-5847-b3f3-f66a5b1dd465.html"
-            },
-            {
-              "name": "CNN",
-              "url": "https://www.cnn.com/2026/12/26/africa/boko-haram-attack-kills-56-chadian-soldiers-intl?cid=external-feeds_iluminar_meta"
+              "name": "Reuters via WNCY",
+              "url": "https://wncy.com/2026/12/27/congo-ebola-cases-top-14000-government-data-show/"
             }
           ]
         },
         {
           "category": "Asia",
-          "place": "Baghdad, Iraq",
-          "title": "Iraq galkapte kidopna a sang penah om lai uh hi",
-          "text": "Iran a huh galvan pawl Kataib Hezbollah in Baghdad a America embassy kiang a om mite pen metre 250 sangin a nai lo ding gen khit ciangin, Iraq ukpi in gam bup a venna leh galkapte kidopna pen a sang penah koih hi. Pawl in a mite a kiman hangin Prime Minister Ali al-Zaidi mawhsak a, a bank a sum koih mite in ni 3 sung a sum a lakkhia ding gen hi. Kahna piang taktak ding hiam cih kician lo lai a, embassy lam genna om lo lai hi.",
+          "place": "Bigu, Dolakha, Nepal",
+          "title": "Nepal helicopter kia in mi 4 si hi",
+          "text": "Sunday ni-in Nepal nisuahna-lam Dolakha gam Bigu khua kiangah Simrik Air helicopter neu khat kia a, a tungah a om mi 4 khempeuh si hi ci-in ukpite in gen uh hi. A si mite pen vanleng hawl mi, a bawl mi khat leh tui mei bawlna a nasep mi nih hi uh hi. Helicopter pen Kathmandu pan tui mei bawlna a ding van a puak hi ci-in thuthangte in gen uh a, a kiatna hang kician lo lai hi ci-in Kathmandu vanleng khua huhna ukpi in gen hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/iraq-puts-security-forces-highest-alert-nationwide-after-kataib-hezbollah-2026-12-26/"
+              "url": "https://www.reuters.com/world/asia-pacific/four-killed-nepal-helicopter-crash-2026-12-27/"
             },
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Taiz, Yemen / Riyadh, Saudi Arabia",
-          "title": "Yemen sang kahna ah mi 7 si a, Riyadh ah numei 2 si hi",
-          "text": "Saturday ni-in Yemen Taiz khuapi a inn a nusia mite a omna sang khat kahna tuak a, a om mite mi 7 si hi ci-in zatui lam mite nih in Reuters kiangah gen uh hi; kua in ka hiam cih kician lo lai hi. Tua ni mahin Saudi Arabia Riyadh gamah Houthi cruise missile a khamna pan a kitheh khia nate hangin numei 2 si-in mi 24 liam hi ci-in Saudi Civil Defence in gen hi. Houthi te in Riyadh a mei bawlna mun nih leh Khamis Mushait radar a ka uh hi ci uh ahi zongin a siatna a kician om lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+              "name": "The Business Standard (Reuters)",
+              "url": "https://www.tbsnews.net/world/south-asia/four-killed-nepal-helicopter-crash-1644156"
             }
           ]
         },
@@ -165,34 +169,10 @@
           ]
         },
         {
-          "category": "America",
-          "place": "Porto Belo, Brazil / Florida, United States / Haina, Dominican Republic / Cuba",
-          "title": "Brazil tek inn kangna ah mi 14 si a, Cuba a pai ding diesel man uh hi",
-          "text": "Christmas ni nitak Brazil leitaw-lam Porto Belo a tek mite omna inn khat kang a, mi 14 si-in mi 7 zatui inn ah puak uh hi ci-in ukpite in gen uh hi; mei a kipatna hang kician lo lai hi. America Florida St. Petersburg ah zong Saturday zingsang inn khat sungah naupang 3 leh numei khat a kisat si in kimu hi ci-in police in gen uh hi. Cuba thu ah America galkap long khat Cuba tuipi kiangah kimu khit ciangin, Florida galkap munah vanleng a sathau a pia tanker 16 val tung hi ci-in CNN in gen hi; ukpite in Cuba drone pawl a kahna pen a teel theih khat hi ci uh ahi zongin, kahna gelna a kician om lo lai hi. Dominican Republic ukpite in Saturday ni-in Haina tuipi khua ah Cuba a pai ding diesel litre 265,740 a om container 10 man uh hi ci-in gen uh hi; container a khaamna (seal) te a kibawl khin a, America ukpi pawl nih in a huh uh hi. Cuba ah sathau kisam mahmah in mei tawpna om lai a, America in kahna gelna a kician om lo lai hi.",
-          "sources": [
-            {
-              "name": "AP via Reflector",
-              "url": "https://www.reflector.com/news/national/fire-in-a-brazilian-retirement-home-kills-14-people-officials-say/article_9290fa75-d7e3-5aa6-a9dd-642032d26abd.html"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
-            },
-            {
-              "name": "CNN",
-              "url": "https://www.cnn.com/2026/12/26/politics/us-military-cuba?cid=external-feeds_iluminar_meta"
-            },
-            {
-              "name": "Al Jazeera via Pehel",
-              "url": "https://pehel.com/en/article/dominican-republic-seizes-cuba-bound-fuel-shipment-wxw4po"
-            }
-          ]
-        },
-        {
           "category": "Europe",
-          "place": "Tallkrogen, Stockholm / Helsingborg, Sweden",
-          "title": "Sweden: Stockholm inn sung thau kahna om a, Helsingborg mei bei hi",
-          "text": "Sunday zingsang nai 3:17 in Stockholm leitaw-lam Tallkrogen a inn (villa) khat sungah a kimkhat thau kahna om hi ci-in police in gen uh a, police tampi pai uh hi. Mi liam om hiam leh mi kiman om hiam cih police in gen lo lai uh a, hih thu pen a lian thau thukham palsatna hi ci-in sui lai uh hi. Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) khat hat mahmah in kang a, meikhu hangin Ängelholmsleden lampi a nih lam tuak kham uh hi; nitak nai 9 kimah huhna nasep bei a, mi liam om lo hi ci-in SVT Text in gen hi. Police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh a, lampi zong a hoih kik ta hi. Västerås ah Christmas Eve ni numei khat a si in kimu na thu ah a kiman pasal pen a mawhna a kiam sak khit ciangin khahkhia uh a, suina om lai hi ci-in ukpite in gen uh hi. SMHI in Sunday nitak lam Norrland tuipi kiang lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak a, a tuam in a khal guah hangin kidawm ding hi ci uh hi.",
+          "place": "Tallkrogen, Stockholm / Helsingborg, Sweden / Australia",
+          "title": "Sweden: Stockholm thau kahna om a, Electrolux cyber kahna in mi 18,000 tuak thei hi",
+          "text": "Sunday zingsang nai 3:17 in Stockholm leitaw-lam Tallkrogen a inn (villa) khat sungah a kimkhat thau kahna om hi ci-in police in gen uh a, police tampi pai uh hi. Mi liam om hiam leh mi kiman om hiam cih police in gen lo lai uh a, hih thu pen a lian thau thukham palsatna hi ci-in sui lai uh hi. Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) khat hat mahmah in kang a, meikhu hangin Ängelholmsleden lampi a nih lam tuak kham uh hi; nitak nai 9 kimah huhna nasep bei a, mi liam om lo hi ci-in SVT Text in gen hi. Police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh a, lampi zong a hoih kik ta hi. Västerås ah Christmas Eve ni numei khat a si in kimu na thu ah a kiman pasal pen a mawhna a kiam sak khit ciangin khahkhia uh a, suina om lai hi ci-in ukpite in gen uh hi. SMHI in Sunday nitak lam Norrland tuipi kiang lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak a, a tuam in a khal guah hangin kidawm ding hi ci uh hi. Sweden company Electrolux in zong Sunday ni-in Australia a online dawr 5 ah cyber kahna hangin a lei mi 18,000 kim a tuak thei uh hi ci hi; a guta mite in September 1 pan December 25 dong min, email, inn omna, phone nambat leh credit card thu a la thei uh hi ci-in company in gen a, Saturday ni-in a dawrte a hoih kik ta hi ci uh hi. A thu a la taktak uh hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Polisen",
@@ -209,6 +189,26 @@
             {
               "name": "Polisen",
               "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-18.36-brand-helsingborg/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Northeast United States / São Paulo / Rio de Janeiro, Brazil",
+          "title": "America ah khua sia in zinna nawngkai a, Brazil ah sa mahmah hi",
+          "text": "America nisuahna-lam ah Sunday zan pan Monday dong nor'easter huihpi in guah lian, vuk leh tui khangna a puak thei hi ci-in National Weather Service in hilh hi; Carolinas pan Maine dong tui khang kidopna om a, mun pawlkhat ah guah inch 3 val a zu thei hi. Christmas hun khua siatna hangin vanleng zinna tampi nawngkai a, Maine ah inn leh nasepna mun 15,000 val ah mei om lo lai hi ci-in thuthangte in gen uh hi. Brazil leitaw-lam ah zong El Niño hangin sa mahmah a, São Paulo ah Saturday ni-in 37.2 degree Celsius pha in hih kum a sa pen hi a, Rio de Janeiro ah 40.7 degree pha in mi tul tampi in zatui huhna zong uh hi.",
+          "sources": [
+            {
+              "name": "NPR via Isla Public",
+              "url": "https://www.islapublic.org/2026-12-27/noreaster-could-disrupt-travel-as-millions-head-home-after-christmas"
+            },
+            {
+              "name": "The Business Standard (AFP)",
+              "url": "https://www.tbsnews.net/world/heat-hits-record-year-again-sao-paulo-1643876"
             }
           ]
         },
@@ -2311,6 +2311,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-27T08:18:45+01:00",
+  "updated": "2026-12-27T10:24:58+01:00",
   "url": "https://zominews.github.io/"
 }
