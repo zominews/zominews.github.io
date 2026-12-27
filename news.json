@@ -7,24 +7,32 @@
         {
           "category": "Europe",
           "place": "Belgrade, Serbia",
-          "title": "Serbia in tuni president thak teel ding uh hi",
-          "text": "Sunday ni-in Serbia mipi million 6.4 val in president thak a teel ding uh hi; sangnaupangte a huh chemistry sangsia Radomir Saicic pen a zo ding a kilamen pen hi ci-in Reuters in gen hi. A kidemte pen ukpi lui Ivica Dacic leh sumbawl mi Bogoljub Karic hi uh hi. December 12 ni Belgrade kiang galvan bawlna puakna ah mi 20 si-in inn tampi sia a, hih thu in teelna a tuam sak hi; teelna pen zingsang nai 7 pan nitak nai 8 dong om ding hi.",
+          "title": "Serbia ah president thak teelna kipan ta hi",
+          "text": "Sunday zingsang nai 7 in Serbia ah president thak teelna kipan a, mipi million 6.45 kim in a teel thei uh hi; sangnaupangte a huh chemistry sangsia Radomir Saicic pen a zo ding a kilamen pen hi ci-in Reuters leh AP in gen uh hi. A kidemte pen ukpi lui Ivica Dacic leh sumbawl mi Bogoljub Karic hi uh a, makai lui Aleksandar Vucic a pawl in teelna a kihel lo uh hi. December 12 ni Belgrade kiang galvan bawlna puakna ah mi 20 si-in mi 1,700 val liam a, inn tampi sia hi; Russia in a bawl hi cih thu om ahi zongin Moscow in nial a, a hang kician lo lai hi. Teelna pen nitak nai 8 dong om ding hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
+            },
+            {
+              "name": "AP via WMConnect",
+              "url": "https://www.wmconnect.com:443/politics/story/0001/20261227/f1614757a0eecef97e35f4d5d737ae8d"
             }
           ]
         },
         {
           "category": "Asia",
           "place": "Tel Aviv / Gaza / Beirut, Lebanon",
-          "title": "Tel Aviv lungphona ah police 31 liam a, Gaza ah mi 8 si hi",
-          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, Ayalon lampi lianah lut in mei tawh ka in police tawh kidawng uh hi; police 31 liam a, mi 29 man uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona a zom lai ding leh mi a sat lo ding gen a, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah zong Saturday ni Israel kahna hangin naupang neu khat kihel Palestinian mi 8 si hi ci-in Gaza Civil Defense in gen a, Israel in galvan a nei mite a ka uh hi ci hi; Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi.",
+          "title": "Tel Aviv lungphona ah police 31 liam a, Gaza ah mi 10 val si hi",
+          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, Ayalon lampi lianah lut in mei tawh ka in police tawh kidawng uh hi; police 31 liam a, mi 29 man uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona a zom lai ding leh mi a sat lo ding gen a, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah Saturday ni Israel kahna hangin Palestinian mi 10 val si hi ci-in cidamna ukpite thu a zui in AP in gen a, December 10 pan a si mi 87 val pha ta hi ci uh hi; Israel in galvan a nei mite a ka uh hi ci a, AP in a thu a tuam in kician sak zo lo hi. Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/"
+            },
+            {
+              "name": "AP via Reflector",
+              "url": "https://www.reflector.com/news/national/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/article_ac146a41-0094-5e3f-b982-ae5efdea9c9a.html"
             },
             {
               "name": "Reuters",
@@ -222,10 +230,14 @@
         },
         {
           "category": "Technology",
-          "place": "South Korea / Washington, United States / China",
-          "title": "SK Hynix in AI chip thak bawl kipan a, Trump in China chip khamna thukim ding gen hi",
-          "text": "South Korea company SK Hynix in Sunday ni-in a thak pen 8-layer HBM4E AI chip a tam in a bawl kipan ta hi ci-in gen hi; hih chip pen Nvidia leh AI data centre te a ding thupi a, Samsung tawh kidemna khang semsem hi. A zuak kipat hun a kician gen lo lai uh hi. America lamah makai Trump in China kiangah a hat pen AI chip a zuakna a kham ding thukham pen a thukim ding gen a, China in hih thukham a lehdo ding gen hi; Trump in a thukim taktak hiam cih om lo lai hi.",
+          "place": "Beijing, China / South Korea / Washington, United States",
+          "title": "China sum pia company 50 val AI tawh ka uh a, SK Hynix in AI chip thak bawl kipan hi",
+          "text": "AI a zang mi guta (hacker) te in China a sum pia company 50 val a sum koihna (settlement account) te lut uh a, company khat in yuan million tampi a tang hi ci-in Caixin thu a zui in Reuters in Sunday ni-in gen hi. A kahna thak pen Thursday zan om a, company sung nasepna system a hat lohna zangin code kheng in bank kiangah sum khahna thu a pia uh hi ci uh hi; a kah mite kua hiam leh a tang sum a buppi kician lo lai hi. South Korea company SK Hynix in zong a thak pen 8-layer HBM4E AI chip a tam in a bawl kipan ta hi ci-in gen a, Samsung tawh kidemna khang semsem hi. America lamah makai Trump in China kiangah a hat pen AI chip a zuakna a kham ding thukham pen a thukim ding gen a, China in hih thukham a lehdo ding gen hi; Trump in a thukim taktak hiam cih om lo lai hi.",
           "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+            },
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
@@ -2299,6 +2311,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-27T06:17:28+01:00",
+  "updated": "2026-12-27T08:18:45+01:00",
   "url": "https://zominews.github.io/"
 }
