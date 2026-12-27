@@ -5,6 +5,22 @@
       "label": "27 December 2026",
       "items": [
         {
+          "category": "Africa",
+          "place": "Yaoundé, Cameroon",
+          "title": "Cameroon la sakna mun kongpi kinelna ah mi 21 val si a, mi 31 liam hi",
+          "text": "Saturday nitak Cameroon khuapi Yaoundé a Ngoa-Ekelle galkap kimawlna mun kongpi ah France-Congo rapper Tiakola la sakna a ngak mihing tul tampi a kinelna ah mi 21 val si-in mi 31 liam hi ci-in Cameroon president ukna in Sunday ni-in gen a, Reuters in gen kik hi. Hih a si mi zah pen a tawpna hi lo lai a, thu dang a gen kik ding uh hi ci uh hi. A masa in Yaoundé Central Hospital zatui lam mi in numei khangno 9 a si uh hi ci a, AP kiangah luang 11 a ngah uh hi ci hi. Mi 15,000 kim a pai ding kilamen ahi zongin tua sangin tamzaw pai uh a, nai 7 kimah kongpi neu ah a kinel kipan hi ci-in nasep mite leh a mu mite in gen uh hi. Tiakola in la sa lo a, suina kipan ta hi ci uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+            },
+            {
+              "name": "People (BBC/AFP)",
+              "url": "https://people.com/9-dead-after-crowd-surge-at-stadium-entrance-ahead-of-rapper-concert-12420125"
+            }
+          ]
+        },
+        {
           "category": "Asia",
           "place": "Nabi Chit / Beirut, Lebanon / Quneitra, Syria",
           "title": "Israel in Lebanon leh Syria ah kahna bawl a, Hezbollah makai si hi ci uh hi",
@@ -25,26 +41,10 @@
           ]
         },
         {
-          "category": "Africa",
-          "place": "Yaoundé, Cameroon",
-          "title": "Cameroon la sakna mun kongpi ah a kinelna in numei khangno 9 val si hi",
-          "text": "Saturday nitak Cameroon khuapi Yaoundé a Ngoa-Ekelle galkap kimawlna mun kongpi ah France rapper Tiakola la sakna a ngak mihing tul tampi a kinelna ah numei khangno 9 val si hi ci-in Yaoundé Central Hospital zatui lam mi in gen a, BBC leh AFP in gen kik uh hi. Mi 15,000 kim a pai ding kilamen ahi zongin tua sangin tamzaw pai uh hi ci-in nasep mite in gen uh a, nai 7 kimah kongpi ah a kinel kipan hi. Cameroon ukpi Paul Atanga Nji in kongpi ah kinelna om hi ci ahi zongin a si mi zah kician sak lo lai a, a buppi zah kician lo lai hi. Tiakola in la sa lo a, suina kipan ta hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/africa/crush-rappers-concert-cameroon-results-some-casualties-minister-says-2026-12-27/"
-            },
-            {
-              "name": "People (BBC/AFP)",
-              "url": "https://people.com/9-dead-after-crowd-surge-at-stadium-entrance-ahead-of-rapper-concert-12420125"
-            }
-          ]
-        },
-        {
           "category": "Europe",
           "place": "Belgrade, Serbia",
-          "title": "Serbia ah president thak teelna kipan a, zingsang nai 10 dong 5.01% bek teel uh hi",
-          "text": "Sunday zingsang nai 7 in Serbia ah president thak teelna kipan a, mipi million 6.45 kim in a teel thei uh hi; sangnaupangte a huh chemistry sangsia Radomir Saicic pen a zo ding a kilamen pen hi ci-in Reuters leh AP in gen uh hi. A kidemte pen ukpi lui Ivica Dacic leh sumbawl mi Bogoljub Karic hi uh a, makai lui Aleksandar Vucic a pawl in teelna a kihel lo uh hi. December 12 ni Belgrade kiang galvan bawlna puakna ah mi 20 si-in mi 1,700 val liam a, inn tampi sia hi; Russia in a bawl hi cih thu om ahi zongin Moscow in nial a, a hang kician lo lai hi. Teelna pen nitak nai 8 dong om ding hi. Teelna ukna in zingsang nai 10 dongin a teel thei mite 5.01% bek in teel khin uh hi ci a, hih pen October kha teelna a hun kibang sangin liatna khat kim bek hi; Belgrade ah 6.06% hi-in leitaw-lam leh nisuahna-lam ah 3.88% bek hi. A teel mi tawmna in teelna a sia sak lo a, a zo ding mi in a teelna khempeuh a kimkhat val a ngah ding kul hi.",
+          "title": "Serbia ah president thak teelna om a, nitak nai 2 dong 19.25% in teel khin uh hi",
+          "text": "Sunday zingsang nai 7 in Serbia ah president thak teelna kipan a, mipi million 6.45 kim in a teel thei uh hi; sangnaupangte a huh chemistry sangsia Radomir Saicic pen a zo ding a kilamen pen hi ci-in Reuters leh AP in gen uh hi. A kidemte pen ukpi lui Ivica Dacic leh sumbawl mi Bogoljub Karic hi uh a, makai lui Aleksandar Vucic a pawl in teelna a kihel lo uh hi. December 12 ni Belgrade kiang galvan bawlna puakna ah mi 20 si-in mi 1,700 val liam a, inn tampi sia hi; Russia in a bawl hi cih thu om ahi zongin Moscow in nial a, a hang kician lo lai hi. Teelna pen nitak nai 8 dong om ding hi. Teelna ukna in zingsang nai 10 dongin a teel thei mite 5.01% bek in teel khin uh hi ci a, hih pen October kha teelna a hun kibang sangin liatna khat kim bek hi; Belgrade ah 6.06% hi-in leitaw-lam leh nisuahna-lam ah 3.88% bek hi. A teel mi tawmna in teelna a sia sak lo a, a zo ding mi in a teelna khempeuh a kimkhat val a ngah ding kul hi. Teelna ukna (RIK) in nitak nai 2 dongin a teel thei mite 19.25% in teel khin uh hi ci a, sun nai 12 dong 12.32% leh zingsang nai 10 dong 5.01% hi hi; teelna pen nitak nai 8 dong om ding a, tua ma-in a zo mi thu gen lo ding hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -57,6 +57,10 @@
             {
               "name": "AP/RTS via The Public Briefing",
               "url": "https://thepublicbriefing.com/story/serbia-votes-for-president-as-student-backed-parliamentary-majority-se--ea0bbb0d8fde4f58"
+            },
+            {
+              "name": "Worldframe (RIK/N1)",
+              "url": "https://worldframenews.com/articles/2026-12-26-16-serbia-presidential-election-sunday-student-candidate"
             }
           ]
         },
@@ -79,12 +83,16 @@
         {
           "category": "Europe",
           "place": "Tallkrogen, Stockholm / Ringhals, Sweden / Australia",
-          "title": "Sweden: Tallkrogen ah mi nih si a, Ringhals 3 a kipat kikna December 30 dong khang hi",
-          "text": "Sunday zingsang nai 3:17 in Stockholm leitaw-lam Tallkrogen a inn (villa) khat sungah thau kahna om a, a pua mi nih si hi ci-in police in gen uh hi; inn sungah mi dangte zong om uh hi. Police in a kiangah pasal nih man uh a, a thu a dong khit ciangin thukhen ukpi (åklagare) in a koih lai ding thukhen hi; hih thu pen mi thatna (mord) leh thau thukham lian palsatna hi ci-in sui uh a, a hang kician lo lai hi. Justitieminister Gunnar Strömmer in a si mite leh a innkuante a phawk hi ci a, Justitiedepartementet in police tawh a thu a kizom lai hi ci hi. Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) kangna pen huhna mite in a phelh khin uh a, mi liam om lo a, police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh hi. SMHI in Sunday ni-in Norrland lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak banah, leitaw-lam leh nisuahna-lam Norrbottensfjällen leh nisuahna-lam Västerbottensfjällen ah vuk leh huih a ding a eng kidopna thak a pia hi. Sweden company Electrolux in zong Australia a online dawr 5 ah cyber kahna hangin a lei mi 18,000 kim a tuak thei uh hi ci a, min, email, inn omna, phone nambat leh credit card thu a la thei uh hi ci-in gen hi; Saturday ni-in a dawrte a hoih kik ta hi ci uh a, a thu a la taktak uh hiam cih kician lo lai hi. Ringhals mei bawlna a reactor 3 pen May kha a kipat pan a tawp khit ciangin December 28 ni a kipat kik ding pen December 30 dong khang hi ci-in Hallands Nyheter thu a zui in SVT Text in gen hi; a tawp sawtna hangin a etna (test) tampi bawl kul hi ci-in Ringhals thugen mi Anna Collin in gen hi.",
+          "title": "Sweden: Tallkrogen ah police nasep mi khat kihel mi nih si a, Ringhals 3 December 30 dong khang hi",
+          "text": "Sunday zingsang nai 3:17 in Stockholm leitaw-lam Tallkrogen a inn (villa) khat sungah thau kahna om a, a pua mi nih si hi ci-in police in gen uh hi; inn sungah mi dangte zong om uh hi. A si mite khat pen police a ding a nasep mi (civilanställd) hi a, a nasep hun hi lo a, gam bup ukna pawl khat ah nasep hi ci-in SVT Text in gen hi. Police in a kiangah pasal nih man uh a, a thu a dong khit ciangin thukhen ukpi (åklagare) in a koih lai ding thukhen hi; hih thu pen mi thatna (mord) leh thau thukham lian palsatna hi ci-in sui uh a, a hang kician lo lai hi. Justitieminister Gunnar Strömmer in a si mite leh a innkuante a phawk hi ci a, Justitiedepartementet in police tawh a thu a kizom lai hi ci hi. Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) kangna pen huhna mite in a phelh khin uh a, mi liam om lo a, police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh hi. SMHI in Sunday ni-in Norrland lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak banah, leitaw-lam leh nisuahna-lam Norrbottensfjällen leh nisuahna-lam Västerbottensfjällen ah vuk leh huih a ding a eng kidopna thak a pia hi. Sweden company Electrolux in zong Australia a online dawr 5 ah cyber kahna hangin a lei mi 18,000 kim a tuak thei uh hi ci a, min, email, inn omna, phone nambat leh credit card thu a la thei uh hi ci-in gen hi; Saturday ni-in a dawrte a hoih kik ta hi ci uh a, a thu a la taktak uh hiam cih kician lo lai hi. Ringhals mei bawlna a reactor 3 pen May kha a kipat pan a tawp khit ciangin December 28 ni a kipat kik ding pen December 30 dong khang hi ci-in Hallands Nyheter thu a zui in SVT Text in gen hi; a tawp sawtna hangin a etna (test) tampi bawl kul hi ci-in Ringhals thugen mi Anna Collin in gen hi.",
           "sources": [
             {
               "name": "Polisen",
               "url": "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-morddrap-stockholm/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/107/polisanstalld-skjuten-i-villa-37559033"
             },
             {
               "name": "SVT Text via TextTV",
@@ -108,7 +116,7 @@
           "category": "Asia",
           "place": "Tel Aviv / Gaza / Beirut, Lebanon / Baghdad, Iraq / Tehran, Iran",
           "title": "Tel Aviv lungphona ah police 31 liam a, Gaza ah mi 10 val si hi",
-          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, Ayalon lampi lianah lut in mei tawh ka in police tawh kidawng uh hi; police 31 liam a, mi 29 man uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona a zom lai ding leh mi a sat lo ding gen a, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah Saturday ni Israel kahna hangin Palestinian mi 10 val si hi ci-in cidamna ukpite thu a zui in AP in gen a, December 10 pan a si mi 87 val pha ta hi ci uh hi; Israel in galvan a nei mite a ka uh hi ci a, AP in a thu a tuam in kician sak zo lo hi. Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi. Israel leh Hamas in Saturday ni Gaza City kahna ah Hamas a West Bank galkap makai Shakeeb Owewi si hi ci-in kician sak uh hi ci-in thuthangte in gen uh hi. Iraq in zong Sunday ni-in a tuipi galkap leh van venna makai thak teel uh hi ci-in gam thuthang in gen a, hih pen Kataib Hezbollah in America embassy kiang mite a tai ding genna khit ciangin kidopna a sang penah a koih khit uh ahi hi. Iran makai Pezeshkian in a hong tung ding kum sum gelna ah galkapte a ding sum pen gam sum khempeuh a 12.9% pha ding hi ci-in parliament ah gen hi.",
+          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, Ayalon lampi lianah lut in mei tawh ka in police tawh kidawng uh hi; police 31 liam a, mi 29 man uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona a zom lai ding leh mi a sat lo ding gen a, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah Saturday ni Israel kahna hangin Palestinian mi 10 val si hi ci-in cidamna ukpite thu a zui in AP in gen a, December 10 pan a si mi 87 val pha ta hi ci uh hi; Israel in galvan a nei mite a ka uh hi ci a, AP in a thu a tuam in kician sak zo lo hi. Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi. Israel leh Hamas in Saturday ni Gaza City kahna ah Hamas a West Bank galkap makai Shakeeb Owewi si hi ci-in kician sak uh hi ci-in thuthangte in gen uh hi. Iraq in zong Sunday ni-in a tuipi galkap leh van venna makai thak teel uh hi ci-in gam thuthang in gen a, hih pen Kataib Hezbollah in America embassy kiang mite a tai ding genna khit ciangin kidopna a sang penah a koih khit uh ahi hi. Iran makai Pezeshkian in a hong tung ding kum sum gelna ah galkapte a ding sum pen gam sum khempeuh a 12.9% pha ding hi ci-in parliament ah gen hi. Iran lamah atomic ukna makai Mohammad Eslami in Sunday ni-in Iran nuclear nasep pen a masa sangin hatzaw in a zom ding uh a, a hatna leh a lian-na kiam lo hi ci-in gam thuthang kiangah gen hi. A hat mahmah uranium pen gam dang a puak ding thu kikumna om lo a, tua thu pen kikumna ah om lo hi ci hi; IAEA in June 2025 kahna ma-in Iran in 60% a hat uranium kilogram 440.9 kim nei hi ci-in a um hi. Iran in nuclear galvan a bawl hi cih nial lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -137,6 +145,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/"
             }
           ]
         },
@@ -144,7 +156,7 @@
           "category": "Europe",
           "place": "Mietkie-Kolonia, Poland / Odesa, Ukraine / Porvoo, Finland",
           "title": "Ukraine ah Russia kahna in mi 10 si a, Poland ah drone kia hi",
-          "text": "Sunday ni-in Ukraine gam bup ah Russia kahna hangin mi 10 si-in mi 36, naupang nih kihel, liam hi ci-in gam ukpite in gen uh hi; Donetsk ah mi 4, Kharkiv ah mi 4, Zaporizhzhia leh Ivano-Frankivsk ah khat tuak si uh hi. Ukraine vanleng galkapte in zan sung Russia drone 229 khah a, 192 kapkhiat uh hi ci uh a, Kyiv leh gam 5 ah mei tawmna om in Kyiv mun pawlkhat ah tui om lo hi. Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Finland in zong Christmas nitak Porvoo kiang Gulf of Finland tungah Russia An-124 vanleng in minute 2 kim a van uh palsat hi ci-in a um uh a, suina kipan ta hi; a palsat taktak hiam cih kician lo lai a, Russia lam genna om lo lai hi. Finland leh Russia gamgi ukpite in a hong tung ding pawi sungin December 23 ni Finland in a kapkhiat Russia cruise missile thu a kikum ding uh hi ci-in Yle in gen hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi. Russia venna ukna in Sunday ni-in zan sung Ukraine a galvan leh mei bawlna mun leh Odesa khuapi nisuahna-lam kilometre 26 a gamla Black Sea a van puak long khat a ka uh hi ci a, long in Ukraine a ding galvan a puak hi ci uh hi; Reuters in hih Russia genna a tuam in kician sak zo lo hi, a siatna leh mi si om hiam cih kician lo lai hi. Sweden gamdang ukpi Ebba Busch in Sunday ni-in Finland van palsatna te pen Russia in NATO a bangci dawn ding hiam cih a theih nadingin a khanna (stresstest) hi thei hi ci-in TV4 Nyhetsmorgon ah gen hi.",
+          "text": "Sunday ni-in Ukraine gam bup ah Russia kahna hangin mi 10 si-in mi 36, naupang nih kihel, liam hi ci-in gam ukpite in gen uh hi; Donetsk ah mi 4, Kharkiv ah mi 4, Zaporizhzhia leh Ivano-Frankivsk ah khat tuak si uh hi. Ukraine vanleng galkapte in zan sung Russia drone 229 khah a, 192 kapkhiat uh hi ci uh a, Kyiv leh gam 5 ah mei tawmna om in Kyiv mun pawlkhat ah tui om lo hi. Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Finland in zong Christmas nitak Porvoo kiang Gulf of Finland tungah Russia An-124 vanleng in minute 2 kim a van uh palsat hi ci-in a um uh a, suina kipan ta hi; a palsat taktak hiam cih kician lo lai a, Russia lam genna om lo lai hi. Finland leh Russia gamgi ukpite in a hong tung ding pawi sungin December 23 ni Finland in a kapkhiat Russia cruise missile thu a kikum ding uh hi ci-in Yle in gen hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi. Russia venna ukna in Sunday ni-in zan sung Ukraine a galvan leh mei bawlna mun leh Odesa khuapi nisuahna-lam kilometre 26 a gamla Black Sea a van puak long khat a ka uh hi ci a, long in Ukraine a ding galvan a puak hi ci uh hi; Reuters in hih Russia genna a tuam in kician sak zo lo hi, a siatna leh mi si om hiam cih kician lo lai hi. Sweden gamdang ukpi Ebba Busch in Sunday ni-in Finland van palsatna te pen Russia in NATO a bangci dawn ding hiam cih a theih nadingin a khanna (stresstest) hi thei hi ci-in TV4 Nyhetsmorgon ah gen hi. Finland police in zong Sunday ni-in December 23 ni Finland vanah a lut a kapkhiat pen Russia Kh-101 cruise missile hi taktak hi ci-in lei a suina khit ciangin kician sak a, a mun a khamna te a la khin uh hi ci hi.",
           "sources": [
             {
               "name": "AP via Reflector",
@@ -174,9 +186,9 @@
         },
         {
           "category": "Myanmar / Zogam",
-          "place": "Mindat / Falam, Chin State",
-          "title": "Mindat kua in uk hiam kician lo lai a, Min Aung Hlaing tuni China ah pai hi",
-          "text": "Myanmar SAC in December 24 ni-in Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna hi-in a tuam in kician sakna om lo lai hi; khuapi kua in uk taktak hiam cih kician lo lai hi. Chin People's Army leh Arakan Army lam genna a kician om lo lai a, Matupi lamah galkap nawkna khang hi ci-in thuthangte in gen uh hi. December 28 pan 30 dong Falam ah Chin State kilemna thu kikumna om ding ci uh a, SAC Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ta hi. Myanmar makai Min Aung Hlaing pen tuni December 27 pan 29 dong China Guilin ah Lancang-Mekong makai kikhopna a pai ding a, China ukpite leh Hong Kong makai tawh a kimu ding hi ci-in Reuters in gen hi; February 5 pan 9 dong Naypyidaw kilemna kikhopna gelna om ahi zongin galdo pawlte in a sang ding hiam cih kician lo lai hi. SAC a thuthang Global New Light of Myanmar in, Gamgi Thu ukpi Lt-Gen Phone Myat in Saturday ni Falam ah a inn a nusia mite leh ukpi nasepte a ding kyat million 50 man buh, sathau, ci leh MRTV set-top box a pia hi ci-in gen hi; hih pen SAC lam genna hi.",
+          "place": "Mindat / Falam, Chin State / Mansi, Kachin State",
+          "title": "Mindat kua in uk hiam kician lo lai a, Mansi kahna ah mi 5 val si hi ci uh hi",
+          "text": "Myanmar SAC in December 24 ni-in Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna hi-in a tuam in kician sakna om lo lai hi; khuapi kua in uk taktak hiam cih kician lo lai hi. Chin People's Army leh Arakan Army lam genna a kician om lo lai a, Matupi lamah galkap nawkna khang hi ci-in thuthangte in gen uh hi. December 28 pan 30 dong Falam ah Chin State kilemna thu kikumna om ding ci uh a, SAC Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ta hi. Myanmar makai Min Aung Hlaing pen tuni December 27 pan 29 dong China Guilin ah Lancang-Mekong makai kikhopna a pai ding a, China ukpite leh Hong Kong makai tawh a kimu ding hi ci-in Reuters in gen hi; February 5 pan 9 dong Naypyidaw kilemna kikhopna gelna om ahi zongin galdo pawlte in a sang ding hiam cih kician lo lai hi. SAC a thuthang Global New Light of Myanmar in, Gamgi Thu ukpi Lt-Gen Phone Myat in Saturday ni Falam ah a inn a nusia mite leh ukpi nasepte a ding kyat million 50 man buh, sathau, ci leh MRTV set-top box a pia hi ci-in gen hi; hih pen SAC lam genna hi. m.CDM December 27 thuthang in, Saturday nitak nai 5:26 leh 5:30 kimah vanleng nih in Kachin State Mansi Township Gwe Gyi khua biakinn kiang a ka uh a, naupang khat kihel mipi 5 val si-in mi tampi liam hi ci-in khua mite genna a zui in gen hi; nai 6:20 kimah Y-12 vanleng in Han Htet khua kiangah bomb 18 a khah hi ci uh hi, ahi zongin hih a si mi zah pen a tuam in kician sakna om lo lai hi. SAC ukpi in zong Christmas kidona tawpna sung December 25 ni-in galdo pawlte in mun 4 a ka uh hi ci-in mawhsak a, galdo pawlte lam genna om lo lai a, kua genna a man hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Burma Insight (The Irrawaddy)",
@@ -193,6 +205,10 @@
             {
               "name": "Global New Light of Myanmar",
               "url": "https://www.gnlm.com.mm/moba-provides-basic-foodstuffs-to-idps/"
+            },
+            {
+              "name": "m.CDM",
+              "url": "https://moemaka.net/eng/2026/12/december-27-2026-m-cdm-domestic-news/"
             }
           ]
         },
@@ -216,7 +232,7 @@
           "category": "Asia",
           "place": "Faridpur / Benapole, Bangladesh",
           "title": "Hasina ciah kik ding hun nai a, Bangladesh ah lungphona om lai hi",
-          "text": "Bangladesh makai lui Sheikh Hasina a huh Awami League mite 15,000 kim Saturday ni-in Faridpur ah kikhawm uh a, Bhanga ah thau kahna hangin tangval khat si-in mi 3 liam hi ci-in thuthangte in gen uh hi. A pawl in ni 48 nai 'lockdown' tangko a, lampi khamna hangin leitaw-lam gam 21 kim pen Dhaka tawh kikhen hi. Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl in gen a, police in Benapole ah venna khauhsak uh hi; a ciah kik ciangin bang piang ding hiam cih kician lo lai hi.",
+          "text": "Bangladesh makai lui Sheikh Hasina a huh Awami League mite 15,000 kim Saturday ni-in Faridpur ah kikhawm uh a, Bhanga ah thau kahna hangin tangval khat si-in mi 3 liam hi ci-in thuthangte in gen uh hi. A pawl in ni 48 nai 'lockdown' tangko a, lampi khamna hangin leitaw-lam gam 21 kim pen Dhaka tawh kikhen hi. Hasina in December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl in gen a, police in Benapole ah venna khauhsak uh hi; a ciah kik ciangin bang piang ding hiam cih kician lo lai hi. India West Bengal makai Suvendu Adhikari in Sunday ni-in Hasina in tua gam tungtawnin a pai leh a venna a pia ding uh hi ci a, Petrapole gamgi ah venna khauhsak in ni nih sung gamgi kan-na tawp sak uh hi ci-in Reuters in gen hi. Sunday ni-in Bangladesh ah Hasina a nial lungphona om a, Bangladesh gamdang ukna lam mi in Hasina a ciah kik nading lampi pen India in a piak kikna (extradition) bek hi ci hi; Hasina a pai taktak ding hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "The Business Standard",
@@ -225,6 +241,10 @@
             {
               "name": "AP via Reflector",
               "url": "https://www.reflector.com/news/national/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise/article_acff348d-93b1-580e-8d1d-05d3347a7b70.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/"
             }
           ]
         },
@@ -248,7 +268,7 @@
           "category": "Sum leh pai",
           "place": "Beijing, China / United States",
           "title": "China in America sumbawlna thu suina a bei sak a, a muhnate gen lo lai hi",
-          "text": "China in Sunday ni-in America sumbawlna khamna thu nih a suina a bei sak ta hi ci ahi zongin, a muhnate a gen lo lai hi ci-in sumbawlna ukna in gen hi; a hun a tun ciangin a gen ding uh hi ci uh hi. Hih suina pen America in March kha ah a kipan suina nih a lehdo na hi a, China in America in gam bup sumbawlna leh a hing (green) van bawlna a nawngkai sak hi ci hi. China leh America in a sumbawlna kidona tawpna pen July 10 dong kha 6 a zom khin uh ahi zongin, technology leh tariff thu ah kidona thak a piang thei lai hi. Elon Musk in zong Saturday ni-in, a masa hawmna khit ciangin a account a la America naupang khempeuh kiangah SpaceX share nih a manlang in a pia ding hi ci a, China nasep company liante a sum ngahna pen January pan November dong a masa kum sangin 14.8% in khang hi ci-in ukpi thuthang in gen hi.",
+          "text": "China in Sunday ni-in America sumbawlna khamna thu nih a suina a bei sak ta hi ci ahi zongin, a muhnate a gen lo lai hi ci-in sumbawlna ukna in gen hi; a hun a tun ciangin a gen ding uh hi ci uh hi. Hih suina pen America in March kha ah a kipan suina nih a lehdo na hi a, China in America in gam bup sumbawlna leh a hing (green) van bawlna a nawngkai sak hi ci hi. China leh America in a sumbawlna kidona tawpna pen July 10 dong kha 6 a zom khin uh ahi zongin, technology leh tariff thu ah kidona thak a piang thei lai hi. Elon Musk in zong Saturday ni-in, a masa hawmna khit ciangin a account a la America naupang khempeuh kiangah SpaceX share nih a manlang in a pia ding hi ci a, China nasep company liante a sum ngahna pen January pan November dong a masa kum sangin 14.8% in khang hi ci-in ukpi thuthang in gen hi. Gulf gam sumbawlna mun tampi zong Sunday ni-in kiam a, Saudi Arabia sumbawlna pen 0.7% in kiam hi; Jubail nisuahna-lam tuipi ah sathau long khat a kiangah a theih loh van khat kia hi ci-in UKMTO in gen a, long kahna leh Saudi-Houthi kidona hangin sumbawl mite lunghimawh uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -261,6 +281,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/"
             }
           ]
         },
@@ -286,9 +310,9 @@
         },
         {
           "category": "Kimawlna",
-          "place": "Newcastle / London, England / Red Deer, Canada",
-          "title": "Boxing Day: Man City zo a, JVM ah Sweden in Finland 2-5 in lel hi",
-          "text": "England Premier League Boxing Day nitak kimawlna ah Manchester City in Newcastle United pen 2-1 in zo hi; Haaland in minute 17 ah a masa goal khum a, Murphy in a kikim sak khit ciangin Doku in minute 44 ah a zo na goal khum hi. City pen point 34 tawh nihna munah om kik a, a makai Arsenal sangin point 3 in niam hi. Brighton in Fulham 4-0 in, Aston Villa in Leeds United 2-0 in zo uh hi. Ice hockey JVM a kipatna ah a zo ngei Sweden in Finland pen 2-5 in lel a, Finland a Oliver Suvanto in goal 3 khum hi; Sweden in tuni nitak nai 9:30 (Sweden hun) in Slovakia tawh a kimawl ding hi.",
+          "place": "Newcastle / London, England / Red Deer / Edmonton, Canada",
+          "title": "Boxing Day: Man City zo a, JVM ah Sweden lel a, Norway Kjølmoen ngawng liamna lian hi",
+          "text": "England Premier League Boxing Day nitak kimawlna ah Manchester City in Newcastle United pen 2-1 in zo hi; Haaland in minute 17 ah a masa goal khum a, Murphy in a kikim sak khit ciangin Doku in minute 44 ah a zo na goal khum hi. City pen point 34 tawh nihna munah om kik a, a makai Arsenal sangin point 3 in niam hi. Brighton in Fulham 4-0 in, Aston Villa in Leeds United 2-0 in zo uh hi. Ice hockey JVM a kipatna ah a zo ngei Sweden in Finland pen 2-5 in lel a, Finland a Oliver Suvanto in goal 3 khum hi; Sweden in tuni nitak nai 9:30 (Sweden hun) in Slovakia tawh a kimawl ding hi. Norway JVM kimawl mi Casper Kjølmoen, kum 18, pen Slovakia tawh a kimawl ma etna ah a nung pan a kisatna hangin ngawng liamna lian ngah a, Edmonton zatui inn ah om lai hi ci-in Norway ice hockey ukna in Sunday ni-in gen hi. A cidamna pen a kip a, a hoihna neu om hi ci uh ahi zongin a hoih kik nading hun sawt ding a, a tawpna bangci ding hiam cih kician lo lai hi; Slovakia Lukas Tomka pen kimawlna 5 a kimawl thei lo dingin kham uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -301,6 +325,10 @@
             {
               "name": "NHL.com",
               "url": "https://www.nhl.com/sv/news/tung-start-pa-jvm-2027-foer-sverige-foerlust-direkt-mot-finland"
+            },
+            {
+              "name": "HockeyNews",
+              "url": "https://hockeynews.se/nyheter/luleatalangen-allvarligt-skadad-nya-beskedet"
             }
           ]
         }
@@ -2347,6 +2375,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-27T14:20:56+01:00",
+  "updated": "2026-12-27T16:20:11+01:00",
   "url": "https://zominews.github.io/"
 }
