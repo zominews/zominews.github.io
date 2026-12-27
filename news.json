@@ -6,17 +6,21 @@
       "items": [
         {
           "category": "Asia",
-          "place": "Nabi Chit / Bekaa Valley, Lebanon",
-          "title": "Israel in Lebanon Bekaa ah kahna bawl a, mipi a tai ding gen masa hi",
-          "text": "Sunday ni-in Israel in Lebanon nisuahna-lam Bekaa Valley a Nabi Chit khua a inn khat vanleng tawh nihvei ka uh hi ci-in venna lam mi thum in Reuters kiangah gen uh hi. Kahna ma-in Israel galkapte in tua inn leh a kiang innte a om mite pen metre 300 sangin a gamla ding gen uh a, hih pen September kha a kipat pan Lebanon ah a tai ding genna a masa pen hi. Israel in Shaara Heights ah zong vanleng 8 tawh kahna 17 val bawl uh hi ci-in thuthang mite in gen uh hi; mi si leh liam om hiam cih kician lo lai hi. Lebanon makai Joseph Aoun in hih kahna pen a lauhuai khanna leh Lebanon ukna a palsatna hi ci hi. A masa ni-in Israel in Beirut leitaw-lam ah Hezbollah galkap makai lian khat a ka uh hi ci uh hi.",
+          "place": "Nabi Chit / Beirut, Lebanon / Quneitra, Syria",
+          "title": "Israel in Lebanon leh Syria ah kahna bawl a, Hezbollah makai si hi ci uh hi",
+          "text": "Sunday ni-in Israel in Lebanon nisuahna-lam Bekaa Valley a Nabi Chit khua a inn khat vanleng tawh nihvei ka uh hi ci-in venna lam mi thum in Reuters kiangah gen uh hi. Kahna ma-in Israel galkapte in tua inn leh a kiang innte a om mite pen metre 300 sangin a gamla ding gen uh a, hih pen September kha a kipat pan Lebanon ah a tai ding genna a masa pen hi; Shaara Heights ah zong vanleng 8 tawh kahna 17 val bawl uh hi ci uh hi, mi si leh liam om hiam cih kician lo lai hi. Hezbollah in Saturday ni Beirut leitaw-lam Dohat al-Hoss kahna ah a galkap makai lian Bilal Abu Issa si hi ci-in Sunday ni-in kician sak a, Lebanon cidamna ukna in mi dang nih zong si hi ci hi; a vui ding a ding vanleng khua kongpi lungphona a tawp sak uh hi. Syria leitaw-lam Quneitra ah zong Israel thau kahna in mi 15,000 a ding tui a pia al-Asbah tui pump-na mun sia a, a kiang khua 3 ah mei tawp hi ci-in Syria mei ukna in gen hi; a bawl kik ding mite a pai theih lohna dingin thau kahna om hi ci uh hi. Tua ma Sunday mahin Israel in a galkap mun a ka pasal khat vanleng tawh a ka uh hi ci a, hih thu nih a kizom hiam cih kician lo lai hi. Lebanon makai Joseph Aoun in Lebanon kahna pen a lauhuai khanna leh Lebanon ukna a palsatna hi ci hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
             },
             {
-              "name": "Reuters via KSEV",
-              "url": "https://ksevradio.com/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say/"
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-shelling-damages-water-pumping-station-southern-syria-2026-12-27/"
             }
           ]
         },
@@ -53,10 +57,34 @@
           ]
         },
         {
+          "category": "Europe",
+          "place": "Tallkrogen, Stockholm / Helsingborg, Sweden / Australia",
+          "title": "Sweden: Tallkrogen ah mi nih si a, pasal nih kiman hi; Electrolux cyber kahna zong om hi",
+          "text": "Sunday zingsang nai 3:17 in Stockholm leitaw-lam Tallkrogen a inn (villa) khat sungah thau kahna om a, a pua mi nih si hi ci-in police in gen uh hi; inn sungah mi dangte zong om uh hi. Police in a kiangah pasal nih man uh a, a thu a dong khit ciangin thukhen ukpi (åklagare) in a koih lai ding thukhen hi; hih thu pen mi thatna (mord) leh thau thukham lian palsatna hi ci-in sui uh a, a hang kician lo lai hi. Justitieminister Gunnar Strömmer in a si mite leh a innkuante a phawk hi ci a, Justitiedepartementet in police tawh a thu a kizom lai hi ci hi. Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) kangna pen huhna mite in a phelh khin uh a, mi liam om lo a, police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh hi. SMHI in Sunday ni-in Norrland lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak banah, leitaw-lam leh nisuahna-lam Norrbottensfjällen leh nisuahna-lam Västerbottensfjällen ah vuk leh huih a ding a eng kidopna thak a pia hi. Sweden company Electrolux in zong Australia a online dawr 5 ah cyber kahna hangin a lei mi 18,000 kim a tuak thei uh hi ci a, min, email, inn omna, phone nambat leh credit card thu a la thei uh hi ci-in gen hi; Saturday ni-in a dawrte a hoih kik ta hi ci uh a, a thu a la taktak uh hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Polisen",
+              "url": "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-morddrap-stockholm/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/107/strommermina-tankar-ar-med-offren-37558862"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/113/ytterligare-vadervarningar-i-norr-37558868"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
+            }
+          ]
+        },
+        {
           "category": "Asia",
           "place": "Tel Aviv / Gaza / Beirut, Lebanon",
           "title": "Tel Aviv lungphona ah police 31 liam a, Gaza ah mi 10 val si hi",
-          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, Ayalon lampi lianah lut in mei tawh ka in police tawh kidawng uh hi; police 31 liam a, mi 29 man uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona a zom lai ding leh mi a sat lo ding gen a, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah Saturday ni Israel kahna hangin Palestinian mi 10 val si hi ci-in cidamna ukpite thu a zui in AP in gen a, December 10 pan a si mi 87 val pha ta hi ci uh hi; Israel in galvan a nei mite a ka uh hi ci a, AP in a thu a tuam in kician sak zo lo hi. Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi.",
+          "text": "Saturday nitak Tel Aviv ah Prime Minister lui Benjamin Netanyahu a huh mite in ukpi thak a nialna lungphona bawl uh a, Ayalon lampi lianah lut in mei tawh ka in police tawh kidawng uh hi; police 31 liam a, mi 29 man uh hi ci-in police in gen uh hi. Netanyahu in video thugenna ah lungphona a zom lai ding leh mi a sat lo ding gen a, Sunday ni-in venna ukpi Yair Golan leh Prime Minister Gadi Eisenkot in hih thu a ding kikhopna a bawl ding uh hi. Gaza ah Saturday ni Israel kahna hangin Palestinian mi 10 val si hi ci-in cidamna ukpite thu a zui in AP in gen a, December 10 pan a si mi 87 val pha ta hi ci uh hi; Israel in galvan a nei mite a ka uh hi ci a, AP in a thu a tuam in kician sak zo lo hi. Lebanon ah Israel in Hezbollah makai lian khat a ka uh hi ci uh a, Beirut vanleng khua kongpi ah Hezbollah mite in nai tampi lampi kham uh hi. Israel leh Hamas in Saturday ni Gaza City kahna ah Hamas a West Bank galkap makai Shakeeb Owewi si hi ci-in kician sak uh hi ci-in thuthangte in gen uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -73,6 +101,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+            },
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta"
             }
           ]
         },
@@ -80,7 +112,7 @@
           "category": "Europe",
           "place": "Mietkie-Kolonia, Poland / Odesa, Ukraine / Porvoo, Finland",
           "title": "Poland ah Russia drone kia a, Russia in Odesa kiang long ka hi ci hi",
-          "text": "Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Finland in zong Christmas nitak Porvoo kiang Gulf of Finland tungah Russia An-124 vanleng in minute 2 kim a van uh palsat hi ci-in a um uh a, suina kipan ta hi; a palsat taktak hiam cih kician lo lai a, Russia lam genna om lo lai hi. Finland leh Russia gamgi ukpite in a hong tung ding pawi sungin December 23 ni Finland in a kapkhiat Russia cruise missile thu a kikum ding uh hi ci-in Yle in gen hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi. Russia venna ukna in Sunday ni-in zan sung Ukraine a galvan leh mei bawlna mun leh Odesa khuapi nisuahna-lam kilometre 26 a gamla Black Sea a van puak long khat a ka uh hi ci a, long in Ukraine a ding galvan a puak hi ci uh hi; Reuters in hih Russia genna a tuam in kician sak zo lo hi, a siatna leh mi si om hiam cih kician lo lai hi.",
+          "text": "Saturday nitak nai 7:24 (Poland hun) in Russia drone khat Poland vanah lut a, minute 2 leh second 30 sung kilometre 20 kim leng khit ciangin Hrubieszów kiang Mietkie-Kolonia khua ah kia hi ci-in Poland galkapte in gen uh hi; mi liam leh inn siatna om lo hi. Finland in zong Christmas nitak Porvoo kiang Gulf of Finland tungah Russia An-124 vanleng in minute 2 kim a van uh palsat hi ci-in a um uh a, suina kipan ta hi; a palsat taktak hiam cih kician lo lai a, Russia lam genna om lo lai hi. Finland leh Russia gamgi ukpite in a hong tung ding pawi sungin December 23 ni Finland in a kapkhiat Russia cruise missile thu a kikum ding uh hi ci-in Yle in gen hi. Ukraine lamah Christmas kidona tawpna a bei khit kahna hangin gam bup ah mi 4 si-in mi 22 liam a, Kyiv inn 3,000 kim ah sa (heating) om lo lai hi. Russia venna ukna in Sunday ni-in zan sung Ukraine a galvan leh mei bawlna mun leh Odesa khuapi nisuahna-lam kilometre 26 a gamla Black Sea a van puak long khat a ka uh hi ci a, long in Ukraine a ding galvan a puak hi ci uh hi; Reuters in hih Russia genna a tuam in kician sak zo lo hi, a siatna leh mi si om hiam cih kician lo lai hi. Sweden gamdang ukpi Ebba Busch in Sunday ni-in Finland van palsatna te pen Russia in NATO a bangci dawn ding hiam cih a theih nadingin a khanna (stresstest) hi thei hi ci-in TV4 Nyhetsmorgon ah gen hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -97,6 +129,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/russia-says-it-struck-cargo-vessel-near-ukraines-odesa-2026-12-27/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/131/busch-stresstest-av-nato-37558844"
             }
           ]
         },
@@ -104,7 +140,7 @@
           "category": "Myanmar / Zogam",
           "place": "Mindat / Falam, Chin State",
           "title": "Mindat kua in uk hiam kician lo lai a, Min Aung Hlaing tuni China ah pai hi",
-          "text": "Myanmar SAC in December 24 ni-in Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna hi-in a tuam in kician sakna om lo lai hi; khuapi kua in uk taktak hiam cih kician lo lai hi. Chin People's Army leh Arakan Army lam genna a kician om lo lai a, Matupi lamah galkap nawkna khang hi ci-in thuthangte in gen uh hi. December 28 pan 30 dong Falam ah Chin State kilemna thu kikumna om ding ci uh a, SAC Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ta hi. Myanmar makai Min Aung Hlaing pen tuni December 27 pan 29 dong China Guilin ah Lancang-Mekong makai kikhopna a pai ding a, China ukpite leh Hong Kong makai tawh a kimu ding hi ci-in Reuters in gen hi; February 5 pan 9 dong Naypyidaw kilemna kikhopna gelna om ahi zongin galdo pawlte in a sang ding hiam cih kician lo lai hi.",
+          "text": "Myanmar SAC in December 24 ni-in Mindat la kik ta hi ci ahi zongin, hih pen SAC lam genna hi-in a tuam in kician sakna om lo lai hi; khuapi kua in uk taktak hiam cih kician lo lai hi. Chin People's Army leh Arakan Army lam genna a kician om lo lai a, Matupi lamah galkap nawkna khang hi ci-in thuthangte in gen uh hi. December 28 pan 30 dong Falam ah Chin State kilemna thu kikumna om ding ci uh a, SAC Christmas nai 36 kidona tawpna pen December 26 zingsang nai 6 in bei ta hi. Myanmar makai Min Aung Hlaing pen tuni December 27 pan 29 dong China Guilin ah Lancang-Mekong makai kikhopna a pai ding a, China ukpite leh Hong Kong makai tawh a kimu ding hi ci-in Reuters in gen hi; February 5 pan 9 dong Naypyidaw kilemna kikhopna gelna om ahi zongin galdo pawlte in a sang ding hiam cih kician lo lai hi. SAC a thuthang Global New Light of Myanmar in, Gamgi Thu ukpi Lt-Gen Phone Myat in Saturday ni Falam ah a inn a nusia mite leh ukpi nasepte a ding kyat million 50 man buh, sathau, ci leh MRTV set-top box a pia hi ci-in gen hi; hih pen SAC lam genna hi.",
           "sources": [
             {
               "name": "Burma Insight (The Irrawaddy)",
@@ -117,6 +153,10 @@
             {
               "name": "Reuters via The Public Briefing",
               "url": "https://thepublicbriefing.com/story/myanmar-confirms-china-visit-ahead-of-planned-peace-conference--dc431a5273f335b3"
+            },
+            {
+              "name": "Global New Light of Myanmar",
+              "url": "https://www.gnlm.com.mm/moba-provides-basic-foodstuffs-to-idps/"
             }
           ]
         },
@@ -169,34 +209,6 @@
           ]
         },
         {
-          "category": "Europe",
-          "place": "Tallkrogen, Stockholm / Helsingborg, Sweden / Australia",
-          "title": "Sweden: Stockholm thau kahna om a, Electrolux cyber kahna in mi 18,000 tuak thei hi",
-          "text": "Sunday zingsang nai 3:17 in Stockholm leitaw-lam Tallkrogen a inn (villa) khat sungah a kimkhat thau kahna om hi ci-in police in gen uh a, police tampi pai uh hi. Mi liam om hiam leh mi kiman om hiam cih police in gen lo lai uh a, hih thu pen a lian thau thukham palsatna hi ci-in sui lai uh hi. Saturday nitak Helsingborg Stattena a mawtaw bawlna inn (bilverkstad) khat hat mahmah in kang a, meikhu hangin Ängelholmsleden lampi a nih lam tuak kham uh hi; nitak nai 9 kimah huhna nasep bei a, mi liam om lo hi ci-in SVT Text in gen hi. Police in mei a kipatna hang a sui nadingin mordbrand thu gelh uh a, lampi zong a hoih kik ta hi. Västerås ah Christmas Eve ni numei khat a si in kimu na thu ah a kiman pasal pen a mawhna a kiam sak khit ciangin khahkhia uh a, suina om lai hi ci-in ukpite in gen uh hi. SMHI in Sunday nitak lam Norrland tuipi kiang lampite a nam (ishalka) theihna a ding a eng kidopna a khang sak a, a tuam in a khal guah hangin kidawm ding hi ci uh hi. Sweden company Electrolux in zong Sunday ni-in Australia a online dawr 5 ah cyber kahna hangin a lei mi 18,000 kim a tuak thei uh hi ci hi; a guta mite in September 1 pan December 25 dong min, email, inn omna, phone nambat leh credit card thu a la thei uh hi ci-in company in gen a, Saturday ni-in a dawrte a hoih kik ta hi ci uh hi. A thu a la taktak uh hiam cih kician lo lai hi.",
-          "sources": [
-            {
-              "name": "Polisen",
-              "url": "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-vapenlagen-stockholm/"
-            },
-            {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/194/skjutning-i-bostad-i-stockholm-37558468?utm_source=brottsplatskartan&utm_medium=referral&utm_campaign=newslist"
-            },
-            {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/108"
-            },
-            {
-              "name": "Polisen",
-              "url": "https://polisen.se/aktuellt/handelser/2026/december/26/26-december-18.36-brand-helsingborg/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/government/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-2026-12-27/"
-            }
-          ]
-        },
-        {
           "category": "Khuahun",
           "place": "Northeast United States / São Paulo / Rio de Janeiro, Brazil",
           "title": "America ah khua sia in zinna nawngkai a, Brazil ah sa mahmah hi",
@@ -214,10 +226,14 @@
         },
         {
           "category": "Sum leh pai",
-          "place": "United States / China",
-          "title": "Musk in America naupangte SpaceX share nih pia ding a, China nasep sum khang hi",
-          "text": "Elon Musk in Saturday ni-in, a masa hawmna khit ciangin a account a la America naupang khempeuh kiangah SpaceX share nih a manlang in a pia ding hi ci hi. A masa penin Monday ni-in naupang million 9.2 account sungah dollar billion 2.8 man share a koih khin uh hi ci-in Reuters in gen hi. China lamah zong January pan November dong nasep company liante a sum ngahna pen a masa kum sangin 14.8% in khang hi ci-in ukpi thuthang in Sunday ni-in gen a, January pan October dong 16% a khan na sangin a khangna a nuam zaw hi.",
+          "place": "Beijing, China / United States",
+          "title": "China in America sumbawlna thu suina a bei sak a, a muhnate gen lo lai hi",
+          "text": "China in Sunday ni-in America sumbawlna khamna thu nih a suina a bei sak ta hi ci ahi zongin, a muhnate a gen lo lai hi ci-in sumbawlna ukna in gen hi; a hun a tun ciangin a gen ding uh hi ci uh hi. Hih suina pen America in March kha ah a kipan suina nih a lehdo na hi a, China in America in gam bup sumbawlna leh a hing (green) van bawlna a nawngkai sak hi ci hi. China leh America in a sumbawlna kidona tawpna pen July 10 dong kha 6 a zom khin uh ahi zongin, technology leh tariff thu ah kidona thak a piang thei lai hi. Elon Musk in zong Saturday ni-in, a masa hawmna khit ciangin a account a la America naupang khempeuh kiangah SpaceX share nih a manlang in a pia ding hi ci a, China nasep company liante a sum ngahna pen January pan November dong a masa kum sangin 14.8% in khang hi ci-in ukpi thuthang in gen hi.",
           "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/"
+            },
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/media-telecom/musk-says-spacex-will-transfer-two-shares-claimed-us-child-accounts-2026-12-27/"
@@ -2311,6 +2327,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-27T10:24:58+01:00",
+  "updated": "2026-12-27T12:22:36+01:00",
   "url": "https://zominews.github.io/"
 }
