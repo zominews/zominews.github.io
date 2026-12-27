@@ -1,6 +1,228 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "label": "28 December 2026",
+      "items": [
+        {
+          "category": "Asia",
+          "place": "Khasab, Oman / Tehran, Iran",
+          "title": "Oman kiang long khat kahna in ka a, America in Iran tawh kikumna ngen hi ci uh hi",
+          "text": "Sunday nitak Oman Khasab nisuahna-lam nautical mile 18 a gamla ah sathau long khat pen a theih loh van khat in ka hi ci-in UKMTO in gen a, long a om mite khempeuh a bit uh hi ci hi. Hih mun pen Hormuz Strait lutna kiang hi a, tua lampi tungtawnin leitung sathau a li khat kim a pai ngei hi. Iran ukpi lian khat in, America makai huh JD Vance in kha masa in Iran tawh a tuam kikumna a ngen ahi zongin Tehran in dawnna pia lo lai hi ci-in Reuters kiangah gen hi; White House in genna pia lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Belgrade, Serbia",
+          "title": "Serbia ah sangnaupangte a huh Radomir Saicic in president teelna 83.7% tawh zo hi",
+          "text": "Serbia president teelna ah sangnaupangte a huh chemistry sangsia Radomir Saicic in a masa teelna ah 83.7% ngah in zo hi ci-in a et mite CRTA in a masa thuthang gen hi. Ivica Dacic in 9.2% leh Bogoljub Karic in 4.1% ngah uh a, a teel thei mite 33.2% kim bek in teel uh hi. Teelna ukna RIK a kician a zo mi thu pen gen lo lai uh a, Saicic a pawl in 86.6% ngah hi ci uh hi.",
+          "sources": [
+            {
+              "name": "CDS News (CRTA)",
+              "url": "https://cdsnews.com/article/radomir-saicic-wins-serbia-s-presidency-with-83-7-of-vote-658415/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Benapole, Bangladesh / India",
+          "title": "Tuni Sheikh Hasina Bangladesh ah ciah kik ding hi ci a, gamgi ah venna khauhsak uh hi",
+          "text": "Bangladesh makai lui Sheikh Hasina in tuni December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl Awami League in gen hi. Hasina pen 2024 kum lungphona khit India ah tai a, Bangladesh ah si ding thukhenna ngah hi; a ciah kik ciangin bang piang ding hiam cih kician lo lai hi. Bangladesh leh India gamgi ah venna khauhsak uh a, a huh mite pen Jashore ah kikhawm ding gen uh hi.",
+          "sources": [
+            {
+              "name": "CNN (Reuters)",
+              "url": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam?cid=external-feeds_iluminar_meta"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Mindat / Falam, Chin State / Mansi, Kachin State",
+          "title": "Mindat kua in uk hiam kician lo lai a, Falam ah kilemna kikumna kipan ding hi",
+          "text": "Myanmar SAC in Mindat la kik ta hi ci ahi zongin, Chin lam pawlte in a kician in sang lo uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. Mansi kahna ah naupang khat kihel mi 5 val si hi ci-in a kiang mite thu a zui in thuthangte in gen uh a, a tuam in kician sakna om lo lai hi. December 28 pan 30 dong Falam ah Chin State kilemna thu kikumna om ding ci uh a, a piang taktak ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Burma Insight (The Irrawaddy)",
+              "url": "https://burmainsight.com/junta-retakes-mindat-southern-chin-matupi-under-pressure/"
+            },
+            {
+              "name": "m.CDM",
+              "url": "https://moemaka.net/eng/2026/12/december-26-2026-m-cdm-domestic-news/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Kyiv, Ukraine / Karachev, Russia",
+          "title": "Kyiv drone kahna ah mi khat si a, Ukraine in ama missile tawh Russia ka hi ci hi",
+          "text": "Sunday nitak Kyiv ah Russia drone kahna in mi khat si-in mi 6 liam a, khat a sia mahmah hi ci-in khuapi ukpi Vitali Klitschko in gen hi. Ukraine makai Volodymyr Zelenskiy in, a galkapte in Russia Bryansk gam Karachev a galvan bawlna mun pen Ukraine ama missile mahmah tawh ka uh hi ci a, hih pen gal sungah a masa pen hi ci hi. Galvan bawlna mun a ka taktak hiam cih Reuters in a tuam in kician sak zo lo hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Bekaa Valley, Lebanon / Gaza",
+          "title": "Israel in Lebanon ah kahna zom a, Gaza ah mi 4 si hi ci uh hi",
+          "text": "Israel in Sunday ni-in Lebanon nisuahna-lam Bekaa Valley ah vanleng tawh kahna tampi bawl a, Hezbollah makai Bilal Abu Issa a si khit ni khat khit hi ci-in Reuters in gen hi. Lebanon makai Joseph Aoun in hih kahna te pen a gam a palsatna hi ci hi. Gaza ah zong Sunday ni-in Israel kahna hangin kum 11 numei naupang khat kihel mi 4 si hi ci-in cidamna huhna mite in gen uh a, Israel galkapte in a thu a et lai uh hi ci uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+            },
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Yaoundé, Cameroon",
+          "title": "Cameroon la sakna mun kongpi kinelna ah mi 21 val si a, mi 31 liam hi",
+          "text": "Saturday nitak Cameroon khuapi Yaoundé ah rapper Tiakola la sakna a ngak mihingte a kinelna ah mi 21 val si-in mi 31 liam hi ci-in president ukna in gen hi. A si mi zah pen a tawpna hi lo lai a, suina kipan ta hi ci uh hi. Tiakola in la sa lo hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+            },
+            {
+              "name": "People (BBC/AFP)",
+              "url": "https://people.com/9-dead-after-crowd-surge-at-stadium-entrance-ahead-of-rapper-concert-12420125"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Gedaref, Sudan / Addis Ababa, Ethiopia",
+          "title": "Sudan in Ethiopia a ambassador sam kik a, UN in tuni gamgi thu kikum ding hi",
+          "text": "Sudan in Ethiopia khuapi Addis Ababa a a ambassador pen kikumna a ding sam kik hi ci-in gamdang ukpi in Sunday ni-in gen hi. Sudan in RSF pawlte Ethiopia pan gamgi kan in ka uh hi ci a, Ethiopia in nial in RSF a nasep pen a ukpi a nasep hi lo hi ci hi. Kua genna a man taktak hiam cih kician lo lai a, UN Security Council in tuni December 28 ni-in hih thu kikum ding hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Cuba / United States / Somalia",
+          "title": "America ukpite in Cuba kahna a lauhuai sak uh a, Trump in Somalia sum puakna kham ding gen hi",
+          "text": "America Democrat ukpite leh Republican pawlkhat in Cuba a kahna pen Congress a phalna om loin thukham palsatna hi ding hi ci-in hilh uh hi ci-in Reuters in gen hi. Mexico makai Claudia Sheinbaum in kilemna lampi a zong ding gen hi. Trump in zong America pan Somalia ah sum puakna a kham ding gen a, a mawhsakna a tuam in kician sakna om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Tallkrogen, Stockholm, Sweden",
+          "title": "Sweden: Tallkrogen thau kahna ah mi nih si a, Kristersson in a innkuante phawk hi ci hi",
+          "text": "Sunday zingsang Stockholm leitaw-lam Tallkrogen a inn khat sungah thau kahna om a, a pua mi nih si hi ci-in police in gen uh hi; a si mite khat pen police a ding a nasep mi hi ci uh hi. Pasal nih man uh a, mi thatna thu hi ci-in sui uh a, a hang kician lo lai hi. Prime Minister Ulf Kristersson in a si mite a innkuante a phawk hi ci-in gen hi.",
+          "sources": [
+            {
+              "name": "Polisen",
+              "url": "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-morddrap-stockholm/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/107/polisanstalld-skjuten-i-villa-37559033"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/109/kristersson-tanker-pa-de-anhoriga-37559512"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Taiz, Yemen / Jeddah, Saudi Arabia / Erbil, Iraq",
+          "title": "Houthi te in Saudi mei mun ka hi ci uh a, Yemen kahna ah mi 11 si hi ci uh hi",
+          "text": "Yemen Houthi te in Saudi Arabia Jeddah a mei puakna mun khat a ka uh hi ci-in gen uh hi ci-in Reuters in gen hi. Houthi te a uk TV in, Saudi kahna in Taiz gam van zuakna mun khat ka a, mi 11 si-in mi 21 liam hi ci a; Saudi in genna pia lo lai a, a tuam in kician sakna om lo lai hi. Iraq Erbil kiangah zong Iran Kurd galdo pawl a mun khat pen drone in ka hi ci-in venna lam mite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/houthis-claim-responsibility-attack-saudi-power-station-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "DR Congo",
+          "title": "Congo Ebola natna ah a ngah mi 14,001 pha a, mi 7,066 si ta hi",
+          "text": "DR Congo ah Ebola natna a ngah mi 14,001 pha ta a, a si mi 7,066 pha hi ci-in ukpi thuthang a zui in Reuters in gen hi. Natna pen gam 8 sungah om a, Bundibugyo Ebola a ding a kician vaccine leh zatui om lo lai hi. WHO in gam 4 ah ni 42 sung a ngah thak om lo hi ci a, a dang gamte ah natna a kizel lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/"
+            },
+            {
+              "name": "Reuters via WNCY",
+              "url": "https://wncy.com/2026/12/27/congo-ebola-cases-top-14000-government-data-show/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Gulf gamte / Hormuz Strait",
+          "title": "Gulf sumbawlna mun tampi kiam a, long kahna hangin sathau thu lauhuai lai hi",
+          "text": "Sunday ni-in Gulf gam sumbawlna mun tampi kiam a, Saudi Arabia a lian pen 0.7% in kiam hi ci-in Reuters in gen hi. Long kahna, Saudi leh Houthi kidona leh Iran thu lauhuaina in sumbawlna a nawngkai sak hi ci uh hi. Hormuz Strait lampi a nawngkai leh leitung sathau man a khang thei hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Red Deer, Canada",
+          "title": "JVM ah Sweden in Slovakia 5-2 in zo a, Genborg in goal 3 khum hi",
+          "text": "Ice hockey JVM ah Sweden in Slovakia pen 5-2 in zo a, Eddie Genborg in goal 3 khum hi. Sweden pen Finland tawh a masa kimawlna a lel khit a masa zo na hi a, Tuesday ni-in Germany tawh kimawl ding hi. Czechia in zong Latvia pen 4-1 in zo hi.",
+          "sources": [
+            {
+              "name": "Daily Faceoff",
+              "url": "https://www.dailyfaceoff.com/news/2027-world-juniors-genborg-boumedienne-highlight-top-standouts-slovakia-sweden-goljer-dec-27"
+            },
+            {
+              "name": "USA Today",
+              "url": "https://www.usatoday.com/story/sports/hockey/juniors/2026/12/26/world-juniors-schedule-2027-usa-roster-hockey/93178203007/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "label": "27 December 2026",
       "items": [
@@ -2471,6 +2693,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-27T22:22:16+01:00",
+  "updated": "2026-12-28T00:21:39+01:00",
   "url": "https://zominews.github.io/"
 }
