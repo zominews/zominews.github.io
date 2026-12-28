@@ -7,16 +7,16 @@
         {
           "category": "Asia",
           "place": "Kolkata / Petrapole-Benapole, India / Bangladesh",
-          "title": "Sheikh Hasina gamgi lam pai hi ci uh a, a huh mite zong kikhawm uh hi; a kan hiam kician lo lai hi",
-          "text": "Monday zingsang Bangladesh makai lui Sheikh Hasina in New Delhi nusia in West Bengal tung a, Petrapole-Benapole gamgi lam pai hi ci-in Awami League makai Hasan Mahmud in Reuters kiangah gen hi. Kolkata ah a huh mi 300 kim zingsang ma-in kikhawm uh a, gamgi lam a pai ding mi dang tampi zong om ding kilamen hi. Bangladesh ukpi in Hasina gam sung a lut leh man ding uh a, a ciah kikna lampi pen India in a piak kikna (extradition) bek hi ci uh hi. Sunday ni Jashore gamah kidawngna ah police ukpi neu khat kap si a, Bangladesh meileng 27 kha tawp dong tawp sak uh a, Petrapole-Benapole gamgi kan-na ni nih sung kham uh hi. Hasina in gamgi a kan taktak hiam cih kician lo lai hi.",
+          "title": "Sheikh Hasina Kolkata tungin gamgi lam pai a, Bangladesh lamah puakna om hi; a kan hiam kician lo lai hi",
+          "text": "Monday zingsang Bangladesh makai lui Sheikh Hasina pen India Kolkata ah tungin, Petrapole-Benapole gamgi lam mawtaw tampi tawh pai hi ci-in Reuters in gen hi. A huh Awami League mite 300 kim zingsang ma-in Kolkata ah kikhawm uh a, Bangladesh lam gamgi ah Hasina a nial mite in puakna neu (crude bomb) 3 a puaksak uh hi ci-in Reuters a mu mi in gen hi. Bangladesh ukpi in Hasina gam sung a lut leh man ding uh a, a ciah kikna lampi pen India in a piak kikna (extradition) bek hi ci uh hi. Sunday ni Jashore gamah kidawngna ah police ukpi neu khat kap si a, Bangladesh meileng 27 kha tawp dong tawp sak uh a, Petrapole-Benapole gamgi kan-na ni nih sung kham uh hi. Hasina in gamgi a kan taktak hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"
             },
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/asia-pacific/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence-2026-12-28/"
+              "name": "Reuters via 94.7 The Beast",
+              "url": "https://947thebeast.com/2026/12/27/hundreds-rally-near-india-border-for-hasinas-planned-return-to-bangladesh/"
             }
           ]
         },
@@ -70,21 +70,21 @@
         },
         {
           "category": "Europe",
-          "place": "Kyiv, Ukraine / Karachev / Smolensk, Russia",
-          "title": "Kyiv drone kahna ah mi khat si a, Smolensk galvan bawlna mun mei lian hi ci uh hi; kician lo lai hi",
-          "text": "Sunday nitak Kyiv ah Russia drone kahna in mi khat si-in mi 6 liam a, khat a sia mahmah hi ci-in khuapi ukpi Vitali Klitschko in gen hi. Ukraine makai Volodymyr Zelenskiy in, a galkapte in Russia Bryansk gam Karachev a galvan bawlna mun pen Ukraine ama missile mahmah tawh ka uh hi ci a, hih pen gal sungah a masa pen hi ci hi. Galvan bawlna mun a ka taktak hiam cih Reuters in a tuam in kician sak zo lo hi. Sunday nitak Russia Smolensk gam a drone leh missile bawlna mun khat ah mei lian om hi ci-in Ukraine a et mite in gen uh a, Ukraine kahna hi ci uh hi ci-in SVT Text in gen hi. Russia gam ukpi Vasilij Anochin in Ukraine drone leh missile a hong pai ding hilh masa a, ahi zongin bang in ka taktak hiam leh a siatna bangzah hiam cih kician lo lai hi.",
+          "place": "Kyiv, Ukraine / Rostov-on-Don / Nevinnomyssk / Smolensk, Russia",
+          "title": "Ukraine drone in Russia leitaw-lam ah mi 9 liam sak a, Lavrov in kilemna tawntung sang lo ding ci hi",
+          "text": "Monday ni Ukraine drone kahna in Russia leitaw-lam ah mi 9 liam hi ci-in gam ukpite in gen uh hi ci-in Reuters in gen hi. Rostov-on-Don leh a kiang gamah drone 24 kim kapkhiat uh a, mi 6 liam in innte sia a, Stavropol gam Nevinnomyssk ah mi 3 zatui inn pai uh a, sangte khak uh hi. Russia gamdang ukpi Sergei Lavrov in TASS kiangah, Ukraine in a galkapte a kithawi kik nadingin kilemna tawntung a sang lo ding uh hi ci hi; pawi hun kidona tawpna neu 3 a gel uh hi. Sunday nitak Kyiv ah Russia drone kahna in mi khat si-in mi 6 liam hi ci-in khuapi ukpi Vitali Klitschko in gen a, Ukraine makai Volodymyr Zelenskiy in a galkapte in Russia Karachev a galvan bawlna mun pen Ukraine ama missile mahmah tawh ka uh hi ci hi. Smolensk galvan bawlna mun mei lian thu leh a siatna bangzah hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/"
+              "url": "https://www.reuters.com/world/ukrainian-drone-strikes-injure-9-southern-russia-officials-say-2026-12-28/"
             },
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
+              "url": "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/"
             },
             {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/192/uppgifter-slog-till-mot-vapenfabrik-37560140"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/"
             }
           ]
         },
@@ -126,13 +126,17 @@
         },
         {
           "category": "America",
-          "place": "Cuba / United States / Somalia",
-          "title": "America ukpite in Cuba kahna a lauhuai sak uh a, Trump in Somalia sum puakna kham ding gen hi",
-          "text": "America Democrat ukpite leh Republican pawlkhat in Cuba a kahna pen Congress a phalna om loin thukham palsatna hi ding hi ci-in hilh uh hi ci-in Reuters in gen hi. Mexico makai Claudia Sheinbaum in kilemna lampi a zong ding gen hi. Trump in zong America pan Somalia ah sum puakna a kham ding gen a, a mawhsakna a tuam in kician sakna om lo lai hi.",
+          "place": "Cuba / Arizona, United States / Somalia",
+          "title": "America ukpite in Cuba kahna a lauhuai sak uh a, thukhenna in gamgi pal bawlna kham lai hi",
+          "text": "America Democrat ukpite leh Republican pawlkhat in Cuba a kahna pen Congress a phalna om loin thukham palsatna hi ding hi ci-in hilh uh hi ci-in Reuters in gen hi. Mexico makai Claudia Sheinbaum in kilemna lampi a zong ding gen hi. Trump in zong America pan Somalia ah sum puakna a kham ding gen a, a mawhsakna a tuam in kician sakna om lo lai hi. America thukhenna in zong Tohono O'odham mite a gam Arizona leitaw-lam ah Trump ukpi a gamgi pal (border wall) bawlna pen a hun tawm sung kham hi ci-in Reuters in gen hi; thukhen mite 2-1 in thukhen uh a, a tawpna thukhenna hi lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/us-court-temporarily-blocks-border-wall-opposed-by-native-americans-2026-12-28/"
             }
           ]
         },
@@ -150,9 +154,9 @@
         },
         {
           "category": "Technology",
-          "place": "Seoul, South Korea / Beijing, China",
-          "title": "Samsung a van zuak mi tungtawnin hacker lut a, China in AI thukham gelna et kipan hi",
-          "text": "South Korea ukpi khat in Monday ni-in, Samsung Electronics a ding a nasep company khat tungtawnin hacker-te lut in Samsung cloud sungah a nasep mite a phone nambat 1,600 val leh min 145 a la uh hi ci-in gam venna ukna thu a zui in gen hi ci-in Reuters in gen hi. A thu a sui kipan ta uh hi. China ah zong AI thukham gelna pen gam ukna lianpen ah a masa etna a ding puak uh a, hih gelna in AI a lauhuaina a zui in a ukna leh venna a palsat leh mawhna a om ding gen hi ci-in Xinhua thu a zui in Reuters in gen hi.",
+          "place": "Seoul, South Korea / Beijing, China / Singapore",
+          "title": "Samsung a van zuak mi tungtawnin hacker lut a, Singapore bank ah zong sum la uh hi",
+          "text": "South Korea ukpi khat in Monday ni-in, Samsung Electronics a ding a nasep company khat tungtawnin hacker-te lut in Samsung cloud sungah a nasep mite a phone nambat 1,600 val leh min 145 a la uh hi ci-in gam venna ukna thu a zui in gen hi ci-in Reuters in gen hi. A thu a sui kipan ta uh hi. China ah zong AI thukham gelna pen gam ukna lianpen ah a masa etna a ding puak uh a, hih gelna in AI a lauhuaina a zui in a ukna leh venna a palsat leh mawhna a om ding gen hi ci-in Xinhua thu a zui in Reuters in gen hi. Singapore ah Malayan Banking in a web banking ah cyber kahna hangin a phalna om loin sum puakna om a, a lei mi 1,100 val a tuak uh hi ci-in Sunday nitak gen hi ci-in Reuters in gen hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -161,6 +165,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking-2026-12-28/"
             }
           ]
         },
@@ -182,17 +190,13 @@
         },
         {
           "category": "Asia",
-          "place": "Tokyo, Japan",
-          "title": "Japan sangnaupang ukpi Yoshihiro Seki in a nasep nusia a, Takaichi ukpi pan a paisan nihna hi",
-          "text": "Monday ni Japan sangnaupang ukpi Yoshihiro Seki in Prime Minister Sanae Takaichi kiangah a nasep nusia ding gen hi ci-in Reuters in gen hi. A sum zongna thu hangin mawhsakna khang a, amah pen Takaichi ukpi pan a paisan nihna hi; October kha in lo ukpi Kazuo Yana paisan khin hi. Japan sum lamah November kha factory bawlna 0.2% bek khang a, a kilamen 1.2% sangin tawm hi ci-in ukpi thuthang in gen hi.",
+          "place": "United States / Taiwan / China",
+          "title": "Trump in Taiwan pen China a hi ci-in gelh a, America ukna tawh kituak lo hi ci uh hi",
+          "text": "America makai Donald Trump in Sunday ni Truth Social ah Taiwan pen China a hi ci-in gelh a, hih pen America a ngeina ukna tawh kituak lo hi ci-in Reuters in gen hi. Amah in China in AI chip a ngahna a kham thukham a nialna thu gelh a, tua thukham pen ama min suai loin ni 10 khit ciangin thukham a suak ding hi. White House, America gamdang ukna leh China leh Taiwan gamdang uknate in genna pia lo lai uh a, Trump a genna in ukna a khek taktak hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/japanese-education-minister-seki-submits-resignation-2026-12-28/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/"
+              "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/"
             }
           ]
         },
@@ -216,15 +220,15 @@
           "category": "Kimawlna",
           "place": "Red Deer, Canada",
           "title": "JVM ah Sweden in Slovakia 5-2 in zo a, Genborg in goal 3 khum hi",
-          "text": "Ice hockey JVM ah Sweden in Slovakia pen 5-2 in zo a, Eddie Genborg in goal 3 khum hi. Sweden pen Finland tawh a masa kimawlna a lel khit a masa zo na hi a, Tuesday ni-in Germany tawh kimawl ding hi. Czechia in zong Latvia pen 4-1 in zo hi.",
+          "text": "Ice hockey JVM ah Sweden in Slovakia pen 5-2 in zo a, Eddie Genborg in goal 3 khum hi. Sweden pen Finland tawh a masa kimawlna a lel khit a masa zo na hi a, Tuesday ni-in Germany tawh kimawl ding hi. Finland in Germany pen 5-2 in zo a, Czechia in Latvia pen 4-1 in zo in, Switzerland in Norway pen overtime ah 3-2 in zo hi.",
           "sources": [
+            {
+              "name": "TSN (AP)",
+              "url": "https://www.tsn.ca/world-juniors/article/sweden-rebounds-from-opening-loss-to-beat-slovakia/"
+            },
             {
               "name": "Daily Faceoff",
               "url": "https://www.dailyfaceoff.com/news/2027-world-juniors-genborg-boumedienne-highlight-top-standouts-slovakia-sweden-goljer-dec-27"
-            },
-            {
-              "name": "USA Today",
-              "url": "https://www.usatoday.com/story/sports/hockey/juniors/2026/12/26/world-juniors-schedule-2027-usa-roster-hockey/93178203007/"
             }
           ]
         }
@@ -2701,6 +2705,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-28T04:18:21+01:00",
+  "updated": "2026-12-28T06:18:21+01:00",
   "url": "https://zominews.github.io/"
 }
