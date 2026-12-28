@@ -6,6 +6,22 @@
       "items": [
         {
           "category": "Asia",
+          "place": "Kolkata / Petrapole-Benapole, India / Bangladesh",
+          "title": "Sheikh Hasina gamgi lam pai hi ci uh a, a huh mite zong kikhawm uh hi; a kan hiam kician lo lai hi",
+          "text": "Monday zingsang Bangladesh makai lui Sheikh Hasina in New Delhi nusia in West Bengal tung a, Petrapole-Benapole gamgi lam pai hi ci-in Awami League makai Hasan Mahmud in Reuters kiangah gen hi. Kolkata ah a huh mi 300 kim zingsang ma-in kikhawm uh a, gamgi lam a pai ding mi dang tampi zong om ding kilamen hi. Bangladesh ukpi in Hasina gam sung a lut leh man ding uh a, a ciah kikna lampi pen India in a piak kikna (extradition) bek hi ci uh hi. Sunday ni Jashore gamah kidawngna ah police ukpi neu khat kap si a, Bangladesh meileng 27 kha tawp dong tawp sak uh a, Petrapole-Benapole gamgi kan-na ni nih sung kham uh hi. Hasina in gamgi a kan taktak hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
           "place": "Beirut / Bekaa Valley, Lebanon / Gaza",
           "title": "Beirut leitaw-lam ah puakna 3 om a, Israel in a ka hi lo hi ci hi; kician lo lai hi",
           "text": "Monday zingsang nai 1:21 kim Lebanon khuapi Beirut leitaw-lam Dahiyeh a Hay Madi ah puakna lian 3 om hi ci-in venna lam mi nih in Reuters kiangah gen uh a, Israel kahna hi ci uh hi. Israel galkap ukpi khat in Beirut kiangah kahna bawl lo uh hi ci-in nial a, kua in ka hiam leh mi si leh liam om hiam cih kician lo lai hi. Hih pen Saturday ni Beirut leitaw-lam ah Hezbollah galkap makai Bilal Abu Issa a sih khit ni nih khit hi a, Sunday ni Lebanon Bekaa Valley leh Gaza kahna ah kum 11 numei naupang khat kihel mi 4 si hi ci-in cidamna mite in gen uh hi.",
@@ -37,38 +53,6 @@
           ]
         },
         {
-          "category": "Europe",
-          "place": "Belgrade, Serbia",
-          "title": "Serbia ah sangnaupangte a huh Radomir Saicic in president teelna 83.7% tawh zo hi",
-          "text": "Serbia president teelna ah sangnaupangte a huh chemistry sangsia Radomir Saicic in a masa teelna ah 83.7% ngah in zo hi ci-in a et mite CRTA in a masa thuthang gen hi. Ivica Dacic in 9.2% leh Bogoljub Karic in 4.1% ngah uh a, a teel thei mite 33.2% kim bek in teel uh hi. Teelna ukna RIK a kician a zo mi thu pen gen lo lai uh a, Saicic a pawl in 86.6% ngah hi ci uh hi.",
-          "sources": [
-            {
-              "name": "CDS News (CRTA)",
-              "url": "https://cdsnews.com/article/radomir-saicic-wins-serbia-s-presidency-with-83-7-of-vote-658415/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Benapole, Bangladesh / India",
-          "title": "Tuni Sheikh Hasina Bangladesh ah ciah kik ding hi ci a, gamgi ah venna khauhsak uh hi",
-          "text": "Bangladesh makai lui Sheikh Hasina in tuni December 28 zingsang India pan Benapole gamgi lampi tungtawnin ciah kik ding hi ci-in a pawl Awami League in gen hi. Hasina pen 2024 kum lungphona khit India ah tai a, Bangladesh ah si ding thukhenna ngah hi; a ciah kik ciangin bang piang ding hiam cih kician lo lai hi. Bangladesh leh India gamgi ah venna khauhsak uh a, a huh mite pen Jashore ah kikhawm ding gen uh hi.",
-          "sources": [
-            {
-              "name": "CNN (Reuters)",
-              "url": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam?cid=external-feeds_iluminar_meta"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/asia-pacific/indian-state-promises-security-sheikh-hasinas-planned-bangladesh-return-2026-12-27/"
-            }
-          ]
-        },
-        {
           "category": "Myanmar / Zogam",
           "place": "Mindat / Falam, Chin State / Mansi, Kachin State",
           "title": "Mindat kua in uk hiam kician lo lai a, Falam ah kilemna kikumna kipan ding hi",
@@ -86,9 +70,9 @@
         },
         {
           "category": "Europe",
-          "place": "Kyiv, Ukraine / Karachev, Russia",
-          "title": "Kyiv drone kahna ah mi khat si a, Ukraine in ama missile tawh Russia ka hi ci hi",
-          "text": "Sunday nitak Kyiv ah Russia drone kahna in mi khat si-in mi 6 liam a, khat a sia mahmah hi ci-in khuapi ukpi Vitali Klitschko in gen hi. Ukraine makai Volodymyr Zelenskiy in, a galkapte in Russia Bryansk gam Karachev a galvan bawlna mun pen Ukraine ama missile mahmah tawh ka uh hi ci a, hih pen gal sungah a masa pen hi ci hi. Galvan bawlna mun a ka taktak hiam cih Reuters in a tuam in kician sak zo lo hi.",
+          "place": "Kyiv, Ukraine / Karachev / Smolensk, Russia",
+          "title": "Kyiv drone kahna ah mi khat si a, Smolensk galvan bawlna mun mei lian hi ci uh hi; kician lo lai hi",
+          "text": "Sunday nitak Kyiv ah Russia drone kahna in mi khat si-in mi 6 liam a, khat a sia mahmah hi ci-in khuapi ukpi Vitali Klitschko in gen hi. Ukraine makai Volodymyr Zelenskiy in, a galkapte in Russia Bryansk gam Karachev a galvan bawlna mun pen Ukraine ama missile mahmah tawh ka uh hi ci a, hih pen gal sungah a masa pen hi ci hi. Galvan bawlna mun a ka taktak hiam cih Reuters in a tuam in kician sak zo lo hi. Sunday nitak Russia Smolensk gam a drone leh missile bawlna mun khat ah mei lian om hi ci-in Ukraine a et mite in gen uh a, Ukraine kahna hi ci uh hi ci-in SVT Text in gen hi. Russia gam ukpi Vasilij Anochin in Ukraine drone leh missile a hong pai ding hilh masa a, ahi zongin bang in ka taktak hiam leh a siatna bangzah hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -97,22 +81,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
-            }
-          ]
-        },
-        {
-          "category": "Africa",
-          "place": "Yaoundé, Cameroon",
-          "title": "Cameroon la sakna mun kongpi kinelna ah mi 21 val si a, mi 31 liam hi",
-          "text": "Saturday nitak Cameroon khuapi Yaoundé ah rapper Tiakola la sakna a ngak mihingte a kinelna ah mi 21 val si-in mi 31 liam hi ci-in president ukna in gen hi. A si mi zah pen a tawpna hi lo lai a, suina kipan ta hi ci uh hi. Tiakola in la sa lo hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
             },
             {
-              "name": "People (BBC/AFP)",
-              "url": "https://people.com/9-dead-after-crowd-surge-at-stadium-entrance-ahead-of-rapper-concert-12420125"
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/192/uppgifter-slog-till-mot-vapenfabrik-37560140"
             }
           ]
         },
@@ -125,18 +97,6 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
-            }
-          ]
-        },
-        {
-          "category": "America",
-          "place": "Cuba / United States / Somalia",
-          "title": "America ukpite in Cuba kahna a lauhuai sak uh a, Trump in Somalia sum puakna kham ding gen hi",
-          "text": "America Democrat ukpite leh Republican pawlkhat in Cuba a kahna pen Congress a phalna om loin thukham palsatna hi ding hi ci-in hilh uh hi ci-in Reuters in gen hi. Mexico makai Claudia Sheinbaum in kilemna lampi a zong ding gen hi. Trump in zong America pan Somalia ah sum puakna a kham ding gen a, a mawhsakna a tuam in kician sakna om lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
             }
           ]
         },
@@ -165,6 +125,62 @@
           ]
         },
         {
+          "category": "America",
+          "place": "Cuba / United States / Somalia",
+          "title": "America ukpite in Cuba kahna a lauhuai sak uh a, Trump in Somalia sum puakna kham ding gen hi",
+          "text": "America Democrat ukpite leh Republican pawlkhat in Cuba a kahna pen Congress a phalna om loin thukham palsatna hi ding hi ci-in hilh uh hi ci-in Reuters in gen hi. Mexico makai Claudia Sheinbaum in kilemna lampi a zong ding gen hi. Trump in zong America pan Somalia ah sum puakna a kham ding gen a, a mawhsakna a tuam in kician sakna om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Kuala Lumpur, Malaysia",
+          "title": "Malaysia makai Anwar in tuni kumpipa tawh kimu ding a, a huhna kician lo lai hi",
+          "text": "Malaysia Prime Minister Anwar Ibrahim in tuni Monday ni-in kumpipa tawh kimu ding hi ci-in Reuters in gen hi. A ukpi pawl a huh ding pawl khat a huhna bangzah hiam cih kician lo lai a, tua pawl in a ukpite a la kik ding gelna a nusia uh hi. BN makai Ahmad Zahid Hamidi in Sunday ni-in deputy prime minister a sem kik ding gen a, kumpipa in teelna pen June 2027 ma-in om ding hi ci-in gen hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/malaysias-anwar-meet-king-amid-political-crisis-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Seoul, South Korea / Beijing, China",
+          "title": "Samsung a van zuak mi tungtawnin hacker lut a, China in AI thukham gelna et kipan hi",
+          "text": "South Korea ukpi khat in Monday ni-in, Samsung Electronics a ding a nasep company khat tungtawnin hacker-te lut in Samsung cloud sungah a nasep mite a phone nambat 1,600 val leh min 145 a la uh hi ci-in gam venna ukna thu a zui in gen hi ci-in Reuters in gen hi. A thu a sui kipan ta uh hi. China ah zong AI thukham gelna pen gam ukna lianpen ah a masa etna a ding puak uh a, hih gelna in AI a lauhuaina a zui in a ukna leh venna a palsat leh mawhna a om ding gen hi ci-in Xinhua thu a zui in Reuters in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Leitung bup / United States / Iran / China",
+          "title": "America-Iran kikumna lamenna in sathau man kiam a, chip thukham in stock khang lo hi",
+          "text": "Monday zingsang sathau man kiam a, Brent barrel khat dollar 90.25 pha in 0.61% kiam a, America WTI dollar 80.43 pha hi ci-in Reuters in gen hi. America in Iran tawh a tuam kikumna a ngenna leh Trump in Iran a ka pah lo ding a genna in gal lauhuaina kiam sak hi ci uh hi. Leitung stock zong khang nuam lo a, Trump in China in AI chip a ngahna a kham thukham pen ama min suai loin thukham a suak ding a phal ding genna in technology stock-te a nawngkai sak hi ci-in Reuters in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+            }
+          ]
+        },
+        {
           "category": "Asia",
           "place": "Tokyo, Japan",
           "title": "Japan sangnaupang ukpi Yoshihiro Seki in a nasep nusia a, Takaichi ukpi pan a paisan nihna hi",
@@ -177,22 +193,6 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Taiz, Yemen / Jeddah, Saudi Arabia / Erbil, Iraq",
-          "title": "Houthi te in Saudi mei mun ka hi ci uh a, Yemen kahna ah mi 11 si hi ci uh hi",
-          "text": "Yemen Houthi te in Saudi Arabia Jeddah a mei puakna mun khat a ka uh hi ci-in gen uh hi ci-in Reuters in gen hi. Houthi te a uk TV in, Saudi kahna in Taiz gam van zuakna mun khat ka a, mi 11 si-in mi 21 liam hi ci a; Saudi in genna pia lo lai a, a tuam in kician sakna om lo lai hi. Iraq Erbil kiangah zong Iran Kurd galdo pawl a mun khat pen drone in ka hi ci-in venna lam mite in gen uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/houthis-claim-responsibility-attack-saudi-power-station-2026-12-27/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
             }
           ]
         },
@@ -2701,6 +2701,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-28T02:20:02+01:00",
+  "updated": "2026-12-28T04:18:21+01:00",
   "url": "https://zominews.github.io/"
 }
