@@ -6,6 +6,22 @@
       "items": [
         {
           "category": "Asia",
+          "place": "Beirut / Bekaa Valley, Lebanon / Gaza",
+          "title": "Beirut leitaw-lam ah puakna 3 om a, Israel in a ka hi lo hi ci hi; kician lo lai hi",
+          "text": "Monday zingsang nai 1:21 kim Lebanon khuapi Beirut leitaw-lam Dahiyeh a Hay Madi ah puakna lian 3 om hi ci-in venna lam mi nih in Reuters kiangah gen uh a, Israel kahna hi ci uh hi. Israel galkap ukpi khat in Beirut kiangah kahna bawl lo uh hi ci-in nial a, kua in ka hiam leh mi si leh liam om hiam cih kician lo lai hi. Hih pen Saturday ni Beirut leitaw-lam ah Hezbollah galkap makai Bilal Abu Issa a sih khit ni nih khit hi a, Sunday ni Lebanon Bekaa Valley leh Gaza kahna ah kum 11 numei naupang khat kihel mi 4 si hi ci-in cidamna mite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/three-israeli-strikes-target-beiruts-southern-suburbs-two-lebanese-security-2026-12-27/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
           "place": "Khasab, Oman / Tehran, Iran",
           "title": "Oman kiang long khat kahna in ka a, America in Iran tawh kikumna ngen hi ci uh hi",
           "text": "Sunday nitak Oman Khasab nisuahna-lam nautical mile 18 a gamla ah sathau long khat pen a theih loh van khat in ka hi ci-in UKMTO in gen a, long a om mite khempeuh a bit uh hi ci hi. Hih mun pen Hormuz Strait lutna kiang hi a, tua lampi tungtawnin leitung sathau a li khat kim a pai ngei hi. Iran ukpi lian khat in, America makai huh JD Vance in kha masa in Iran tawh a tuam kikumna a ngen ahi zongin Tehran in dawnna pia lo lai hi ci-in Reuters kiangah gen hi; White House in genna pia lo lai hi.",
@@ -85,22 +101,6 @@
           ]
         },
         {
-          "category": "Asia",
-          "place": "Bekaa Valley, Lebanon / Gaza",
-          "title": "Israel in Lebanon ah kahna zom a, Gaza ah mi 4 si hi ci uh hi",
-          "text": "Israel in Sunday ni-in Lebanon nisuahna-lam Bekaa Valley ah vanleng tawh kahna tampi bawl a, Hezbollah makai Bilal Abu Issa a si khit ni khat khit hi ci-in Reuters in gen hi. Lebanon makai Joseph Aoun in hih kahna te pen a gam a palsatna hi ci hi. Gaza ah zong Sunday ni-in Israel kahna hangin kum 11 numei naupang khat kihel mi 4 si hi ci-in cidamna huhna mite in gen uh a, Israel galkapte in a thu a et lai uh hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
-            },
-            {
-              "name": "CNN",
-              "url": "https://www.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl?cid=external-feeds_iluminar_meta"
-            }
-          ]
-        },
-        {
           "category": "Africa",
           "place": "Yaoundé, Cameroon",
           "title": "Cameroon la sakna mun kongpi kinelna ah mi 21 val si a, mi 31 liam hi",
@@ -142,9 +142,9 @@
         },
         {
           "category": "Europe",
-          "place": "Tallkrogen, Stockholm, Sweden",
+          "place": "Tallkrogen, Stockholm / Karlstad, Sweden",
           "title": "Sweden: Tallkrogen thau kahna ah mi nih si a, Kristersson in a innkuante phawk hi ci hi",
-          "text": "Sunday zingsang Stockholm leitaw-lam Tallkrogen a inn khat sungah thau kahna om a, a pua mi nih si hi ci-in police in gen uh hi; a si mite khat pen police a ding a nasep mi hi ci uh hi. Pasal nih man uh a, mi thatna thu hi ci-in sui uh a, a hang kician lo lai hi. Prime Minister Ulf Kristersson in a si mite a innkuante a phawk hi ci-in gen hi.",
+          "text": "Sunday zingsang Stockholm leitaw-lam Tallkrogen a inn khat sungah thau kahna om a, a pua mi nih si hi ci-in police in gen uh hi; a si mite khat pen police a ding a nasep mi hi ci uh hi. Pasal nih man uh a, mi thatna thu hi ci-in sui uh a, a hang kician lo lai hi. Prime Minister Ulf Kristersson in a si mite a innkuante a phawk hi ci-in gen hi. Sunday nitak Karlstad Stora torget ah kum 30 kim pasal khat bus in phut a, zatui inn ah puak uh hi ci-in SVT Text in gen hi; a liamna a sia hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Polisen",
@@ -157,6 +157,26 @@
             {
               "name": "SVT Text via TextTV",
               "url": "https://texttv.nu/109/kristersson-tanker-pa-de-anhoriga-37559512"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/110-132"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Tokyo, Japan",
+          "title": "Japan sangnaupang ukpi Yoshihiro Seki in a nasep nusia a, Takaichi ukpi pan a paisan nihna hi",
+          "text": "Monday ni Japan sangnaupang ukpi Yoshihiro Seki in Prime Minister Sanae Takaichi kiangah a nasep nusia ding gen hi ci-in Reuters in gen hi. A sum zongna thu hangin mawhsakna khang a, amah pen Takaichi ukpi pan a paisan nihna hi; October kha in lo ukpi Kazuo Yana paisan khin hi. Japan sum lamah November kha factory bawlna 0.2% bek khang a, a kilamen 1.2% sangin tawm hi ci-in ukpi thuthang in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/japanese-education-minister-seki-submits-resignation-2026-12-28/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/"
             }
           ]
         },
@@ -189,18 +209,6 @@
             {
               "name": "Reuters via WNCY",
               "url": "https://wncy.com/2026/12/27/congo-ebola-cases-top-14000-government-data-show/"
-            }
-          ]
-        },
-        {
-          "category": "Sum leh pai",
-          "place": "Gulf gamte / Hormuz Strait",
-          "title": "Gulf sumbawlna mun tampi kiam a, long kahna hangin sathau thu lauhuai lai hi",
-          "text": "Sunday ni-in Gulf gam sumbawlna mun tampi kiam a, Saudi Arabia a lian pen 0.7% in kiam hi ci-in Reuters in gen hi. Long kahna, Saudi leh Houthi kidona leh Iran thu lauhuaina in sumbawlna a nawngkai sak hi ci uh hi. Hormuz Strait lampi a nawngkai leh leitung sathau man a khang thei hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/"
             }
           ]
         },
@@ -2693,6 +2701,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-28T00:21:39+01:00",
+  "updated": "2026-12-28T02:20:02+01:00",
   "url": "https://zominews.github.io/"
 }
