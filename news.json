@@ -1,6 +1,252 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "label": "30 December 2026",
+      "items": [
+        {
+          "category": "America",
+          "place": "New York, United States / Havana, Cuba",
+          "title": "UN Security Council in Cuba thu thukhenna bawl loin bei a, France leh Britain in America huh lo uh hi",
+          "text": "Tuesday nitak New York ah UN Security Council in America Cuba kahna thu kikhopna lian bawl ahi zongin thukhenna a piang sak lo hi ci-in Reuters in gen hi. France in kahna pen leitung thukham palsatna hi ci a, Britain ambassador Sarah MacIntosh in a kician sakna a muh lohna hangin kahna a huh zo lo hi ci hi. UN ukpi lian Antonio Guterres in kidopna, kikumna leh UN thukham zahtakna gen a, America ambassador Mike Waltz in kahna a ven hi. Cuba in a drone leh missile-te in America a ka ding hi cih genna a nial a, a kician taktak hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/us/news-today/article/cuba-attack-latest-news-trump-strike-un-h5cdcm90w"
+            }
+          ]
+        },
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Falam / Mindat, Chin State / Thailand saklam",
+          "title": "Falam kilemna kikhopna a tawpna ni tung a, Mindat kua in uk hiam kician lo lai hi",
+          "text": "December 28 pan 30 dong Falam ah Chin State kilemna thu kikhopna om a, tuni pen a tawpna ni hi. Ukpi thuthang in mi 300 val pai uh hi ci a, MoeMaKa in mi 400 val pai in Zomi Revolutionary Army (ZRA) leh Zomi National Army (ZNA) zong kihel uh hi ci hi; a pai zah taktak kician lo lai hi. A et mite in a thupi pen galdo pawl liante a kihel loh leh kikhopna in a piang sak ding tawm thei hi ci uh hi. SAC in Mindat la kik ta hi ci ahi zongin Chin People's Army in a kician in sang lo lai a, khuapi kua in uk taktak hiam cih kician lo lai hi. Tuam in Thailand in Myanmar a mine mun 33 in Thailand saklam gun tui a ninsak hi ci-in a umna report Myanmar tungah pia hi ci-in Reuters in gen hi.",
+          "sources": [
+            {
+              "name": "BNI",
+              "url": "https://www.bnionline.net/en/news/chin-state-peace-conference-may-lack-substance-without-key-stakeholders-observers-warn"
+            },
+            {
+              "name": "Global New Light of Myanmar",
+              "url": "https://www.gnlm.com.mm/chin-state-peace-conference-commences/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/thailand-hands-myanmar-report-33-sites-tied-river-pollution-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Kyiv, Ukraine / Belarus",
+          "title": "Tuni Russia leh Ukraine in thongkia 700 tuak khek ding a, zanin kidona khawlna kipan ding hi",
+          "text": "Russia leh Ukraine in December 30 leh 31 ni-in thongkia galkap 700 tuak, a vekin mi 1,400 a khek ding uh hi ci-in Russia a kikum makai Vladimir Medinsky in gen hi ci-in Reuters in gen hi. Hih pen mi 3,400 a khekna a tawpna hi a, Kumthak hunah nai 48 kidona a khawl ding uh hi. Ukraine makai Volodymyr Zelenskiy in a ma-in Russia in mei, tui leh a thupi mun-te a ka ding missile 70 kim a gel hi ci a; hih pen Ukraine genna hi a, a tuam in kician sakna om lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Tallkrogen, Stockholm / Ringhals, Varberg / Sweden",
+          "title": "Sweden: Tallkrogen naupang nih koih uh a, Kumthak zanin guah leh vuk om thei hi",
+          "text": "Stockholm leitaw-lam Tallkrogen inn sung thau kahna a mi nih si na thu ah kum 16 leh 17 pasal naupang nih pen thukhen inn in a koih ding a sang uh hi ci-in SVT Text in gen hi. Amaute pen mi thatna nih leh thau thukham palsatna lian a mawhna tawh man uh a, a hang kician lo lai hi. Ringhals 3 nuclear reactor a kipat kik ding hun pen January 6-7 zan dong a khang sak kik uh hi. SMHI in Kumthak zanin Sweden ah mei kha, guah, vuk tui leh vuk om thei a, a votna pen saklam pan leitaw-lam ah a pai ding hi ci hi.",
+          "sources": [
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/108/tonaringar-haktade-for-dubbelmord-37562685"
+            },
+            {
+              "name": "Vattenfall",
+              "url": "https://group.vattenfall.com/se/nyheter-och-press/nyheter/2026/aterstarten-av-ringhals-3-flyttas-fram-till-den-6-januari"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/108-109"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Dhaka, Bangladesh / New Delhi, India",
+          "title": "Bangladesh lungphona ah a si mi 17 pha a, Hasina ciah kik ding thu kisel lai uh hi",
+          "text": "Bangladesh makai lui Sheikh Hasina a ciah kik sawmna a man loh khit lungphona ah a si mi pen 17 pha ta hi ci-in police leh zatui mite in Tuesday ni-in gen uh hi ci-in Reuters in gen hi. A man mite sungah Bangladesh cricket makai lui Mashrafe Bin Mortaza zong kihel a, police tungah bomb a khahna a mawhsak uh hi; a mawhna a kician om lo lai hi. India in Hasina in ama lungkimna tawh a ciah kik ding deih hi ci a, Bangladesh in a piak kikna lampi bek tawh a ciah thei ding ci hi. A tapa in ukpi a khek ma-in a nu a hanciam kik lo ding hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/deaths-bangladesh-unrest-over-hasina-rise-17-ex-cricket-captain-held-2026-12-29/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/bangladeshs-ex-pm-hasina-wants-return-voluntarily-india-says-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Genda Wuha, Ethiopia / Gedaref, Sudan",
+          "title": "Ethiopia galkap mun kiangah puakna za uh a, Sudan tawh kidona lian ding lauhna om hi",
+          "text": "Tuesday zingsang Sudan gamgi pan kilometre 35 kim a gamla Ethiopia nitumna-lam Genda Wuha kiang galkap mun kiangah puakna aw za uh a, khuapi a ling sak hi ci-in tua mun mite nih in Reuters kiangah gen uh hi. Galkap mun a ka taktak hiam cih amau in thei lo uh a, Ethiopia ukpi leh galkapte in dawnna pia lo lai uh hi, kician lo lai hi. Sudan in Ethiopia pen gal a kipan sak gam hi ci-in tangko a, Ethiopia in nial in Sudan galkapte in Ethiopia galdo pawlte huh in drone tawh ka uh hi ci-in mawhsak kik hi; a genna nihte a tuam in kician sakna om lo lai hi. Gallabat kiang kidona hangin mi 6,000 val a inn pan tai uh hi ci-in UN zinna ukna in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/explosions-heard-near-ethiopian-military-camp-close-sudanese-border-witnesses-2026-12-29/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Tungar Sakke, Zamfara, Nigeria / Niger State, Nigeria / Haiti",
+          "title": "Nigeria khua kahna ah mi 18 val si a, truck kiatna ah mi 41 val si hi",
+          "text": "Sunday nitak Nigeria Zamfara gam Tungar Sakke khua ah motorcycle a tuang thau a nei mite in kahna bawl in mi 18 val that uh hi ci-in tua mun ukpi leh khua mite in Reuters kiangah gen uh hi. Numei 30 man uh ahi zongin galkapte a tun khit ciangin khah khia kik uh hi ci-in khua mi khat in gen hi; police leh galkapte in genna pia lo lai uh hi. Tuam in Monday ni Nigeria Niger gam lampi ah truck khat a kiatna hangin mi 41 val si a, mi 70 val liam hi ci-in lampi venna ukna in gen hi. Ivory Coast in Haiti ah gang-te a do ding UN a huh galkap 750 kim sawl kipan hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/gunmen-kill-least-18-nigeria-village-lawmaker-residents-say-2026-12-28/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/ivory-coast-sends-750-troops-haiti-anti-gang-force-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Hormuz Strait / Al Faw, Iraq / Tehran, Iran",
+          "title": "Iraq tuipi ah sathau long kiangah puakna om a, Iran in Iraq galdo pawl huhna khang sak hi",
+          "text": "Tuesday ni-in Iraq Al Faw leitaw-lam nautical mile 42 ah sathau long khat kiangah a theih loh van puak ahi zongin, long a siatna, mi liamna leh tuipi ninsakna om lo hi ci-in UKMTO in gen hi ci-in Reuters in gen hi. Tuam in Iran in Iraq a a huh galdo pawl Kataib Hezbollah kiangah missile leh drone vante leh sum a puak khang sak hi ci-in a kiang mite in Reuters kiangah gen uh hi; Iraq ukpi leh Kataib in dawnna pia lo uh a, a puak zah taktak kician lo lai hi. South Korea thukham bawlna inn in a tuipi galkap pawl a nasep mun pen Hormuz Strait kiang zaw ah a khang sak ding sang hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-boosts-arms-cash-iraqi-militia-ally-facing-government-pressure-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Gaza City, Gaza",
+          "title": "Gaza gal ah a si mi 75,000 pha a, guah in puan inn tampi phum hi",
+          "text": "Gaza cidamna ukna in Israel-Hamas gal a kipat pan a si Palestinian mi 75,000 pha ta hi ci-in AP in gen hi. UN pawlte in cidamna ukna a gelhna te pen a man khop in a um uh hi; ahi zongin a kician a etna om lo hi. Tuesday ni-in guah lian in Gaza a innkuan tampi a omna puan inn (tent) tampi tui in phum a, huih in puan inn za tampi a puak khiat hi ci-in Gaza Winter Emergency Committee in Al Jazeera kiangah gen hi. Innkuan 230,000 kim tui phumna lauhuaina ah om uh hi ci uh a, a zah taktak a tuam in kician sakna om lo lai hi.",
+          "sources": [
+            {
+              "name": "AP via TMJ4",
+              "url": "https://www.tmj4.com/world/israel-at-war/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000"
+            },
+            {
+              "name": "Al Jazeera via The Horizon Wire",
+              "url": "https://thehorizonwire.co.ke/article/gaza-tents-flood-as-officials-warn-storm-poses-extreme-danger"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Madrid, Spain / Leverkusen, Germany",
+          "title": "Spain ah Feijoo Prime Minister ding teel uh a, Leverkusen inn kia ah mi 6 kimu lo lai hi",
+          "text": "Tuesday ni-in Spain kumpipa Felipe in conservative People's Party makai Alberto Nunez Feijoo pen Prime Minister a suak ding hiam cih parliament thukhenna a ding a teel hi ci-in Reuters in gen hi. PP in seat 134 nei a, far-right Vox seat 52 tawh a huhna a kisam a, a piang taktak ding hiam cih kician lo lai hi. Tuam in Leverkusen a inn lian kia ah a si mi nih a honkhia khin uh a, a kimu lo mi 6 om lai hi ci uh hi. A sia inn sungah asbestos a omna hangin huhna nasep a khawl khawl a, a kiatna hang kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/spanish-king-nominates-conservative-feijoo-premiership-bid-2026-12-29/"
+            },
+            {
+              "name": "Reuters via MWCRadio",
+              "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/29/german-rescuers-race-to-find-six-in-rubble-of-collapsed-building/1564725/?refer-section=world"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Seoul, South Korea / Sweden / United States",
+          "title": "North Korea in crypto dollar 6.9 billion kim gu hi ci uh a, Google Gemini code zong gu uh hi",
+          "text": "South Korea a thu etna ukna NIS in, North Korea in 2026 kum sung gamdang company-te pan virtual asset dollar 6.95 billion kim a gu hi ci-in Reuters in gen hi; hih pen a gelh khin sung a tam pen hi ci uh hi. North Korea in a ma-in a nial khin hi. Sweden ah khuapi 10 val a company gelhna a ding nasep company Tankbar tungah cyber kahna om a, company leh mimal thu a la uh hi ci-in Computer Sweden in gen hi. Tuam in Google in a hacker khat in Gemini AI model nih a code a la hi ci-in gen a, Alphabet stock 1.6% kim kiam hi ci-in thuthangte in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/"
+            },
+            {
+              "name": "Computer Sweden",
+              "url": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "New York, United States / Europe",
+          "title": "Wall Street stock kiam a, EU in Russia gas khamna January 1 ni kipan ding hi",
+          "text": "Tuesday ni America stock-te a nihna ni-in kiam a, S&P 500 pen 0.34% kiam in 7,393.40 pha a, Nasdaq 0.61% kiam in 24,936.33 pha hi ci-in AP thu a zui in thuthangte in gen uh hi. Chip company-te leh technology stock liante kiam a, kum 10 Treasury yield pen 5% a tungah om hi. Europe ah EU in Russia LNG a lutna khamna pen January 1 ni-in a vekin kipan ding a, a ma-in November kha ah Russia Yamal gas a lutna khang mahmah hi ci-in a et mite in gen uh hi; a zahte pen a gelhna hi a, kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Swiss Financial Time (AP)",
+              "url": "https://www.swissfinancialtime.ch/2026/12/wall-street-falls-for-second-day-as.html"
+            },
+            {
+              "name": "Terra World News",
+              "url": "https://terraworldnews.com/en/news/2026/12/25/energie-eu-stopp-russisches-lng-2026-12-25"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "Visby / Karlstad / Norrbotten, Sweden / United States",
+          "title": "Sweden zatui inn-te ah influenza leh covid hangin nasep khauh a, America measles mi 23 si ta hi",
+          "text": "Visby lasarett pen influenza leh covid-19 a ngah mi a khanna hangin stabs-läge ah lut a, Sweden mun tampi ah cidamna nasep khauh hi ci-in SVT Text in gen hi. Region Värmland in Karlstad Centralsjukhuset a akuten ah nasep khauh mahmah hi ci a, Region Norrbotten in a natna a neu mite pen 1177 ahih kei leh vårdcentral a masa in a hopih ding gen hi. Tuam in America cidamna ukna CDC in 2026 kum sung measles natna tawh kisai a si mi pen 23 pha ta a, a kician a ngah mi 9,934 om hi ci-in Reuters in gen hi.",
+          "sources": [
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/107-114"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "Hull / London / Liverpool, Britain / Red Deer, Canada",
+          "title": "Leeds in Hull 5-0 in zo a, Sweden JVM ah Germany tawh kimawl ding hi",
+          "text": "Tuesday nitak Premier League ah Leeds in Hull pen 5-0 in zo in a li-na munah tung a, Tottenham leh Brighton 1-1 in kimawl in Everton leh Manchester City 0-0 in kimawl uh hi ci-in thuthangte in gen uh hi. Manchester City pen Arsenal nungah point 3 in om lai hi. Ice hockey JVM ah Sweden in Germany tawh kimawl ding a, Sweden hun Wednesday zingsang nai 2:30 hi ding hi. Tuam in Hammarby goal khum mi Paulos Abraham pen Italy club Frosinone ah pai ding hi ci-in a kician sak uh hi.",
+          "sources": [
+            {
+              "name": "SuperSport",
+              "url": "https://supersport.com/football/news/4d57304e-589b-4391-8960-5778201ce742/premier-league-man-city-and-brighton-held-leeds-thrash-hull-to-go-fourth"
+            },
+            {
+              "name": "NHL.com",
+              "url": "https://www.nhl.com/news/on-tap-world-junior-championship-news-and-notes-december-29-2026"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/303/paulos-abraham-klar-for-frosinone-37562923"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "label": "29 December 2026",
       "items": [
@@ -3105,180 +3351,10 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-16",
-      "items": [
-        {
-          "category": "Myanmar / Zogam",
-          "place": "Kanpetlet, Chin State",
-          "sources": [
-            {
-              "name": "BNI / Mizzima",
-              "url": "https://www.bnionline.net/en/news/myanmar-junta-regains-control-kanpetlet-after-six-month-offensive"
-            },
-            {
-              "name": "DVB via CRPH Support Group",
-              "url": "https://www.crphsupportgroup.no/post/control-over-kanpetlet-contested-between-military-and-chin-resistance-forces"
-            }
-          ],
-          "text": "Chin State leitaw lam Kanpetlet khuapi ah SAC galkapte leh mipi thautawite kidona om lai hi. Thuthang pawlkhat in SAC in khuapi la kik hi ci a, Chin World in kidona om lai a, khuapi kimkhat bek SAC in uk hi ci hi. Tua ahih manin a kician taktak pen theih lo lai hi.",
-          "title": "Kanpetlet khuapi kua in uk cih kician lo lai hi"
-        },
-        {
-          "category": "Europe",
-          "place": "Ukraine / Russia",
-          "sources": [
-            {
-              "name": "Just Security – Early Edition",
-              "url": "https://www.justsecurity.org/179053/early-edition-december-16-2026/"
-            }
-          ],
-          "text": "Ni nih sungin Russia leh Ukraine in galmatte kikhahkhia uh a, mi 2,004 inn lam zuan thei uh hi. Ahi zongin tua ni mahin Kyiv khuapi ah Russia missile tu a, mi 7 si-in mi tampi liam hi. Kidona bei nading thu kikumna a kician om lo lai hi.",
-          "title": "Russia leh Ukraine in galmat mi 2,004 khahkhia uh hi"
-        },
-        {
-          "category": "Asia",
-          "place": "India",
-          "sources": [
-            {
-              "name": "The Hindu BusinessLine / Reuters",
-              "url": "https://www.thehindubusinessline.com/news/national/west-bengal-coal-mine-explosion-death-toll-rises-to-18-army-and-australian-experts-join-rescue/article71820793.ece?utm_source=non-amp&utm_medium=quickdiscovery&utm_campaign=article"
-            }
-          ],
-          "text": "West Bengal, Chinakuri No. 3 meihol khuk sungah a puakna hangin nasep mi tampi tang uh hi. December 16 ni-in mi 18 sihna kician a, mi 50 val khuk sungah om lai ci-in ukte in gen uh hi. Huisia hoih lo leh gas sia hangin huhna nasep haksa mahmah hi.",
-          "title": "India meihol khuk sungah mi 18 si, mi 50 val tang lai hi"
-        },
-        {
-          "category": "Sum leh pai",
-          "place": "India / European Union",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/"
-            }
-          ],
-          "text": "Brussels ah India leh EU in free trade thuciam thak minthuh uh hi. Hih thuciam in mi billion 2 kim a huam a, India leh EU kikal a kizua vante a tamzaw ah siatna (tariff) kiam ding hi. Thuciam a kipat ma-in a kisam thukhenna te bei masak kul lai hi.",
-          "title": "India leh European Union in sumzuakna thuciam lian bawl uh hi"
-        },
-        {
-          "category": "America",
-          "place": "Florida, United States",
-          "sources": [
-            {
-              "name": "NordDaily",
-              "url": "https://norddaily.se/articles/world-g20-miami-doral-declaration-brazil-dissent-trump-xi-ai-guide/"
-            }
-          ],
-          "text": "Florida ah G20 gam makai te kikhawmna bei hi. Brazil in a tawpna thuciam laipi sang lo hi. Trump leh China makai Xi Jinping kikum uh a, ahi zongin America leh China sumzuakna thuciam a sauzaw nading thuciam thak tangkona om lo hi; tua thuciam pen January 10 ni-in bei ding hi.",
-          "title": "G20 makai te kikhawm khin, Trump leh Xi thuciam thak om lo hi"
-        },
-        {
-          "category": "Africa",
-          "place": "DR Congo",
-          "sources": [
-            {
-              "name": "WHO",
-              "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026"
-            },
-            {
-              "name": "UN News",
-              "url": "https://news.un.org/en/story/2026/12/1168991"
-            }
-          ],
-          "text": "Africa gam DR Congo ah Ebola natna kizel lai hi. WHO in mi 13,000 val in natna ngah a, mi 6,300 val si khin hi ci hi. Kidona hangin zato mi te in huhna piak haksa a, natna kham nadingin kidona tawp masak kul hi ci-in WHO in gen hi.",
-          "title": "DR Congo ah Ebola natna mi 13,000 val in ngah khin hi"
-        },
-        {
-          "category": "Cidamna",
-          "place": "Bhutan",
-          "sources": [
-            {
-              "name": "UN News / WHO",
-              "url": "https://news.un.org/en/story/2026/12/1169011"
-            }
-          ],
-          "text": "WHO in Bhutan pen malaria om nawn lo gam hi ci-in tangko hi. 1994 kumah Bhutan ah malaria mi 40,000 kim om a, ahi zongin 2021 November kha panin gam sungah a kipan malaria om nawn lo hi. Bhutan pen malaria bei ci-in WHO in a tangko gam 48-na hi.",
-          "title": "Bhutan gamah malaria natna bei ta hi ci-in WHO in tangko hi"
-        },
-        {
-          "category": "Asia",
-          "place": "North Korea / Japan",
-          "sources": [
-            {
-              "name": "TBS News / Reuters",
-              "url": "https://www.tbsnews.net/worldbiz/asia/north-korea-revise-nuclear-buildup-plans-names-japan-target-1633676"
-            }
-          ],
-          "text": "North Korea in America, South Korea leh Japan pan lauhuaina hang ci-in nuclear galvan khantohna a gelna te kheel ding ci hi. Kim Jong Un in nuclear galvan omna mun va en hi. Japan gam sunga galvan omna munte pen a thupi target hi ci-in North Korea makai khat in gen hi.",
-          "title": "North Korea in nuclear galvan khantohna gelna kheel ding ci hi"
-        },
-        {
-          "category": "America",
-          "place": "Haiti",
-          "sources": [
-            {
-              "name": "Devdiscourse / UN",
-              "url": "https://www.devdiscourse.com/article/other/4021914-un-questions-how-haitian-police-conducted-nine-day-anti-gang-operation"
-            }
-          ],
-          "text": "Haiti khuapi Port-au-Prince gei Carrefour ah December 2 pan 10 dongin mi 297 si-in mi 150 liam hi ci-in UN in gen hi. A taktak a si mi a tamzaw thei hi ci uh hi. UN makai in hih thu pen a tuam a kisui ding kisam hi ci hi.",
-          "title": "Haiti ah galdo na sungin mi 297 si hi ci-in UN in gen hi"
-        },
-        {
-          "category": "Technology",
-          "place": "China / United States",
-          "sources": [
-            {
-              "name": "Reuters via MIT Technology Review",
-              "url": "https://www.threads.com/@technologyreview/post/Dg-KxA8FISm"
-            }
-          ],
-          "text": "Reuters thuthang in Nvidia in China a lei mite kiangah AI chip pawlkhat khak tawp ding gen hi ci hi. Hih chip te pen America thukham tawh a kituak te mah hi a, ahi zongin bang hang hiam cih leh bangtanvei tawp ding hiam cih kician lo hi. Nvidia in hih thu a kician in gen lo lai hi.",
-          "title": "Nvidia in China ah AI chip khak tawp hi ci-in thuthang om hi"
-        },
-        {
-          "category": "Khuahun",
-          "place": "Southeast Asia",
-          "sources": [
-            {
-              "name": "FAO via Global Agriculture",
-              "url": "https://www.global-agriculture.com/global-agriculture/el-nino-is-already-costing-southeast-asias-farmers-millions-but-there-is-still-time-to-protect-the-next-harvest-fao-warns/"
-            }
-          ],
-          "text": "FAO in El Niño hangin Southeast Asia ah lo mi te in sum tampi sumlohna ngah khin uh hi ci hi. Philippines ah lo siatna pen dollar million 165 kim pha a, mi 344,000 val in a thuak uh hi. Gam pawlkhat ah guah tawmna pen El Niño a tawp khit kha tampi ciangin hong tung thei lai hi ci-in FAO in hilh hi.",
-          "title": "El Niño in Asia leitaw nisuahna gamte ah lo nasep siasak hi"
-        },
-        {
-          "category": "Kimawlna",
-          "place": "Doha, Qatar",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/sports/soccer/clubs-get-250m-fifa-council-backs-development-funds-2026-12-16/"
-            }
-          ],
-          "text": "Doha ah FIFA Council in bawlung khantohna dingin sum lian piak ding thukim uh hi. 2027 pan 2030 dongin gam 211 a bawlung pawlpi te in sum ngah ding uh a, gam khat in dollar million 25 kim ngah thei ding hi. Club World Cup a kihel lo club te dingin zong dollar million 250 om hi.",
-          "title": "FIFA in bawlung khantohna dingin dollar billion 6.4 pia ding hi"
-        },
-        {
-          "category": "Europe",
-          "place": "Sweden",
-          "sources": [
-            {
-              "name": "Sveriges Riksbank",
-              "url": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-2-procent"
-            }
-          ],
-          "text": "Sweden sum ukpi Riksbank in styrränta pen 2 procent ah a kikheel lo in koih hi. December 23 ni panin hih thukhenna kizang ding hi. 2027 kum sungin a tul leh sum thalawh khang thei hi ci-in Riksbank in gen hi.",
-          "title": "Sweden Riksbank in sum thalawh (styrränta) 2% ah koih lai hi"
-        }
-      ],
-      "label": "16 December 2026"
     }
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-29T22:18:05+01:00",
+  "updated": "2026-12-30T00:19:26+01:00",
   "url": "https://zominews.github.io/"
 }
