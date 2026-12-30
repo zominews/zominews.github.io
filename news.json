@@ -45,6 +45,26 @@
           ]
         },
         {
+          "category": "Asia",
+          "place": "Najran / Jazan / Yanbu, Saudi Arabia / Yemen / Baghdad, Iraq",
+          "title": "Houthi in Saudi sathau mun-te ka uh ci a, tuipi kongpi 7 a khah ding gen uh hi",
+          "text": "Tuesday nitak Yemen Houthi-te in Saudi Arabia leitaw-lam Najran leh Jazan a sathau koihna mun-te leh Yanbu nitumna-lam Aramco sathau puakna mun khat ka uh ci-in Reuters in gen hi. Abha vanleng khawlna zong ka uh ci uh a, Saudi tuipi kongpi 7 a om mite a khah pah ding leh long company-te in zinna a khawl ding gen uh hi. Saudi ukpite in hih kahna-te a kician in sang lo lai uh a, a ka taktak hiam cih kician lo lai hi. Wednesday zingsang Saudi Jazan ah lauhuaina om thei hi cih hilhna pia uh ahi zongin, minute tawm khit ciangin lauhuaina a bei ta hi ci-in a la kik uh hi. Tuam in Iraq Kataib Hezbollah in ukpi tawh galvan thu kituakna a zom lai ding uh hi ci a, kidona a kiam theihna kilang hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Belarus",
           "title": "Tuni Russia leh Ukraine in thongkia 700 tuak khek ding a, zanin kidona khawlna kipan ding hi",
@@ -134,22 +154,6 @@
         },
         {
           "category": "Asia",
-          "place": "Hormuz Strait / Al Faw, Iraq / Tehran, Iran",
-          "title": "Iraq Kataib Hezbollah in ukpi tawh galvan thu kituakna a zom ding ci a, kidona kiam thei hi",
-          "text": "Wednesday ni-in Iraq a Iran a huh galdo pawl Kataib Hezbollah in, September kha ukpi tawh galdo pawlte galvan a ukna thu kituakna pen a zom lai ding uh hi ci-in Reuters in gen hi. Prime Minister Ali al-Zaidi leh Kataib makai Abu Hussein al-Hamidawi a kimuhna in kiselna a bawl sawmna a khawl sak hi ci uh a, ukpi tawh a kituak lohna-te pen ukpi mun-te pan a hih ding gen uh hi. Hih in Saturday ni pan Iraq venna galkapte a khauh pen a koihna khit kidona a kiam theihna kilang sak hi. Tuam in Tuesday ni Iraq Al Faw leitaw-lam nautical mile 42 ah sathau long khat kiangah a theih loh van puak ahi zongin, long a siatna, mi liamna leh tuipi ninsakna om lo hi ci-in UKMTO in gen hi. Iran in Kataib kiangah missile leh drone vante leh sum a puak khang sak hi cih genna om a, a puak zah taktak kician lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
           "place": "Gaza City, Gaza",
           "title": "Gaza gal ah a si mi 75,000 pha a, guah in puan inn tampi phum hi",
           "text": "Gaza cidamna ukna in Israel-Hamas gal a kipat pan a si Palestinian mi 75,000 pha ta hi ci-in AP in gen hi. UN pawlte in cidamna ukna a gelhna te pen a man khop in a um uh hi; ahi zongin a kician a etna om lo hi. Tuesday ni-in guah lian in Gaza a innkuan tampi a omna puan inn (tent) tampi tui in phum a, huih in puan inn za tampi a puak khiat hi ci-in Gaza Winter Emergency Committee in Al Jazeera kiangah gen hi. Innkuan 230,000 kim tui phumna lauhuaina ah om uh hi ci uh a, a zah taktak a tuam in kician sakna om lo lai hi.",
@@ -182,10 +186,14 @@
         },
         {
           "category": "Technology",
-          "place": "Seoul, South Korea / Sweden / United States",
-          "title": "North Korea in crypto dollar 6.9 billion kim gu hi ci uh a, Google Gemini code zong gu uh hi",
-          "text": "South Korea a thu etna ukna NIS in, North Korea in 2026 kum sung gamdang company-te pan virtual asset dollar 6.95 billion kim a gu hi ci-in Reuters in gen hi; hih pen a gelh khin sung a tam pen hi ci uh hi. North Korea in a ma-in a nial khin hi. Sweden ah khuapi 10 val a company gelhna a ding nasep company Tankbar tungah cyber kahna om a, company leh mimal thu a la uh hi ci-in Computer Sweden in gen hi. Tuam in Google in a hacker khat in Gemini AI model nih a code a la hi ci-in gen a, Alphabet stock 1.6% kim kiam hi ci-in thuthangte in gen uh hi.",
+          "place": "Pyongyang, North Korea / Seoul, South Korea / Sweden",
+          "title": "Kim Jong Un in ICBM mun thum ah koih khin ci a, North Korea crypto guhna zong gen uh hi",
+          "text": "North Korea makai Kim Jong Un in a kum tawp genna ah, tukum sung mun thum ah a pai thei leh lei nuai pan a kap thei ICBM missile system-te koih khin uh hi ci-in Reuters in gen hi. Missile pawl thak nih in January kha pan kidona a ngakna (combat alert) ah om ding uh hi ci a, America Cuba kahna a mawhsak hi; ahi zongin America in North Korea pen nuclear gam hi cih a zahtak leh kizopna a hoih thei ding ci hi. Tuam in South Korea NIS in North Korea in 2026 kum sung virtual asset dollar 6.95 billion kim gu hi ci a, North Korea in a ma-in a nial khin hi. Sweden khuapi 10 val a company gelhna Tankbar tungah cyber kahna om a, mimal thu a la uh hi ci-in Computer Sweden in gen hi.",
           "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/key-points-north-korean-leader-kim-jong-uns-year-end-policy-speech-2026-12-30/"
+            },
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/"
@@ -199,16 +207,16 @@
         {
           "category": "Sum leh pai",
           "place": "New York, United States / Europe",
-          "title": "Kham man khawl khawl a, sum a et mite in Fed kikhopna gelhna ngak uh hi",
-          "text": "Wednesday zingsang Asia sum zuakna ah kham man pen ounce khat dollar 3,541.93 kim ah khawl khawl a, Tuesday ni 1% val a kiam khit ahi hi ci-in Reuters in gen hi. Sum a et mite in tuni nitak a piang ding America Federal Reserve a tawpna kikhopna gelhna (minutes) a ngak uh a, January kha sum a khang sakna (rate hike) a piang theihna 84% kim hi ci-in CME FedWatch in gen hi. Tuesday ni America stock-te a nihna ni-in kiam a, S&P 500 pen 0.34% kiam in 7,393.40 pha a, Nasdaq 0.61% kiam hi. Europe ah EU in Russia LNG a lutna khamna pen January 1 ni-in a vekin kipan ding hi.",
+          "title": "Asia stock kiam a, Houthi kahna genna om napi sathau man zong kiam hi",
+          "text": "Wednesday zingsang Asia stock-te kiam a, technology stock-te a kiam pen hi ci-in Reuters in gen hi; cyber kahna tampi hangin AI sum a khanna thu ah lungkhampihna om hi. Brent sathau man pen barrel khat dollar 88.62 kim ah 0.84% kiam a, Houthi in Saudi sathau mun-te ka uh cih genna om napi America sathau koihna a khanna hangin man kiam hi. Kham man ounce khat dollar 3,536.30 kim ah tawm kiam a, sum a et mite in tuni nitak America Federal Reserve kikhopna gelhna (minutes) a ngak uh hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/"
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
             },
             {
-              "name": "Terra World News",
-              "url": "https://terraworldnews.com/en/news/2026/12/25/energie-eu-stopp-russisches-lng-2026-12-25"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
             }
           ]
         },
@@ -231,16 +239,16 @@
         {
           "category": "Kimawlna",
           "place": "Hull / London / Liverpool, Britain / Red Deer, Canada",
-          "title": "Leeds in Hull 5-0 in zo a, Sweden JVM ah Germany tawh kimawl ding hi",
-          "text": "Tuesday nitak Premier League ah Leeds in Hull pen 5-0 in zo in a li-na munah tung a, Tottenham leh Brighton 1-1 in kimawl in Everton leh Manchester City 0-0 in kimawl uh hi ci-in thuthangte in gen uh hi. Manchester City pen Arsenal nungah point 3 in om lai hi. Ice hockey JVM ah Sweden in Germany tawh kimawl ding a, Sweden hun Wednesday zingsang nai 2:30 hi ding hi. Tuam in Hammarby goal khum mi Paulos Abraham pen Italy club Frosinone ah pai ding hi ci-in a kician sak uh hi.",
+          "title": "Sweden JVM ah Germany tawh makaih a, Leeds in Hull 5-0 in zo hi",
+          "text": "Ice hockey JVM ah Sweden in Germany tawh kimawlna a kipat second 45 sungin goal khat khum in makaih hi ci-in HockeyNews in gen hi; kimawlna a zom lai hi. Sweden in point khat a ngah leh quarterfinal a tung ding hi a, a tawpna grup kimawlna pen Kumthak zanin America tawh hi ding hi. Tuam in Tuesday nitak Premier League ah Leeds in Hull pen 5-0 in zo in a li-na munah tung a, Tottenham leh Brighton 1-1, Everton leh Manchester City 0-0 in kimawl uh hi. Hammarby goal khum mi Paulos Abraham pen Italy club Frosinone ah pai ding hi.",
           "sources": [
+            {
+              "name": "HockeyNews",
+              "url": "https://hockeynews.se/nyheter/dromstart-for-juniorkronorna-tar-ledningen-direkt"
+            },
             {
               "name": "SuperSport",
               "url": "https://supersport.com/football/news/4d57304e-589b-4391-8960-5778201ce742/premier-league-man-city-and-brighton-held-leeds-thrash-hull-to-go-fourth"
-            },
-            {
-              "name": "NHL.com",
-              "url": "https://www.nhl.com/news/on-tap-world-junior-championship-news-and-notes-december-29-2026"
             },
             {
               "name": "SVT Text via TextTV",
@@ -3359,6 +3367,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-30T02:16:36+01:00",
+  "updated": "2026-12-30T04:18:04+01:00",
   "url": "https://zominews.github.io/"
 }
