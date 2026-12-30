@@ -7,8 +7,8 @@
         {
           "category": "America",
           "place": "New York, United States / Havana, Cuba",
-          "title": "UN ah France leh Britain in America Cuba kahna huh lo a, America senator-te in kahna khawl ding ngen uh hi",
-          "text": "Tuesday nitak New York ah UN Security Council in America Cuba kahna thu kikhopna lian bawl ahi zongin thukhenna a piang sak lo hi ci-in Reuters in gen hi. France in kahna pen leitung thukham palsatna hi ci a, Britain ambassador Sarah MacIntosh in a kician sakna a muh lohna hangin kahna a huh zo lo hi ci hi. UN ukpi lian Antonio Guterres in kidopna, kikumna leh UN thukham zahtakna gen a, America ambassador Mike Waltz in kahna a ven hi. Tuesday nitak Trump in America in a ki-venna a ding a thahatna a zang ding a ki-ap lo ding ci a, a 'all options' a om lai hi ci-in USA Today in gen hi. America senator pawlkhat in Trump kiangah Cuba tungah galkap nasep dang a khawl ding leh January 4 ma-in a hang a gen ding ngen uh hi. Cuba in a drone leh missile-te in America a ka ding hi cih genna a nial a, a kician taktak hiam cih kician lo lai hi.",
+          "title": "Trump in Rubio in Cuba tawh kikumna hoih nei ci a, UN ah France leh Britain in America kahna huh lo uh hi",
+          "text": "Zan-in Trump in gamdang ukpi Marco Rubio in Cuba tawh 'kikumna hoih mahmah' nei hi ci-in SVT Text in gen hi; Cuba in a ma-in America tawh kikumna om lo hi ci-in a nial khin a, kikumna a piang taktak hiam cih kician lo lai hi. Tuesday nitak New York ah UN Security Council in America Cuba kahna thu kikhopna lian bawl ahi zongin thukhenna a piang sak lo hi ci-in Reuters in gen hi. France in kahna pen leitung thukham palsatna hi ci a, Britain ambassador Sarah MacIntosh in a kician sakna a muh lohna hangin kahna a huh zo lo hi ci hi. UN ukpi lian Antonio Guterres in kidopna, kikumna leh UN thukham zahtakna gen a, America ambassador Mike Waltz in kahna a ven hi. Tuesday nitak Trump in America in a ki-venna a ding a thahatna a zang ding a ki-ap lo ding ci a, a 'all options' a om lai hi ci-in USA Today in gen hi. America senator pawlkhat in Trump kiangah Cuba tungah galkap nasep dang a khawl ding leh January 4 ma-in a hang a gen ding ngen uh hi. Cuba in a drone leh missile-te in America a ka ding hi cih genna a nial a, a kician taktak hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -21,6 +21,10 @@
             {
               "name": "USA Today",
               "url": "https://www.usatoday.com/story/news/world/2026/12/29/cuba-us-strikes-trump-updates--live/93403082007/"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/193"
             }
           ]
         },
@@ -66,9 +70,9 @@
         },
         {
           "category": "Europe",
-          "place": "Kyiv, Ukraine / Belarus",
-          "title": "Tuni Russia leh Ukraine in thongkia 700 tuak khek ding a, zanin kidona khawlna kipan ding hi",
-          "text": "Russia leh Ukraine in December 30 leh 31 ni-in thongkia galkap 700 tuak, a vekin mi 1,400 a khek ding uh hi ci-in Russia a kikum makai Vladimir Medinsky in gen hi ci-in Reuters in gen hi. Hih pen mi 3,400 a khekna a tawpna hi a, Kumthak hunah nai 48 kidona a khawl ding uh hi. Ukraine makai Volodymyr Zelenskiy in a ma-in Russia in mei, tui leh a thupi mun-te a ka ding missile 70 kim a gel hi ci a; hih pen Ukraine genna hi a, a tuam in kician sakna om lo lai hi.",
+          "place": "Kyiv / Boryspil, Ukraine / Belarus",
+          "title": "Zan-in Kyiv ah missile kahna om a, tuni thongkia khekna leh zanin kidona khawlna kipan ding hi",
+          "text": "Zan lai, Kumthak kidona khawlna a kipat ma nai tawm sungin, Russia in Kyiv ah ballistic missile tawh ka a, Dniprovskyi a mipi huhna inn khat leh mawtaw koihna mun siatna om a, khuapi sungah mi 3 liam hi ci-in Kyiv ukpite genna a zui in thuthangte in gen uh hi. Boryspil ah mi khat si a, khat zatui inn pai hi ci-in Kyiv gam ukpi genna a zui in zong gen uh hi; a si leh liam zah a thak om thei lai hi. Russia leh Ukraine in December 30 leh 31 ni-in thongkia galkap 700 tuak, a vekin mi 1,400 a khek ding uh hi ci-in Russia a kikum makai Vladimir Medinsky in gen hi ci-in Reuters in gen hi. Hih pen mi 3,400 a khekna a tawpna hi a, Kumthak hunah nai 48 kidona a khawl ding uh hi. Ukraine makai Volodymyr Zelenskiy in a ma-in Russia in mei, tui leh a thupi mun-te a ka ding missile 70 kim a gel hi ci a; hih pen Ukraine genna hi a, a tuam in kician sakna om lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -77,6 +81,14 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/"
+            },
+            {
+              "name": "Komersant",
+              "url": "https://komersant.ua/en/rosiya-atakuvala-kiiv-balistikoyu-ie-postrazhdali-poshkodzheno-budivli-u-dvoh-rajonah/"
+            },
+            {
+              "name": "Continent Ledger",
+              "url": "https://continentledger.eu/story/boryspil-one-killed-second-wave-kyiv-hours-before-new-year-ceasefire"
             }
           ]
         },
@@ -186,9 +198,9 @@
         },
         {
           "category": "Technology",
-          "place": "Pyongyang, North Korea / Seoul, South Korea / Sweden",
-          "title": "Kim Jong Un in ICBM mun thum ah koih khin ci a, North Korea crypto guhna zong gen uh hi",
-          "text": "North Korea makai Kim Jong Un in a kum tawp genna ah, tukum sung mun thum ah a pai thei leh lei nuai pan a kap thei ICBM missile system-te koih khin uh hi ci-in Reuters in gen hi. Missile pawl thak nih in January kha pan kidona a ngakna (combat alert) ah om ding uh hi ci a, America Cuba kahna a mawhsak hi; ahi zongin America in North Korea pen nuclear gam hi cih a zahtak leh kizopna a hoih thei ding ci hi. Tuam in South Korea NIS in North Korea in 2026 kum sung virtual asset dollar 6.95 billion kim gu hi ci a, North Korea in a ma-in a nial khin hi. Sweden khuapi 10 val a company gelhna Tankbar tungah cyber kahna om a, mimal thu a la uh hi ci-in Computer Sweden in gen hi.",
+          "place": "Beijing, China / Taipei, Taiwan / Scarborough Shoal, South China Sea / Pyongyang, North Korea / Seoul, South Korea / Sweden",
+          "title": "China in Taiwan pen America chip thukham hangin mawhsak a, Scarborough Shoal ah long leh vanleng etna bawl hi",
+          "text": "Tuni zingsang China in Taiwan ukpite pen America in China a AI chip a ngahna a kham ding thukham a huhna hangin ama gam a phattuamna a zuak uh hi ci-in mawhsak hi ci-in Reuters in gen hi; Taipei in Beijing a ukna genna a sang lo hi. China in Scarborough Shoal kiang South China Sea ah tuipi long leh vanleng tawh etna (patrol) bawl uh hi ci-in zong gen uh hi. North Korea makai Kim Jong Un in a kum tawp genna ah, tukum sung mun thum ah a pai thei leh lei nuai pan a kap thei ICBM missile system-te koih khin uh hi ci-in Reuters in gen hi. Missile pawl thak nih in January kha pan kidona a ngakna (combat alert) ah om ding uh hi ci a, America Cuba kahna a mawhsak hi; ahi zongin America in North Korea pen nuclear gam hi cih a zahtak leh kizopna a hoih thei ding ci hi. Tuam in South Korea NIS in North Korea in 2026 kum sung virtual asset dollar 6.95 billion kim gu hi ci a, North Korea in a ma-in a nial khin hi. Sweden khuapi 10 val a company gelhna Tankbar tungah cyber kahna om a, mimal thu a la uh hi ci-in Computer Sweden in gen hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -201,14 +213,22 @@
             {
               "name": "Computer Sweden",
               "url": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
             }
           ]
         },
         {
           "category": "Sum leh pai",
-          "place": "New York, United States / Europe",
-          "title": "Asia stock kiam a, Houthi kahna genna om napi sathau man zong kiam hi",
-          "text": "Wednesday zingsang Asia stock-te kiam a, technology stock-te a kiam pen hi ci-in Reuters in gen hi; cyber kahna tampi hangin AI sum a khanna thu ah lungkhampihna om hi. Brent sathau man pen barrel khat dollar 88.62 kim ah 0.84% kiam a, Houthi in Saudi sathau mun-te ka uh cih genna om napi America sathau koihna a khanna hangin man kiam hi. Kham man ounce khat dollar 3,536.30 kim ah tawm kiam a, sum a et mite in tuni nitak America Federal Reserve kikhopna gelhna (minutes) a ngak uh hi.",
+          "place": "Seoul, South Korea / New York, United States / Europe",
+          "title": "Asia stock kiam a, South Korea in Naver crypto lei sawmna kham hi",
+          "text": "Wednesday zingsang Asia stock-te kiam a, technology stock-te a kiam pen hi ci-in Reuters in gen hi; cyber kahna tampi hangin AI sum a khanna thu ah lungkhampihna om hi. Brent sathau man pen barrel khat dollar 88.62 kim ah 0.84% kiam a, Houthi in Saudi sathau mun-te ka uh cih genna om napi America sathau koihna a khanna hangin man kiam hi. Kham man ounce khat dollar 3,536.30 kim ah tawm kiam a, sum a et mite in tuni nitak America Federal Reserve kikhopna gelhna (minutes) a ngak uh hi. Tuam in South Korea sum etna ukna in Naver in crypto zuakna Upbit a uk Dunamu pen dollar 11 billion kim tawh a lei sawmna pen kidemna a sia sak theihna hangin kham uh hi ci-in Reuters in gen hi. Oracle in OpenAI AI chip lei nading dollar 16 billion kim a puak ding gel hi cih thu zong om ahi zongin, Reuters in a kician in sang thei lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -217,6 +237,14 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
             }
           ]
         },
@@ -238,21 +266,21 @@
         },
         {
           "category": "Kimawlna",
-          "place": "Hull / London / Liverpool, Britain / Red Deer, Canada",
-          "title": "Sweden JVM ah Germany tawh makaih a, Leeds in Hull 5-0 in zo hi",
-          "text": "Ice hockey JVM ah Sweden in Germany tawh kimawlna a kipat second 45 sungin goal khat khum in makaih hi ci-in HockeyNews in gen hi; kimawlna a zom lai hi. Sweden in point khat a ngah leh quarterfinal a tung ding hi a, a tawpna grup kimawlna pen Kumthak zanin America tawh hi ding hi. Tuam in Tuesday nitak Premier League ah Leeds in Hull pen 5-0 in zo in a li-na munah tung a, Tottenham leh Brighton 1-1, Everton leh Manchester City 0-0 in kimawl uh hi. Hammarby goal khum mi Paulos Abraham pen Italy club Frosinone ah pai ding hi.",
+          "place": "Red Deer, Canada / Hull / London / Liverpool, Britain / Buzios, Brazil",
+          "title": "Sweden JVM ah Germany 2-1 in zo a, Santos goalkeeper long kiatna khit kimu lo lai hi",
+          "text": "Ice hockey JVM ah Sweden in Germany pen 2-1 in zo hi. Eric Nilson in second 45 sungin goal masa khum a, Theo Stockselius in 2-0 sak a, Germany a David Lewandowski in 2-1 sak kik hi. Sweden in point 6 nei in Group A a thumna munah om a, Kumthak zanin America tawh kimawl ding uh hi. Tuam in Tuesday nitak Premier League ah Leeds in Hull pen 5-0 in zo in a li-na munah tung a, Tottenham leh Brighton 1-1, Everton leh Manchester City 0-0 in kimawl uh hi. Brazil Santos goalkeeper Diogenes Vinicius pen Buzios a long kiatna khit kimu lo lai a, numei nih leh naungek khat si hi ci-in Reuters in gen hi; a zongna a zom lai uh hi.",
           "sources": [
             {
-              "name": "HockeyNews",
-              "url": "https://hockeynews.se/nyheter/dromstart-for-juniorkronorna-tar-ledningen-direkt"
+              "name": "Daily Faceoff",
+              "url": "https://www.dailyfaceoff.com/news/2027-world-juniors-stockselius-nilson-highlight-top-standouts-from-germany-sweden"
             },
             {
               "name": "SuperSport",
               "url": "https://supersport.com/football/news/4d57304e-589b-4391-8960-5778201ce742/premier-league-man-city-and-brighton-held-leeds-thrash-hull-to-go-fourth"
             },
             {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/303/paulos-abraham-klar-for-frosinone-37562923"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/sports/soccer/santos-goalkeeper-diogenes-missing-after-speedboat-accident-2026-12-30/"
             }
           ]
         }
@@ -3367,6 +3395,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-30T04:18:04+01:00",
+  "updated": "2026-12-30T06:18:20+01:00",
   "url": "https://zominews.github.io/"
 }
