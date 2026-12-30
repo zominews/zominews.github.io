@@ -1,6 +1,228 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "label": "31 December 2026",
+      "items": [
+        {
+          "category": "Europe",
+          "place": "Kyiv, Ukraine / Moscow, Russia",
+          "title": "Kumthak kidona tawpna kipan ta a, Kyiv mei a om kik ding hanciam uh hi",
+          "text": "Russia leh Ukraine Kumthak kidona tawpna pen Wednesday zan Kyiv hun nai 11:01 in kipan a, January 1 zan dong nai 48 sung om ding hi ci-in Ukraine galkap ukpite leh CNN in gen uh hi. Kidona tawpna a kipat ma-in Russia kahna hangin Kyiv mun tam zaw mei om lo a, mipi mi 8 val si hi ci-in Ukraine ukpite in gen uh hi. A nih in thongkia galkap 350 tuak a khek khin uh a, December 31 ni-in a dang a khek ding uh hi; January kha sung Abu Dhabi ah kilemna kikhopna thak om thei hi ci-in Kremlin in gen hi, ahi zongin kilemna a piang taktak ding hiam cih kician lo lai hi.",
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk?cid=external-feeds_iluminar_meta"
+            },
+            {
+              "name": "Ukraine Defence Forces",
+              "url": "https://www.zsu.gov.ua/en/news/important-information-on-the-ceasefire-over-the-new-year-holidays"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Florida / New York, United States / Havana, Cuba / Tehran, Iran",
+          "title": "Trump huh mite in Iran leh Cuba thu kikum uh a, Iran video in Trump a lausak hi",
+          "text": "Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in a thei mite genna a zui in gen hi; Cuba thu zong kikum thei uh hi ci uh a, thukhenna a piang hiam cih kician lo lai hi. Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a thatna a kilang sak uh a, White House in dawnna pia lo lai hi. Tuam in American Airlines vanleng nih in Cuba vanah a leng kik a, ahi zongin Cuba sungah a tumna zinna-te a kipan kik lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iranian-state-media-carry-video-threatening-trump-shooting-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Myanmar / Zogam",
+          "place": "Kyindwe / Mindat / Falam, Chin State / Loikaw",
+          "title": "Kyindwe kua in uk hiam kician lo lai a, kilemna kikhopna ah galdo pawl liante kihel lo uh hi",
+          "text": "Ukpi in December 29 ni-in leitaw-lam Chin State Kyindwe khuapi la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. December 28 pan 30 dong a om kilemna kikhopna-te ah Kachin Independence Army, Karen National Union leh Arakan Army kihel lo uh hi ci-in Reuters in gen hi. A et mite in a thupi pen galdo pawlte a kihel kei leh February kilemna kikhopna lian a man lo thei hi ci uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/powerful-rebel-armies-sit-out-myanmars-preliminary-peace-talks-2026-12-30/"
+            },
+            {
+              "name": "m.CDM via MoeMaKa",
+              "url": "https://moemaka.net/eng/2026/12/december-30-2026-m-cdm-domestic-news/"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Al Dalea, Yemen / Tripoli, Lebanon / Gaza",
+          "title": "Yemen kahna ah mi 12 si ci uh a, Lebanon bus sung galvan om hiam kician lo lai hi",
+          "text": "Saudi vanleng in Yemen Al Dalea gam mawtaw khat a kahna hangin mi 12 si hi ci-in Houthi cidamna ukna genpi in gen hi ci-in Reuters in gen hi; Saudi ukpite in dawnna pia lo lai uh a, a tuam in kician sakna om lo lai hi. Israel in Lebanon saklam Tripoli ah Hezbollah a ding galvan a puak bus khat ka hi ci a, Lebanon ukpi thuthang in a si leh liam mi om lo hi ci hi. Bus sungah galvan a om taktak hiam cih kician lo lai a, Gaza gal ah a si Palestinian mi 75,000 pha ta hi ci-in cidamna ukna in gen hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Europe",
+          "place": "Löddeköpinge / Norrköping / Sweden",
+          "title": "Sweden: Löddeköpinge meikuang ah upa inn a honkhia uh a, Kumthak ni vuk hilhna om hi",
+          "text": "Wednesday zan Löddeköpinge ah upa inn kiang a inn khat kuang a, upa inn a om mite a honkhia uh a, mi a liam om lo hi ci-in SVT Text in gen hi; nai 10 kimah meikuang a kham zo lo lai uh hi. Tuam in Norrköping leitaw-lam E22 lampi ah mawtaw nih a kitatna hangin kum 70 kim numei khat zatui inn ah si hi. SMHI in January 1 ni-in vuk a ding a eng hilhna om hi ci a, Sweden ukpi thak UND zong January 1 ni-in kipan ding hi.",
+          "sources": [
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/128/inrikesnotiser-37565453"
+            },
+            {
+              "name": "SVT Text via TextTV",
+              "url": "https://texttv.nu/109/kvinna-omkom-i-trafikolycka-37565050?utm_source=brottsplatskartan&utm_medium=referral&utm_campaign=newslist"
+            }
+          ]
+        },
+        {
+          "category": "Asia",
+          "place": "Dhaka, Bangladesh",
+          "title": "Bangladesh in gam bup venna nasep kipan a, lungphona ah a si mi 17 pha hi",
+          "text": "Bangladesh ukpite in Sheikh Hasina a ciah kik sawmna a man loh khit lungphona khit ciangin gam bup venna nasep kipan uh hi ci-in Reuters in gen hi. Lungphona ah a si mi 17 pha a, mi 200 kim liam hi ci uh hi. India in Hasina in ama lungkimna tawh a ciah kik ding deih hi ci a, Bangladesh in a piak kikna lampi bek tawh a ciah thei ding ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "AI",
+          "place": "United States / Leitung bup",
+          "title": "Oracle in OpenAI chip lei nading dollar billion 16 kim puak ding gel ci uh hi",
+          "text": "Oracle in OpenAI a chip Jalapeño lei nading dollar billion 16 kim a puak ding gel hi ci-in thuthangte in gen uh a, Reuters in a kician in sang thei lo lai hi, kician lo lai hi. Google in Christmas hunin mi khat in nasep mi khat a lutna a zangin Gemini 4 code a la khia hi ci a, mihingte thu a la hiam cih mu lo uh ci hi. America Congress in February 9 ni-in AI makai lian 5 a gen ding sam ding hi ci-in thuthangte in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+            },
+            {
+              "name": "AI Briefing",
+              "url": "https://aibriefing.dev/2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Africa",
+          "place": "Lake Chad, Cameroon / Zamfara, Nigeria",
+          "title": "Cameroon galkap 12 that uh a, Nigeria khua kahna ah mi 18 val si hi",
+          "text": "Cameroon venna ukna in Nigeria gamgi kiang Lake Chad ah Boko Haram leh Islamic State West Africa Province mite kahna hangin galkap 12 val si hi ci-in Reuters in gen hi. Galkapte in galdo mi 50 kim that uh hi ci uh ahi zongin a tuam in kician sakna om lo lai hi. Nigeria Zamfara gam khua khat ah thau a nei mite kahna hangin mi 18 val si a, numei 30 man khit a khah khia kik uh hi ci-in khua mite in gen uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/cameroon-says-militants-kill-12-soldiers-border-ambush-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/gunmen-kill-least-18-nigeria-village-lawmaker-residents-say-2026-12-28/"
+            }
+          ]
+        },
+        {
+          "category": "Khuahun",
+          "place": "Kashmir, India / California, United States",
+          "title": "Kashmir vuk lian in mi 25 that a, California ah guah lian om thei hi",
+          "text": "India Kashmir ah kum tampi sung a vuk a tam penna hangin mi 25 val si a, Sonamarg ah a om mi 1,000 val a honkhia uh hi ci-in Reuters in gen hi. Vuk a kiatna hangin galkap 4 a kihel mi 21 val si a, a votna pen minus 15 degree nuai ah om thei lai hi. America California leitaw-lam ah December 31 pan January 1 dong guah lian, huih hat leh tui phumna lauhuaina om thei hi ci-in khuahun a et mite in hilh uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/heaviest-snowfall-decades-kills-25-indian-kashmir-authorities-say-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Sum leh pai",
+          "place": "Leitung bup / Stockholm, Sweden",
+          "title": "2026 stock kum tawp a, sathau man kiam napi kum bupin khang hi",
+          "text": "Leitung stock-te 2026 kumah 7% kim khang a, dollar zong a hatna a kilang sak hi ci-in Reuters in gen hi. Sathau man kum bupin 50% kim khang ahi zongin Wednesday ni-in America sathau koihna a khanna hangin Brent man kiam hi. Stockholm OMXS30 pen 2026 kumah 17.3% khang in 3,380.71 ah tawp hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/"
+            },
+            {
+              "name": "60Nord",
+              "url": "https://60nord.com/sweden/"
+            }
+          ]
+        },
+        {
+          "category": "Cidamna",
+          "place": "Bangladesh / United States / Sweden",
+          "title": "Bangladesh measles ah a si mi 1,505 pha a, America ah mi 23 si ta hi",
+          "text": "Bangladesh cidamna ukna in measles a umna tawh a si mi pen 1,505 pha ta a, a kician a si mi 107 hi ci-in The Business Standard in gen hi. America CDC in 2026 kum sung measles a ngah mi 9,934 om a, a si mi 23 pha hi ci hi. Sweden zatui inn pawlkhat ah influenza leh covid-19 hangin nasep khauh hi ci-in SVT Text in gen hi.",
+          "sources": [
+            {
+              "name": "The Business Standard",
+              "url": "https://www.tbsnews.net/bangladesh/health/two-more-children-die-measles-symptoms-death-toll-rises-1505-1647231"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/"
+            }
+          ]
+        },
+        {
+          "category": "Kimawlna",
+          "place": "London / Liverpool / Manchester, Britain / Canada",
+          "title": "Arsenal makaih khang a, Liverpool in Aston Villa 5-2 in zo hi",
+          "text": "Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi. Liverpool in Aston Villa pen 5-2 in zo in a li-na munah tung a, Manchester United in Sunderland pen 2-0 in zo hi. Ice hockey JVM ah Latvia in Norway pen 3-2 in zo a, Sweden in Kumthak zanin America tawh kimawl ding hi.",
+          "sources": [
+            {
+              "name": "NBC Sports",
+              "url": "https://www.nbcsports.com/soccer/live/aston-villa-vs-liverpool-live-updates-can-reds-end-2026-on-a-high-or-will-villa-keep-climbing"
+            },
+            {
+              "name": "NBC Sports",
+              "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-30"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Brasilia, Brazil",
+          "title": "Lula in ukpi thak-te gen a, Bolsonaro thukhenna a kiam sakna nial uh hi",
+          "text": "Brazil makai Lula in January kha pan a zom ding ukna ah a kihel ding ukpi thak pawlkhat gen hi ci-in Reuters in gen hi. Jorge Viana pen khuahun ukpi, Domingos Neto pen lo nasep ukpi ding hi ci uh hi. Tuam in thukhen inn ukpi Alexandre de Moraes in makai lui Jair Bolsonaro a kum 27 thongkia thu a kiam sakna a ngenna nial hi; ama thukham a siatna ah makai a hihna hangin a kiam sakna a ngah thei lo hi ci hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/brazils-lula-unveils-additional-group-ministers-next-term-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/americas/brazils-supreme-court-justice-denies-request-lower-ex-president-bolsonaros-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "category": "Technology",
+          "place": "Italy / Spain / Europe",
+          "title": "Europe ah cyber kahna khang a, Spain football ukna zong kahna tuak hi",
+          "text": "Italy ah October pan December dong cyber kahna 1,422 om a, a ma kum sangin a khang mahmah hi ci-in ukpi in gen hi ci-in Reuters in gen hi. Spain football ukna RFEF in a licence a ukna mun ah cyber kahna om hi ci a, kua in ka hiam cih kician lo lai hi. Bank-te in kum tawp hun cyber kahna tampi hangin a venna uh a khauh sak uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/spains-football-federation-says-it-suffered-cyberattack-2026-12-30/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "label": "30 December 2026",
       "items": [
@@ -3377,184 +3599,10 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-17",
-      "label": "17 December 2026",
-      "items": [
-        {
-          "category": "Myanmar / Zogam",
-          "place": "Falam, Chin State",
-          "title": "Falam lamah mino khat landmine suangin si hi",
-          "text": "Chin State, Falam khua Saing Mon khua pan mino kum 18 a pha Sai Ngun Heh Than pen van puakna ah pai kawmin December 12 ni-in landmine suang a, a puakna hangin si hi. Hih mun pen SAC galkapte ukna mun hi ci-in thuthang in gen hi. Chin Human Rights Organization in 2021 pan 2026 January dongin Chin State ah landmine hangin mipi 55 leh mipi thautawi 29 si khin hi ci hi.",
-          "sources": [
-            {
-              "name": "Myo Taw News",
-              "url": "https://www.myotaw.com/news/local-news/chin-youth-delivering-goods-killed-after-stepping-on-landmine/?lang=en"
-            }
-          ]
-        },
-        {
-          "category": "Europe",
-          "place": "Zaporizhzhia, Ukraine",
-          "title": "Zaporizhzhia ah Russia kahna hangin mi 1 si, mi 20 val liam hi",
-          "text": "Zan lai-in Ukraine leitaw nisuahna lam Zaporizhzhia khuapi ah Russia kahna hangin mi 1 si-in naupang nih kihel mi 23 liam hi ci-in ukpi in gen hi. Inn tampi si-in mei kang hi. Russia in mipi a ngim in ka lo hi ci a, ahi zongin khuapi pen a kizom in kikap den hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Europe",
-          "place": "Brussels, European Union",
-          "title": "EU makai te in Ukraine a lut nading lampi a masa khat sang uh hi",
-          "text": "Brussels ah EU gam makai te in Ukraine pen EU sung a lut nading a masa lampi khat a paisuak thei ding thukim uh hi. Ukraine leh Moldova a dingin a nunung lampi nih te kum bei ma-in hong ding lamet uh hi. Ahi zongin EU lutna pen kum tampi sung thu kikum kul a, kidona hangin zong haksa lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/eu-leaders-agree-ukraine-can-take-further-step-membership-bid-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Syria / Nepal",
-          "title": "Syria ah UN galmuanna nasep mi 4 si, Nepal in sui ding ngen hi",
-          "text": "Syria leitaw lamah Israel galkapte kahna in UN mun khat a khakna hangin Nepal pan UN galmuanna nasep mi 4 si-in mi 11 liam hi. Nepal ukpi in hih thu pen a kician in sui ding UN leh Israel kiangah ngen hi. Hih kahna pen thukham lianpi a palsatna hi ci-in Nepal in gen hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/asia-pacific/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "West Bengal, India",
-          "title": "India meihol khuk puakna ah a si mi 33 pha ta hi",
-          "text": "West Bengal meihol khuk puakna ah a si mi pen 33 pha ta hi ci-in India thuthang te in gen uh hi. Mi 60 kim khuk sungah tang lai a, gas sia leh a kisia vante hangin huhna nasep haksa mahmah hi. Huhna mi te in a nungta lai mi muh ding lametna tawm mahmah hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/india/death-toll-rises-33-india-coal-mine-blast-media-say-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "South Korea",
-          "title": "South Korea makai Lee a deih mi 30% nuai ah kiam hi",
-          "text": "South Korea makai Lee Jae Myung a deih mi pen thudotna thum ah 30% nuai ah kiam khin hi. Thukhen ukpi a khiatna leh ukpi pawl a mi thak koihna hangin mipi lungkim lo hi ci-in thudotna te in gen hi. Mi 70% val in a nasep sang lo hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/asia-pacific/south-korean-president-lees-approval-rating-falls-below-30-three-polls-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "America",
-          "place": "Washington, United States",
-          "title": "Trump in Epstein laibu khahkhia ding thukham kham hi",
-          "text": "America makai Donald Trump in Jeffrey Epstein tawh kisai laibu te khahkhia ding thukham pen veto tawh kham hi. Hih thukham in Justice Department in laibu tampi khahkhia ding ngen ahi hi. Trump a khamna hangin Congress in bang ci ding hiam cih kician lo lai hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/trump-vetoes-legislation-requiring-release-epstein-files-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "America",
-          "place": "Havana, Cuba",
-          "title": "Cuba in Christmas dingin thong mi 709 khahkhia ding hi",
-          "text": "Cuba ukpi in Christmas hun dingin thong mi 709 khahkhia ding tangko a, Pope Leo XIV kiangah zong gen khin hi ci hi. Hih pen tu kum sung a thumna khahkhia na hi. Ahi zongin a kikhahkhia ding mite min leh thong a kiatna hang a kician in gen lo uh a, thong mi pawlkhat pen lungdamna thu hangin kiat hi hiam cih kician lo lai hi.",
-          "sources": [
-            {
-              "name": "AP",
-              "url": "https://isp.netscape.com/news/world/story/0001/20261216/dbfeb219aa7e10fbcf750bce85f8728b"
-            }
-          ]
-        },
-        {
-          "category": "Africa",
-          "place": "Sudan",
-          "title": "Sudan ah mi million 33.7 in huhna kisam hi ci-in UN in gen hi",
-          "text": "UN thu thei mi te in Sudan ah kialpi lauhuaina pen huhna a tunna sangin a manlang zaw in khang hi ci-in hilh uh hi. Mi million 33.7, gam mi a kimkhat val in huhna kisam a, numei leh naupang te in a thuak pen uh hi. January 2027 dongin kialpi lauhuaina om lai ding hi ci uh hi.",
-          "sources": [
-            {
-              "name": "UN experts via Vozia Africa",
-              "url": "https://vozia.africa/story/sudan-famine-risk-outpacing-aid-un-experts-women-children-hardest-hit/"
-            }
-          ]
-        },
-        {
-          "category": "Sum leh pai",
-          "place": "Strait of Hormuz, Middle East",
-          "title": "Tanker kahna hangin sathau man khang kik hi",
-          "text": "Middle East ah sathau puak tanker te kikapna a om kikna hangin sathau man khang hi. Brent sathau pen barrel khat ah dollar 86.68 pha a, America sathau zong dollar 78.91 pha hi. Strait of Hormuz lampi a kikhak leh sathau puakna haksa ding lauhuai hi ci-in sumzuak mi te in ngaihsun uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Technology",
-          "place": "United States",
-          "title": "Amazon leh Microsoft in AI thuciam lian ah kihel ding uh hi",
-          "text": "Trump in Amazon leh Microsoft pen White House AI thuciam lian ah a minthuh thei ding gen hi. Nvidia, OpenAI leh company dang te in September kha ah minthuh khin uh hi. Hih thuciam pen thukham tawh a kikhihna hi lo a, AI a hoih in uk nading leh a en mi tuam om nading a ngenna hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/"
-            }
-          ]
-        },
-        {
-          "category": "Khuahun",
-          "place": "Papua New Guinea",
-          "title": "Papua New Guinea ah El Niño hangin mi million 2 in huhna kisam hi",
-          "text": "El Niño hangin Papua New Guinea ah mi million 3.8 a nuntakna buai a, mi million 2 in a manlang in huhna kisam hi. UN leh gam ukpi in dollar million 33.4 a bei ding huhna gelna tangko uh a, mi 681,000 a huh ding ngim uh hi. Gam ukpi in zong dollar million 112 koih khin hi.",
-          "sources": [
-            {
-              "name": "ReliefWeb / UN",
-              "url": "https://reliefweb.int/report/papua-new-guinea/papua-new-guinea-launches-us334-million-joint-sector-drought-response-plan-el-nino-pushes-2-million-urgent-need"
-            }
-          ]
-        },
-        {
-          "category": "Cidamna",
-          "place": "Sweden",
-          "title": "Sweden zato tampi ah influenza leh covid hangin nasep khauh hi",
-          "text": "Sweden ah influenza leh covid-19 natna kizelna khang a, zato tampi in a beredskap uh khangsak uh hi. Uppsala Akademiska, Kungälv leh Norrtälje zato te ah stabsläge om a, Kungälv ah a va pai mite zong kham hi. Christmas leh kum thak hunah natna a khang pen thei hi ci-in Folkhälsomyndigheten in hilh hi.",
-          "sources": [
-            {
-              "name": "Sveriges Radio",
-              "url": "https://beta.sr.se/artikel/influensa-och-covid-flera-sjukhus-hojer-beredskapen"
-            }
-          ]
-        },
-        {
-          "category": "Kimawlna",
-          "place": "Saudi Arabia",
-          "title": "Ronaldo in goal 991 pha a, 1,000 ding goal 9 bek sam lai hi",
-          "text": "Cristiano Ronaldo in Al Nassr a dingin goal nih khum a, a team in Al-Fayha 2-1 in zo hi. Tu-in a nuntakna sung goal 991 pha khin a, goal 1,000 a phak nadingin goal 9 bek sam lai hi. India ah IPL sumpiakna ah zong Matheesha Pathirana pen a man pen mi suak hi.",
-          "sources": [
-            {
-              "name": "myKhel",
-              "url": "https://www.mykhel.com/news/december-17-sports-bulletin-pathirana-ipl-auction-rohit-sharma-ronaldo-1000-goals-462165.html"
-            }
-          ]
-        }
-      ]
     }
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-30T22:17:00+01:00",
+  "updated": "2026-12-31T00:20:00+01:00",
   "url": "https://zominews.github.io/"
 }
