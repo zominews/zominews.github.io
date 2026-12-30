@@ -22,12 +22,21 @@ onMounted(async () => {
   }
 })
 
+const topicOrder = [
+  'Myanmar / Zogam', 'AI', 'Europe', 'Asia', 'America', 'Africa',
+  'Sum leh pai', 'Technology', 'Cidamna', 'Khuahun', 'Kimawlna',
+]
 const topics = computed(() => {
   const seen = []
   for (const day of days.value)
     for (const item of day.items || [])
       if (item.category && !seen.includes(item.category)) seen.push(item.category)
-  return ['A vekpi', ...seen]
+  const ordered = topicOrder.filter(t => seen.includes(t))
+  const rest = seen.filter(t => !topicOrder.includes(t))
+  // AI is always shown (En asked for an AI topic 2026-12-30); every edition
+  // carries at least one AI item, so it normally has stories behind it.
+  if (!ordered.includes('AI')) ordered.splice(1, 0, 'AI')
+  return ['A vekpi', ...ordered, ...rest]
 })
 
 function matches(item) {
@@ -63,6 +72,7 @@ function sectionItems(day, di) {
 
 const categoryColors = {
   'Myanmar / Zogam': '#c8102e',
+  'AI': '#4527a0',
   'Europe': '#0057a8',
   'Asia': '#7a1fa2',
   'America': '#0b5394',
