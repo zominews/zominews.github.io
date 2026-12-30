@@ -205,34 +205,14 @@
           ]
         },
         {
-          "category": "Technology",
-          "place": "Beijing, China / Taipei, Taiwan / Scarborough Shoal, South China Sea / Pyongyang, North Korea / Seoul, South Korea / Sweden / Mumbai, India",
-          "title": "China in Taiwan pen America chip thukham hangin mawhsak a, Scarborough Shoal ah long leh vanleng etna bawl hi",
-          "text": "Tuni zingsang China in Taiwan ukpite pen America in China a AI chip a ngahna a kham ding thukham a huhna hangin ama gam a phattuamna a zuak uh hi ci-in mawhsak hi ci-in Reuters in gen hi; Taipei in Beijing a ukna genna a sang lo hi. China in Scarborough Shoal kiang South China Sea ah tuipi long leh vanleng tawh etna (patrol) bawl uh hi ci-in zong gen uh hi. North Korea makai Kim Jong Un in a kum tawp genna ah, tukum sung mun thum ah a pai thei leh lei nuai pan a kap thei ICBM missile system-te koih khin uh hi ci-in Reuters in gen hi. Missile pawl thak nih in January kha pan kidona a ngakna (combat alert) ah om ding uh hi ci a, America Cuba kahna a mawhsak hi; ahi zongin America in North Korea pen nuclear gam hi cih a zahtak leh kizopna a hoih thei ding ci hi. Tuam in South Korea NIS in North Korea in 2026 kum sung virtual asset dollar 6.95 billion kim gu hi ci a, North Korea in a ma-in a nial khin hi. Sweden khuapi 10 val a company gelhna Tankbar tungah cyber kahna om a, mimal thu a la uh hi ci-in Computer Sweden in gen hi. Tuam in India sum ukna lian (Reserve Bank of India) in bank-te pen AI a zang cyber kahna a do ding a kilangna (simulation) 24 val a bawl ding gen hi ci-in Reuters in gen hi; tukum India ah cyber kahna 384 om khin hi ci uh hi.",
+          "category": "AI",
+          "place": "Leitung bup",
+          "title": "2026 kum AI khangto mahmah a, mihingte lunghimawhna zong khang hi",
+          "text": "Reuters genna ah 2026 kum sung AI pen a pil zaw, sum a ngah zaw leh uk hak zaw in khangto hi. Data center tampi kibawl a, mihing tampi in leitung leh amau nasepna a dingin lunghimawh uh hi. America mi 10 ah mi 7 in kum 10 sung AI in siatna lianpi hong tung sak thei ding hi ci-in ngaihsun uh hi, ci-in poll khat in gen hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/key-points-north-korean-leader-kim-jong-uns-year-end-policy-speech-2026-12-30/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/"
-            },
-            {
-              "name": "Computer Sweden",
-              "url": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/china-holds-naval-air-patrols-around-disputed-scarborough-shoal-2026-12-30/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/"
+              "url": "https://www.reuters.com/legal/litigation/ai-raced-ahead-2026-despite-doomsday-warnings-opposition-data-centers-2026-12-29/"
             }
           ]
         },
@@ -3407,6 +3387,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-30T08:17:26+01:00",
+  "updated": "2026-12-30T10:17:10+01:00",
   "url": "https://zominews.github.io/"
 }
