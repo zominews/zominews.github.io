@@ -5,6 +5,18 @@
       "label": "31 December 2026",
       "items": [
         {
+          "category": "Asia",
+          "place": "Strait of Hormuz, Iran",
+          "title": "Iran in Hormuz ah sathau long 7 mei kuang hi ci a, kician sakna om lo lai hi",
+          "text": "Iran ukpi thuthangte in Wednesday zan nai 11:30 khit Hormuz Tuipi lampi ah sathau puak long 7 in tuipi bomb (naval mine) a khakna hangin mei kuang uh hi ci-in galkapte genna a zui in Reuters in gen hi. Reuters in hih thu a tuam in kician sak thei lo lai a, a si leh liam mi om hiam cih kician lo lai hi. Monday ni-in America galkapte in Iran a tuipi drone khat a bomb koih sawm hi ci-in a siat sak uh hi ci uh hi. Hormuz pen leitung sathau puakna lampi thupi mahmah khat hi a, long-te a pai theih loh leh sathau man a khang thei hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Moscow, Russia",
           "title": "Kumthak kidona tawpna kipan ta a, a palsatna thu om lo lai hi ci uh hi",
@@ -27,8 +39,8 @@
         {
           "category": "America",
           "place": "Florida / New York, United States / Havana, Cuba / Tehran, Iran",
-          "title": "Cuba makai in 'ka khuk ka ding lo ding hi' ci a, Trump huh mite in Iran thu kikum uh hi",
-          "text": "Cuba makai Miguel Díaz-Canel in ukpi radio ah Cuba in America mai ah a khuk a ding lo ding hi ci a, Havana kahna in kituakna a khang sak hi ci-in BBC genna a zui in thuthangte in gen uh hi. Trump in Cuba tawh kikumna hoih om hi ci ahi zongin Cuba in kikumna om lo hi ci-in a nial a, a piang taktak hiam cih kician lo lai hi. Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in gen hi; Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a lausak uh hi. Tuam in Trump in Wednesday ni-in Native American mun siangtho-te a venna thukham a khekna a nial (veto) hi ci-in Reuters in gen hi.",
+          "title": "America thu a et mite in Cuba missile bawlna mu lo uh ci a, Cuba makai in khuk ding lo ci hi",
+          "text": "Cuba makai Miguel Díaz-Canel in ukpi radio ah Cuba in America mai ah a khuk a ding lo ding hi ci a, Havana kahna in kituakna a khang sak hi ci-in BBC genna a zui in thuthangte in gen uh hi. Trump in Cuba tawh kikumna hoih om hi ci ahi zongin Cuba in kikumna om lo hi ci-in a nial a, a piang taktak hiam cih kician lo lai hi. Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in gen hi; Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a lausak uh hi. Tuam in Trump in Wednesday ni-in Native American mun siangtho-te a venna thukham a khekna a nial (veto) hi ci-in Reuters in gen hi. Thursday zingsang Reuters in America thu a et mite in Cuba in America a ka thei ding missile a bawlna a mu lo uh hi ci-in a thu a thei mi thum genna a zui in gen hi. Trump in Monday ni-in Cuba missile bawlna a siat sak ding a kah hi ci ahi zongin, a khah khia uh lim-te ah missile lim om lo hi ci uh hi. Cuba UN ambassador Ernesto Soberon Guzman in Cuba in America a ka ding galvan a nei lo hi ci-in a nial hi; White House in dawnna pia lo lai a, a genna a man taktak hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -41,14 +53,18 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/legal/government/trump-vetoes-amendment-infrastructure-bill-democrats-ready-control-congress-2026-12-31/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/"
             }
           ]
         },
         {
           "category": "Myanmar / Zogam",
-          "place": "Kyindwe / Mindat / Falam, Chin State / Loikaw",
-          "title": "Kyindwe kua in uk hiam kician lo lai a, kilemna kikhopna ah galdo pawl liante kihel lo uh hi",
-          "text": "Ukpi in December 29 ni-in leitaw-lam Chin State Kyindwe khuapi la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. Myanmar Now in Chin People's Army in Matupi a uk lai a, Arakan Army in Paletwa a uk lai hi ci hi. December 28 pan 30 dong a om kilemna kikhopna-te ah Kachin Independence Army, Karen National Union leh Arakan Army kihel lo uh hi ci-in Reuters in gen hi; February 5 pan 9 dong kilemna kikhopna lian a om ding gel uh a, a thupi pen galdo pawlte a kihel kei leh a man lo thei hi ci-in a et mite in gen uh hi.",
+          "place": "Kyindwe / Rihkhawdar / Tedim, Chin State / Loikaw",
+          "title": "Rihkhawdar kiang ukpi a pai theihna lauhuaina om a, Kyindwe kua in uk hiam kician lo lai hi",
+          "text": "Ukpi in December 29 ni-in leitaw-lam Chin State Kyindwe khuapi la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. Myanmar Now in Chin People's Army in Matupi a uk lai a, Arakan Army in Paletwa a uk lai hi ci hi. December 28 pan 30 dong a om kilemna kikhopna-te ah Kachin Independence Army, Karen National Union leh Arakan Army kihel lo uh hi ci-in Reuters in gen hi; February 5 pan 9 dong kilemna kikhopna lian a om ding gel uh a, a thupi pen galdo pawlte a kihel kei leh a man lo thei hi ci-in a et mite in gen uh hi. Burma Insight in December 31 ni-in December 30 ni-in Tedim lampi Tio leh Laitui khua kiangah ukpi vanleng kahna om a, Kalay pan Tedim leh India gamgi lampi ah galkap a behlap uh hi ci-in tua mun thu a zui in gen hi. A zom a om galdo mite a uk lai gamgi khuapi-te ukpi in la khin hi cih a kician om lo lai a, Rihkhawdar a la ding a gelna a piang taktak ding hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -57,6 +73,10 @@
             {
               "name": "m.CDM via MoeMaKa",
               "url": "https://moemaka.net/eng/2026/12/december-30-2026-m-cdm-domestic-news/"
+            },
+            {
+              "name": "Burma Insight",
+              "url": "https://burmainsight.com/rihkhawdar-junta-offensive-chin-border/"
             }
           ]
         },
@@ -93,6 +113,18 @@
           ]
         },
         {
+          "category": "Europe",
+          "place": "Erzurum, Turkey",
+          "title": "Turkey bus kiatna ah mi 23 si a, mi 25 liam hi",
+          "text": "Thursday zingsang Turkey nisuahna-lam Erzurum gam Tortum ah zinna bus khat lampi a nalna (black ice) hangin lampi pan kia in mual nuai ah a kiatna hangin mi 23 si a, mi 25 liam hi ci-in gam ukpi Aydin Barus genna a zui in Reuters in gen hi. Bus ah mi 48 tuang in Diyarbakir pan Georgia khuapi Tbilisi a pai uh hi ci uh hi. A si zah a khang thei lai a, a kiatna a hang a kician sui lai uh hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/23-dead-more-than-two-dozen-injured-turkey-bus-accident-2026-12-31/"
+            }
+          ]
+        },
+        {
           "category": "Asia",
           "place": "Dhaka, Bangladesh",
           "title": "Bangladesh in gam bup venna nasep kipan a, lungphona ah a si mi 17 pha hi",
@@ -107,8 +139,8 @@
         {
           "category": "AI",
           "place": "United States / Leitung bup",
-          "title": "SpaceX in Claude tawh Grok hilh hi ci uh a, OpenAI in ama chip bawlna mun nei thei ci hi",
-          "text": "New York Times in SpaceX nasep mite in Anthropic Claude AI pen a gen loin Grok hilhna ah zang uh hi ci-in Reuters in gen hi; Anthropic a lungkim loh khit November kha ah SpaceX in a nasep mite Claude a zang ding kham hi ci uh hi. Elon Musk in Anthropic a etna a tawm mahmah hi ci a, ama in a kham hi ci-in a nial a, kua in a kham taktak hiam cih kician lo lai hi. Tuam in OpenAI galvan ukpi Richard Ho in ama chip bawlna mun (fab) a bawl ding a nial lo hi ci ahi zongin a gelna a kician gen lo uh hi. Anthropic in Google AI code a gu na tawh a kibang a lut sawmna-te mu in a kham uh a, bangmah a gu om lo hi ci-in Reuters in gen hi.",
+          "title": "Grok 5 min pia uh a, SpaceX in Claude tawh Grok hilh hi ci uh hi",
+          "text": "New York Times in SpaceX nasep mite in Anthropic Claude AI pen a gen loin Grok hilhna ah zang uh hi ci-in Reuters in gen hi; Anthropic a lungkim loh khit November kha ah SpaceX in a nasep mite Claude a zang ding kham hi ci uh hi. Elon Musk in Anthropic a etna a tawm mahmah hi ci a, ama in a kham hi ci-in a nial a, kua in a kham taktak hiam cih kician lo lai hi. Tuam in OpenAI galvan ukpi Richard Ho in ama chip bawlna mun (fab) a bawl ding a nial lo hi ci ahi zongin a gelna a kician gen lo uh hi. Anthropic in Google AI code a gu na tawh a kibang a lut sawmna-te mu in a kham uh a, bangmah a gu om lo hi ci-in Reuters in gen hi. December 30 ni-in Elon Musk in xAI model thak pen Grok 5 hi ci-in min pia a, a teel mi tawm khat a zang thei uh hi ci-in AI thuthangte in gen uh hi; API leh a khah khia ding ni a kician om lo lai hi. Oracle in OpenAI Jalapeño chip a lei nading Broadcom pan dollar billion 15.7 dong a bat theihna gel uh hi ci-in Reuters in The Information genna a zui in gen a, company-te in dawnna pia lo uh a, kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -117,6 +149,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+            },
+            {
+              "name": "AI Briefing",
+              "url": "https://aibriefing.dev/2026-12-31/"
             }
           ]
         },
@@ -197,34 +233,6 @@
             {
               "name": "NBC Sports",
               "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-sunderland-live-updates-score-goals-highlights-stats-2026-december-30"
-            }
-          ]
-        },
-        {
-          "category": "America",
-          "place": "Brasilia, Brazil",
-          "title": "Lula in ukpi thak-te gen a, Bolsonaro thukhenna a kiam sakna nial uh hi",
-          "text": "Brazil makai Lula in January kha pan a zom ding ukna ah a kihel ding ukpi thak pawlkhat gen hi ci-in Reuters in gen hi. Jorge Viana pen khuahun ukpi, Domingos Neto pen lo nasep ukpi ding hi ci uh hi. Tuam in thukhen inn ukpi Alexandre de Moraes in makai lui Jair Bolsonaro a kum 27 thongkia thu a kiam sakna a ngenna nial hi; ama thukham a siatna ah makai a hihna hangin a kiam sakna a ngah thei lo hi ci hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/americas/brazils-lula-unveils-additional-group-ministers-next-term-2026-12-30/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/americas/brazils-supreme-court-justice-denies-request-lower-ex-president-bolsonaros-2026-12-30/"
-            }
-          ]
-        },
-        {
-          "category": "Asia",
-          "place": "Tehran, Iran",
-          "title": "Iran gas a kiamna hangin sang inn-te khak a, March dong om thei hi ci uh hi",
-          "text": "Iran in ni khatin gas cubic metre million 130 kim a kiamna tuak a, gam 11 ah a piakna a khawl theihna lauhuaina om hi ci-in inn sung ukna genpi in gen hi ci-in thuthangte in gen uh hi. Sang inn leh university-te a khakna leh online a sangna a zom sak uh a, nasep mun pawlkhat zong a khawl hi. Ukpite in haksatna pen March kha dong om thei hi ci uh a, a vot pen ni-te ah a kiamna a khang zaw thei hi ci uh hi.",
-          "sources": [
-            {
-              "name": "IMXPA",
-              "url": "https://imxpa.com/irans-gas-crisis-shuts-universities-and-factories-as-the-winter-shortfall-hits-130-million-cubic-metres-a-day"
             }
           ]
         }
@@ -3611,6 +3619,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-31T06:16:00+01:00",
+  "updated": "2026-12-31T08:16:00+01:00",
   "url": "https://zominews.github.io/"
 }
