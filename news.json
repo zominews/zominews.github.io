@@ -23,8 +23,8 @@
         {
           "category": "America",
           "place": "Florida / New York, United States / Havana, Cuba / Tehran, Iran",
-          "title": "Trump huh mite in Iran leh Cuba thu kikum uh a, Iran video in Trump a lausak hi",
-          "text": "Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in a thei mite genna a zui in gen hi; Cuba thu zong kikum thei uh hi ci uh a, thukhenna a piang hiam cih kician lo lai hi. Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a thatna a kilang sak uh a, White House in dawnna pia lo lai hi. Tuam in American Airlines vanleng nih in Cuba vanah a leng kik a, ahi zongin Cuba sungah a tumna zinna-te a kipan kik lo lai hi.",
+          "title": "Cuba makai in 'ka khuk ka ding lo ding hi' ci a, Trump huh mite in Iran thu kikum uh hi",
+          "text": "Cuba makai Miguel Díaz-Canel in ukpi radio ah Cuba in America mai ah a khuk a ding lo ding hi ci a, Havana kahna in kituakna a khang sak hi ci-in BBC genna a zui in thuthangte in gen uh hi. Trump in Cuba tawh kikumna hoih om hi ci ahi zongin Cuba in kikumna om lo hi ci-in a nial a, a piang taktak hiam cih kician lo lai hi. Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in gen hi; Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a lausak uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -40,7 +40,7 @@
           "category": "Myanmar / Zogam",
           "place": "Kyindwe / Mindat / Falam, Chin State / Loikaw",
           "title": "Kyindwe kua in uk hiam kician lo lai a, kilemna kikhopna ah galdo pawl liante kihel lo uh hi",
-          "text": "Ukpi in December 29 ni-in leitaw-lam Chin State Kyindwe khuapi la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. December 28 pan 30 dong a om kilemna kikhopna-te ah Kachin Independence Army, Karen National Union leh Arakan Army kihel lo uh hi ci-in Reuters in gen hi. A et mite in a thupi pen galdo pawlte a kihel kei leh February kilemna kikhopna lian a man lo thei hi ci uh hi.",
+          "text": "Ukpi in December 29 ni-in leitaw-lam Chin State Kyindwe khuapi la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. Myanmar Now in Chin People's Army in Matupi a uk lai a, Arakan Army in Paletwa a uk lai hi ci hi. December 28 pan 30 dong a om kilemna kikhopna-te ah Kachin Independence Army, Karen National Union leh Arakan Army kihel lo uh hi ci-in Reuters in gen hi; February 5 pan 9 dong kilemna kikhopna lian a om ding gel uh a, a thupi pen galdo pawlte a kihel kei leh a man lo thei hi ci-in a et mite in gen uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -71,16 +71,16 @@
         {
           "category": "Europe",
           "place": "Löddeköpinge / Norrköping / Sweden",
-          "title": "Sweden: Löddeköpinge meikuang ah upa inn a honkhia uh a, Kumthak ni vuk hilhna om hi",
-          "text": "Wednesday zan Löddeköpinge ah upa inn kiang a inn khat kuang a, upa inn a om mite a honkhia uh a, mi a liam om lo hi ci-in SVT Text in gen hi; nai 10 kimah meikuang a kham zo lo lai uh hi. Tuam in Norrköping leitaw-lam E22 lampi ah mawtaw nih a kitatna hangin kum 70 kim numei khat zatui inn ah si hi. SMHI in January 1 ni-in vuk a ding a eng hilhna om hi ci a, Sweden ukpi thak UND zong January 1 ni-in kipan ding hi.",
+          "title": "Sweden: Stockholm police in kahna 50 kim kham uh ci a, Löddeköpinge meikuang om hi",
+          "text": "Stockholm police in October kha pan hiamna 50 kim a kham uh hi ci a, Kumthak hun a ding a huhna a khang sak uh hi ci-in thuthangte in gen uh hi; Tallkrogen mi nih thatna ah kum 16 leh 17 naupang nih a koih uh hi. Wednesday zan Löddeköpinge ah upa inn kiang a inn khat kuang a, upa inn a om mite a honkhia uh a, mi a liam om lo hi ci-in SVT Text in gen hi. SMHI in January 1 ni-in vuk a ding a eng hilhna om hi ci a, Sweden ukpi thak UND zong January 1 ni-in kipan ding hi.",
           "sources": [
             {
               "name": "SVT Text via TextTV",
               "url": "https://texttv.nu/128/inrikesnotiser-37565453"
             },
             {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/109/kvinna-omkom-i-trafikolycka-37565050?utm_source=brottsplatskartan&utm_medium=referral&utm_campaign=newslist"
+              "name": "Briev",
+              "url": "https://www.briev.ai/story/stockholm-police-claim-to-have-thwarted-dozens-of-gang-2b1b8cf2/"
             }
           ]
         },
@@ -99,41 +99,45 @@
         {
           "category": "AI",
           "place": "United States / Leitung bup",
-          "title": "Oracle in OpenAI chip lei nading dollar billion 16 kim puak ding gel ci uh hi",
-          "text": "Oracle in OpenAI a chip Jalapeño lei nading dollar billion 16 kim a puak ding gel hi ci-in thuthangte in gen uh a, Reuters in a kician in sang thei lo lai hi, kician lo lai hi. Google in Christmas hunin mi khat in nasep mi khat a lutna a zangin Gemini 4 code a la khia hi ci a, mihingte thu a la hiam cih mu lo uh ci hi. America Congress in February 9 ni-in AI makai lian 5 a gen ding sam ding hi ci-in thuthangte in gen uh hi.",
+          "title": "Anthropic in a lut sawmna kham uh ci a, Oracle in OpenAI chip a ding sum puak ding gel ci uh hi",
+          "text": "Anthropic in Google AI code a gu na tawh a kibang a lut sawmna-te mu in a kham uh a, bangmah a gu om lo hi ci-in a thei mi khat genna a zui in Reuters in gen hi. Google in Christmas hunin mi khat in nasep mi khat a lutna a zangin Gemini 4 code a la khia hi ci a, mihingte thu a la hiam cih mu lo uh ci hi. Oracle in OpenAI a chip Jalapeño lei nading dollar billion 16 kim a puak ding gel hi ci-in thuthangte in gen uh a, Reuters in a kician in sang thei lo lai hi, kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
             },
             {
-              "name": "AI Briefing",
-              "url": "https://aibriefing.dev/2026-12-30/"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
             }
           ]
         },
         {
           "category": "Africa",
-          "place": "Lake Chad, Cameroon / Zamfara, Nigeria",
-          "title": "Cameroon galkap 12 that uh a, Nigeria khua kahna ah mi 18 val si hi",
-          "text": "Cameroon venna ukna in Nigeria gamgi kiang Lake Chad ah Boko Haram leh Islamic State West Africa Province mite kahna hangin galkap 12 val si hi ci-in Reuters in gen hi. Galkapte in galdo mi 50 kim that uh hi ci uh ahi zongin a tuam in kician sakna om lo lai hi. Nigeria Zamfara gam khua khat ah thau a nei mite kahna hangin mi 18 val si a, numei 30 man khit a khah khia kik uh hi ci-in khua mite in gen uh hi.",
+          "place": "Gedaref, Sudan / Lake Chad, Cameroon / Zamfara, Nigeria",
+          "title": "Sudan nisuahna-lam kidona ah UN lungkhampi a, Cameroon galkap 12 that uh hi",
+          "text": "UN in Sudan nisuahna-lam Gedaref gamah kidona a khanna hangin mipi a si leh mi tampi a tai thu a ngah uh a, a kiang a om galtaite leh a inn a nusia mite lauhuaina ah om uh hi ci-in BBC genna a zui in thuthangte in gen uh hi. Sudan galkapte in Ethiopia pan a lut Rapid Support Forces tawh a kidona uh hi ci uh a, Ethiopia in a huh hiam cih kician lo lai hi. Tuam in Cameroon venna ukna in Lake Chad ah kahna hangin galkap 12 val si hi ci a, Nigeria Zamfara khua kahna ah mi 18 val si hi ci-in Reuters in gen hi.",
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/africa/cameroon-says-militants-kill-12-soldiers-border-ambush-2026-12-30/"
+              "name": "Capital FM (BBC)",
+              "url": "https://capitalfm.africa/un-warns-of-alarming-reports-from-sudan-as-fears-rise-over-cross-border-conflict/?utm_source=rss&utm_medium=feed&utm_campaign=feed-main"
             },
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/africa/gunmen-kill-least-18-nigeria-village-lawmaker-residents-say-2026-12-28/"
+              "url": "https://www.reuters.com/world/africa/cameroon-says-militants-kill-12-soldiers-border-ambush-2026-12-30/"
             }
           ]
         },
         {
           "category": "Khuahun",
           "place": "Kashmir, India / California, United States",
-          "title": "Kashmir vuk lian in mi 25 that a, California ah guah lian om thei hi",
-          "text": "India Kashmir ah kum tampi sung a vuk a tam penna hangin mi 25 val si a, Sonamarg ah a om mi 1,000 val a honkhia uh hi ci-in Reuters in gen hi. Vuk a kiatna hangin galkap 4 a kihel mi 21 val si a, a votna pen minus 15 degree nuai ah om thei lai hi. America California leitaw-lam ah December 31 pan January 1 dong guah lian, huih hat leh tui phumna lauhuaina om thei hi ci-in khuahun a et mite in hilh uh hi.",
+          "title": "California tui phum in innkuan tai sak a, Kashmir vuk lian in mi 25 that hi",
+          "text": "America California ah huihpi lian in saklam tuipi kongpi ah tui phum sak a, Santa Cruz leh Monterey gamah innkuan pawlkhat a tai ding gen uh a, Yosemite National Park zong Wednesday pan Friday zingsang dong khak uh hi ci-in AP genna a zui in thuthangte in gen uh hi. January 1 ni-in Los Angeles kiangah tui phumna lauhuaina lian om thei hi ci-in khuahun a et mite in hilh uh hi. Tuam in India Kashmir ah kum tampi sung a vuk a tam penna hangin mi 25 val si a, Sonamarg ah mi 1,000 val a honkhia uh hi ci-in Reuters in gen hi.",
           "sources": [
+            {
+              "name": "AP via Apprise",
+              "url": "https://apprise.news/article/blizzard-conditions-and-flooding-hit-northern-california-while-rain-moves-into-670ddd7a377a"
+            },
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/environment/heaviest-snowfall-decades-kills-25-indian-kashmir-authorities-say-2026-12-30/"
@@ -205,18 +209,14 @@
           ]
         },
         {
-          "category": "Technology",
-          "place": "Italy / Spain / Europe",
-          "title": "Europe ah cyber kahna khang a, Spain football ukna zong kahna tuak hi",
-          "text": "Italy ah October pan December dong cyber kahna 1,422 om a, a ma kum sangin a khang mahmah hi ci-in ukpi in gen hi ci-in Reuters in gen hi. Spain football ukna RFEF in a licence a ukna mun ah cyber kahna om hi ci a, kua in ka hiam cih kician lo lai hi. Bank-te in kum tawp hun cyber kahna tampi hangin a venna uh a khauh sak uh hi.",
+          "category": "Asia",
+          "place": "Tehran, Iran",
+          "title": "Iran gas a kiamna hangin sang inn-te khak a, March dong om thei hi ci uh hi",
+          "text": "Iran in ni khatin gas cubic metre million 130 kim a kiamna tuak a, gam 11 ah a piakna a khawl theihna lauhuaina om hi ci-in inn sung ukna genpi in gen hi ci-in thuthangte in gen uh hi. Sang inn leh university-te a khakna leh online a sangna a zom sak uh a, nasep mun pawlkhat zong a khawl hi. Ukpite in haksatna pen March kha dong om thei hi ci uh a, a vot pen ni-te ah a kiamna a khang zaw thei hi ci uh hi.",
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/litigation/spains-football-federation-says-it-suffered-cyberattack-2026-12-30/"
+              "name": "IMXPA",
+              "url": "https://imxpa.com/irans-gas-crisis-shuts-universities-and-factories-as-the-winter-shortfall-hits-130-million-cubic-metres-a-day"
             }
           ]
         }
@@ -3603,6 +3603,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-31T00:20:00+01:00",
+  "updated": "2026-12-31T02:16:00+01:00",
   "url": "https://zominews.github.io/"
 }
