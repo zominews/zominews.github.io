@@ -7,8 +7,8 @@
         {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Moscow, Russia",
-          "title": "Kumthak kidona tawpna kipan ta a, Kyiv mei a om kik ding hanciam uh hi",
-          "text": "Russia leh Ukraine Kumthak kidona tawpna pen Wednesday zan Kyiv hun nai 11:01 in kipan a, January 1 zan dong nai 48 sung om ding hi ci-in Ukraine galkap ukpite leh CNN in gen uh hi. Kidona tawpna a kipat ma-in Russia kahna hangin Kyiv mun tam zaw mei om lo a, mipi mi 8 val si hi ci-in Ukraine ukpite in gen uh hi. A nih in thongkia galkap 350 tuak a khek khin uh a, December 31 ni-in a dang a khek ding uh hi; January kha sung Abu Dhabi ah kilemna kikhopna thak om thei hi ci-in Kremlin in gen hi, ahi zongin kilemna a piang taktak ding hiam cih kician lo lai hi.",
+          "title": "Kumthak kidona tawpna kipan ta a, a palsatna thu om lo lai hi ci uh hi",
+          "text": "Russia leh Ukraine Kumthak kidona tawpna pen Wednesday zan Kyiv hun nai 11:01 in kipan a, January 1 zan dong nai 48 sung om ding hi. A kipat khit a palsatna thu a kician in om lo lai hi ci-in Reuters in gen hi; Russia in a palsat leh a dawng kik ding ci a, Ukraine in a thu a zui hi ci hi. Kidona tawpna a kipat ma-in Russia kahna hangin Kyiv mun tam zaw mei om lo a, mipi mi 8 val si hi ci-in Ukraine ukpite in gen uh hi. A nih in thongkia galkap 350 tuak a khek khin uh a, December 31 ni-in a dang a khek ding uh hi; January kha sung Abu Dhabi ah kilemna kikhopna thak om thei hi ci-in Kremlin in gen hi, ahi zongin kilemna a piang taktak ding hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "CNN",
@@ -17,6 +17,10 @@
             {
               "name": "Ukraine Defence Forces",
               "url": "https://www.zsu.gov.ua/en/news/important-information-on-the-ceasefire-over-the-new-year-holidays"
+            },
+            {
+              "name": "Reuters via MWC Radio",
+              "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/29/russian-air-attack-strikes-buildings-in-kyiv-mayor-says/1564832/?refer-section=world"
             }
           ]
         },
@@ -24,7 +28,7 @@
           "category": "America",
           "place": "Florida / New York, United States / Havana, Cuba / Tehran, Iran",
           "title": "Cuba makai in 'ka khuk ka ding lo ding hi' ci a, Trump huh mite in Iran thu kikum uh hi",
-          "text": "Cuba makai Miguel Díaz-Canel in ukpi radio ah Cuba in America mai ah a khuk a ding lo ding hi ci a, Havana kahna in kituakna a khang sak hi ci-in BBC genna a zui in thuthangte in gen uh hi. Trump in Cuba tawh kikumna hoih om hi ci ahi zongin Cuba in kikumna om lo hi ci-in a nial a, a piang taktak hiam cih kician lo lai hi. Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in gen hi; Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a lausak uh hi.",
+          "text": "Cuba makai Miguel Díaz-Canel in ukpi radio ah Cuba in America mai ah a khuk a ding lo ding hi ci a, Havana kahna in kituakna a khang sak hi ci-in BBC genna a zui in thuthangte in gen uh hi. Trump in Cuba tawh kikumna hoih om hi ci ahi zongin Cuba in kikumna om lo hi ci-in a nial a, a piang taktak hiam cih kician lo lai hi. Wednesday ni-in Trump a venna thu a huh mite Mar-a-Lago ah kikhawm in Iran tungah a zom ding leh galkap nasep om thei ding thu kikum uh hi ci-in Reuters in gen hi; Iran ukpi thuthangte in AI tawh a bawl uh hi ci-in a um video khat ah Trump a lausak uh hi. Tuam in Trump in Wednesday ni-in Native American mun siangtho-te a venna thukham a khekna a nial (veto) hi ci-in Reuters in gen hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -33,6 +37,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/iranian-state-media-carry-video-threatening-trump-shooting-2026-12-30/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/trump-vetoes-amendment-infrastructure-bill-democrats-ready-control-congress-2026-12-31/"
             }
           ]
         },
@@ -54,33 +62,33 @@
         },
         {
           "category": "Asia",
-          "place": "Al Dalea, Yemen / Tripoli, Lebanon / Gaza",
-          "title": "Yemen kahna ah mi 12 si ci uh a, Lebanon bus sung galvan om hiam kician lo lai hi",
-          "text": "Saudi vanleng in Yemen Al Dalea gam mawtaw khat a kahna hangin mi 12 si hi ci-in Houthi cidamna ukna genpi in gen hi ci-in Reuters in gen hi; Saudi ukpite in dawnna pia lo lai uh a, a tuam in kician sakna om lo lai hi. Israel in Lebanon saklam Tripoli ah Hezbollah a ding galvan a puak bus khat ka hi ci a, Lebanon ukpi thuthang in a si leh liam mi om lo hi ci hi. Bus sungah galvan a om taktak hiam cih kician lo lai a, Gaza gal ah a si Palestinian mi 75,000 pha ta hi ci-in cidamna ukna in gen hi.",
+          "place": "Riyadh, Saudi Arabia / Al Dalea, Yemen / Tripoli, Lebanon",
+          "title": "Houthi in Riyadh ka uh ci a, sathau man 2% val khang hi",
+          "text": "Yemen Houthi-te in Wednesday zan Saudi Arabia mun li ka uh ci-in Reuters in gen a, Riyadh ah lauhuaina hilhna pia uh hi; a kahna a siatna zah kician lo lai hi. Hih ma-in British tuipi venna pawl in Saudi Aramco sathau bawlna mun kiangah sathau puak long khat a kap uh hi ci hi, kua in ka hiam cih kician lo lai hi. Sathau man Brent pen barrel khat dollar 86.33 ah 2.4% khang hi. Tuam in Saudi vanleng in Yemen Al Dalea gam mawtaw khat a kahna hangin mi 12 si hi ci-in Houthi cidamna ukna genpi in gen hi; Saudi ukpite in dawnna pia lo lai uh a, a tuam in kician sakna om lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/"
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
             },
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah-2026-12-30/"
+              "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/"
             }
           ]
         },
         {
           "category": "Europe",
-          "place": "Löddeköpinge / Norrköping / Sweden",
-          "title": "Sweden: Stockholm police in kahna 50 kim kham uh ci a, Löddeköpinge meikuang om hi",
-          "text": "Stockholm police in October kha pan hiamna 50 kim a kham uh hi ci a, Kumthak hun a ding a huhna a khang sak uh hi ci-in thuthangte in gen uh hi; Tallkrogen mi nih thatna ah kum 16 leh 17 naupang nih a koih uh hi. Wednesday zan Löddeköpinge ah upa inn kiang a inn khat kuang a, upa inn a om mite a honkhia uh a, mi a liam om lo hi ci-in SVT Text in gen hi. SMHI in January 1 ni-in vuk a ding a eng hilhna om hi ci a, Sweden ukpi thak UND zong January 1 ni-in kipan ding hi.",
+          "place": "Stockholm / Löddeköpinge / Karlskoga, Sweden",
+          "title": "Sweden: Kumthak zan Stockholm drone tawh et ding uh a, sabotage a um mi khah uh hi",
+          "text": "Police in Kumthak zan December 31 nitak nai 6 pan January 1 zingsang nai 7 dong Stockholm laizang mun lian ah camera drone tawh a et ding uh hi ci-in thuthangte in gen uh hi; inn sung a et ding uh hi lo hi ci uh hi. Nai 24 sung gam sah a kihel mawtaw kiatna 60 kim om a, Jämtland ah 20 val om hi ci-in police in hilh uh hi. Karlskoga kiang BAE Systems mun sabotage a gel hi ci-in a man mi khat khah khia uh ahi zongin a umna a bei lo lai hi ci-in thukhen mi Henrik Olin in gen hi. Wednesday zan Löddeköpinge meikuang ah mi a liam om lo hi.",
           "sources": [
             {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/128/inrikesnotiser-37565453"
+              "name": "Sverige Varje Dag",
+              "url": "https://sverige-varje-dag.pages.dev/en/article/polisen-kamerabevakar-centrala-stockholm-med-dronare-under-nyarsnatten/"
             },
             {
-              "name": "Briev",
-              "url": "https://www.briev.ai/story/stockholm-police-claim-to-have-thwarted-dozens-of-gang-2b1b8cf2/"
+              "name": "Azerbaijan Times",
+              "url": "https://www.azerbaijantimes.org/news/2762104"
             }
           ]
         },
@@ -99,16 +107,16 @@
         {
           "category": "AI",
           "place": "United States / Leitung bup",
-          "title": "Anthropic in a lut sawmna kham uh ci a, Oracle in OpenAI chip a ding sum puak ding gel ci uh hi",
-          "text": "Anthropic in Google AI code a gu na tawh a kibang a lut sawmna-te mu in a kham uh a, bangmah a gu om lo hi ci-in a thei mi khat genna a zui in Reuters in gen hi. Google in Christmas hunin mi khat in nasep mi khat a lutna a zangin Gemini 4 code a la khia hi ci a, mihingte thu a la hiam cih mu lo uh ci hi. Oracle in OpenAI a chip Jalapeño lei nading dollar billion 16 kim a puak ding gel hi ci-in thuthangte in gen uh a, Reuters in a kician in sang thei lo lai hi, kician lo lai hi.",
+          "title": "OpenAI in ama chip bawlna mun a nei thei ci a, Anthropic a lut sawmna kham uh hi",
+          "text": "OpenAI galvan ukpi Richard Ho in Semafor kiangah ama chip bawlna mun (fab) a bawl ding a nial lo hi ci ahi zongin, a gelna a kician, a mun leh a hun gen lo uh hi, a piang taktak ding hiam cih kician lo lai hi. OpenAI in Broadcom tawh a bawl uh Jalapeño chip nei a, Oracle in hih chip lei nading dollar billion 15.7 kim a puak ding gel hi ci-in thuthangte in gen uh a, Reuters in a kician in sang thei lo lai hi. Tuam in Anthropic in Google AI code a gu na tawh a kibang a lut sawmna-te mu in a kham uh a, bangmah a gu om lo hi ci-in a thei mi khat genna a zui in Reuters in gen hi.",
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+              "name": "StockAnalysis (Semafor)",
+              "url": "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/"
             },
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
             }
           ]
         },
@@ -147,16 +155,16 @@
         {
           "category": "Sum leh pai",
           "place": "Leitung bup / Stockholm, Sweden",
-          "title": "2026 stock kum tawp a, sathau man kiam napi kum bupin khang hi",
-          "text": "Leitung stock-te 2026 kumah 7% kim khang a, dollar zong a hatna a kilang sak hi ci-in Reuters in gen hi. Sathau man kum bupin 50% kim khang ahi zongin Wednesday ni-in America sathau koihna a khanna hangin Brent man kiam hi. Stockholm OMXS30 pen 2026 kumah 17.3% khang in 3,380.71 ah tawp hi.",
+          "title": "Sathau man khang kik a, China factory nasep kiam lai hi",
+          "text": "Houthi in Riyadh ka uh cih thu hangin Brent sathau man pen barrel khat dollar 86.33 ah 2.4% khang a, 2026 kum bupin 43% kim khang ding hi ci-in Reuters in gen hi. Asia stock-te tawm kiam a, America Federal Reserve in sum man a khang sak thei lai hi cih a gelhna hangin lungkhampihna om hi. China factory PMI pen December kha ah 49.5 hi a, kha thum a zom in nasep a kiam lai hi ci-in ukpi etna in gen hi. Kham man zong 2026 kumah 18% val kiam a, 2013 khit a kiam pen kum hi ding hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/global-markets-2026-pix-2026-12-30/"
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
             },
             {
-              "name": "60Nord",
-              "url": "https://60nord.com/sweden/"
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
             }
           ]
         },
@@ -3603,6 +3611,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2026-12-31T02:16:00+01:00",
+  "updated": "2026-12-31T04:16:00+01:00",
   "url": "https://zominews.github.io/"
 }
