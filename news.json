@@ -7,8 +7,8 @@
         {
           "category": "Asia",
           "place": "Gaza City, Gaza / Beirut, Lebanon",
-          "title": "Gaza ah Israel kahna in mi 9 si a, Lebanon lungphona ah mi 24 liam hi",
-          "text": "Friday ni-in Gaza ah Israel kahna hangin mi 9 si hi ci-in Palestine cidamna ukpite in Reuters kiangah gen uh hi. Gaza City ah innkuan khat inn artillery kahna in naupang khat leh numei khat a kihel mi 7 si a, a tuam kahna khat ah mi nih si hi ci uh hi. October 2025 kidona tawpna a kipat khit mi 1,851 val si khin hi ci-in Hamas a makaih cidamna ukna in gen a, Israel galkapte in hih kahna-te thu a kician in gen lo lai uh hi; a hang kician lo lai hi. Tuam in Lebanon galkap ukpite in Kumthak zan Beirut leh a kiim a lungphona-te ah galkap leh venna mi 24 liam a, mi nih a liamna nasia hi ci-in Reuters in gen hi. Lungphona mite in Beirut vanleng mun lampi a kihel lampi lian-te mei kuang tawh khak uh a, mi nih man uh hi ci uh hi.",
+          "title": "Gaza ah Israel te kapna hangin mi 9 si a, Lebanon lungphona ah mi 24 liam hi",
+          "text": "Friday ni-in Gaza ah Israel te kapna hangin mi 9 si hi ci-in Palestine cidamna ukpite in Reuters kiangah gen uh hi. Gaza City ah innkuan khat inn artillery kahna in naupang khat leh numei khat a kihel mi 7 si a, a tuam kahna khat ah mi nih si hi ci uh hi. October 2025 kidona tawpna a kipat khit mi 1,851 val si khin hi ci-in Hamas a makaih cidamna ukna in gen a, Israel galkapte in hih kahna-te thu a kician in gen lo lai uh hi; a hang kician lo lai hi. Tuam in Lebanon galkap ukpite in Kumthak zan Beirut leh a kiim a lungphona-te ah galkap leh venna mi 24 liam a, mi nih a liamna nasia hi ci-in Reuters in gen hi. Lungphona mite in Beirut vanleng mun lampi a kihel lampi lian-te mei kuang tawh khak uh a, mi nih man uh hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -17,6 +17,22 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests-2027-01-01/"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "Havana, Cuba / Washington, United States",
+          "title": "Cuba in drone-te pen gam venna a ding bek hi ci a, America in China huhna gen hi",
+          "text": "Friday ni-in Cuba ukpite in America bomb a kahna munah a bawl drone-te pen gam venna a ding bek hi ci-in Reuters in gen hi. Havana tuipi kongpi kiang galkap van bawlna munah inn nih a siatna leh inn nih a kim lang a siatna om a, Monday zingsang bomb 16 a kap uh hi ci-in a mun ukpi Lazaro Hernandez in gen hi. Tuam in America thuthang etna in Cuba leh Nicaragua in drone a bawlna ah China tungah a kinga mahmah uh a, Russia pan zong van, hilhna leh huhna a ngah uh hi ci-in Reuters in gen hi. Cuba in tuipi tung leh tuinuai a pai drone-te kum khat val a et khin hi ci-in America etna in gen a, hih-te a tuam in kician sakna om lo a, kician lo lai hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/cuba-says-drones-built-bombed-military-site-were-strictly-defense-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/"
             }
           ]
         },
@@ -153,6 +169,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
             }
           ]
         },
@@ -225,27 +245,15 @@
           ]
         },
         {
-          "category": "Asia",
-          "place": "Taipei, Taiwan / Beijing, China",
-          "title": "Taiwan makai in 'Taiwan pen Taiwan hi a, China pen China hi' ci hi",
-          "text": "Taiwan makai Lai Ching-te in Friday ni Kumthak thu a genna ah Trump a genna a dawng in 'Taiwan pen Taiwan hi a, China pen China hi' ci-in Reuters in gen hi. Lai in Taiwan chip bawlna pen kum 40 sung a nasepna a piang hi ci a, China in Taiwan a uk leh America ah TSMC sum a koih ding a sang lo ding hi ci hi. China makai Xi Jinping in a ma ni-in Taiwan thu a gen a, a nih kikapna a khang thei lai hi. Friday ni-in European Union (EU) in Taiwan Tuipi lampi ah a omna a khekna pen a khat bek in a bawl ding a sang lo hi ci-in EU gamdang thu genpi Christian Wigand in gen hi ci-in Reuters in gen hi. EU in One China thukham a zui a, a thahatna tawh a khekna a sang lo hi ci uh hi.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/"
-            }
-          ]
-        },
-        {
           "category": "Khuahun",
-          "place": "Central Sulawesi, Indonesia / Kashmir, India / California, United States",
-          "title": "Indonesia tui phumna ah mi 4 si, mi 14 kimu lo a, Kashmir vuk kiatna ah mi tampi si hi",
-          "text": "Indonesia Central Sulawesi Parigi Moutong gamah Thursday ni guah lian a kiatna hangin tui phum in khua-te a tuum a, mi 4 si a, mi 14 kimu lo lai hi ci-in ukpite genna a zui in Reuters in gen hi. Lei, inn leh lo-te sia a, a honkhia mite in a kimu lo mite a zong lai uh hi. India Kashmir GG Sheikh khua ah vuk lian a kiatna hangin mi 60 kim si thei hi ci-in ukpite in gen uh a, a honkhia mite in a zong lai uh hi. Turkey Erzurum gamah zinna bus a kiatna hangin mi 23 si a, mi 25 liam hi. California ah huihpi leh guah lian a ding hilhna hangin Rose Parade pen a masa pen in Kumthak ni pan Saturday ah a hun khin sak uh hi ci-in Reuters in gen hi. Friday ni-in Kashmir GG Sheikh khua vuk kiatna ah mi 65 a tawm pen si ta hi ci-in Reuters in gen a, a honkhia mite in a si mi 41 a mu khin uh a, mi 13 vuk nuai ah a om lai hi ci-in um uh hi. India Air Force in Friday zingsang Gurez gam pan mi 81 vanleng tawh a honkhia a, a liam mi 7, naupang khat a kihel, Srinagar ah a puak uh hi; vuk thuk leh khuahun votna hangin honkhia nasep haksa hi ci uh hi. California ah El Niño huihpi leh guah lian pen Friday ni-in a nasia pen hi ding a, tui phumna leh lei kiatna a piang thei hi ci-in Reuters in gen hi. Los Angeles gamah guah inch 3 pan 10 dong, mual kiangah inch 16 dong om thei a, Rose Parade pen January 2 Saturday ah a hun khin sak uh hi.",
+          "place": "France / Central Sulawesi, Indonesia / Kashmir, India / California, United States",
+          "title": "France ah Storm Eric in inn 400,000 mei bei sak a, Indonesia tui phumna ah mi 4 si hi",
+          "text": "Friday ni-in France gamah Storm Eric huihpi, guah lian leh vuk hangin inn 400,000 kim mei bei hi ci-in Reuters in gen hi. Saklam France ah huihpi pen nai khat ah kilometer 100 val a, tuipi kongpi kiangah kilometer 120 pan 130 dong pha thei hi ci-in Meteo-France in gen hi. Rail lampi tampi a khawl sak uh a, Paris vanleng munah zong a hun a khin leh a khawl om thei hi ci uh hi. Indonesia Central Sulawesi Parigi Moutong gamah Thursday ni guah lian a kiatna hangin tui phum in khua-te a tuum a, mi 4 si a, mi 14 kimu lo lai hi ci-in ukpite genna a zui in Reuters in gen hi. Lei, inn leh lo-te sia a, a honkhia mite in a kimu lo mite a zong lai uh hi. India Kashmir GG Sheikh khua ah vuk lian a kiatna hangin mi 60 kim si thei hi ci-in ukpite in gen uh a, a honkhia mite in a zong lai uh hi. Turkey Erzurum gamah zinna bus a kiatna hangin mi 23 si a, mi 25 liam hi. California ah huihpi leh guah lian a ding hilhna hangin Rose Parade pen a masa pen in Kumthak ni pan Saturday ah a hun khin sak uh hi ci-in Reuters in gen hi. Friday ni-in Kashmir GG Sheikh khua vuk kiatna ah mi 65 a tawm pen si ta hi ci-in Reuters in gen a, a honkhia mite in a si mi 41 a mu khin uh a, mi 13 vuk nuai ah a om lai hi ci-in um uh hi. India Air Force in Friday zingsang Gurez gam pan mi 81 vanleng tawh a honkhia a, a liam mi 7, naupang khat a kihel, Srinagar ah a puak uh hi; vuk thuk leh khuahun votna hangin honkhia nasep haksa hi ci uh hi. California ah El Niño huihpi leh guah lian pen Friday ni-in a nasia pen hi ding a, tui phumna leh lei kiatna a piang thei hi ci-in Reuters in gen hi. Los Angeles gamah guah inch 3 pan 10 dong, mual kiangah inch 16 dong om thei a, Rose Parade pen January 2 Saturday ah a hun khin sak uh hi.",
           "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/"
+            },
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/environment/four-dead-14-missing-after-flash-flood-indonesias-central-sulawesi-2027-01-01/"
@@ -272,7 +280,7 @@
           "category": "Sum leh pai",
           "place": "Leitung bup",
           "title": "Brent sathau man dollar 90 val pha a, South Korea sum zuakna a sang pen hi",
-          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi. South Korea in December kha ah gamdang ah a zuakna pen a ma kum tawh a teh leh 103.3% khang in dollar billion 141.3 pha a, a sang pen hi ci-in Reuters in gen hi. AI a ding chip a zuakna pen 258.5% khang in dollar billion 74.45 pha hi. China thukhenna mun in December 31 ni-in Evergrande a inn bawlna company lian pen a sum a pia zo lo hi ci-in a tawp sak uh a, America in January 1 pan a kisiang copper a tungah 15% khamna sum (tariff) a koih hi ci-in Reuters in gen hi. Tuam in Binance Wallet in venna thu a pianna hangin Relay Protocol a huhna pen a khawl sak hi ci-in Reuters in gen hi; Binance Wallet a zang mite sum a mang om lo hi ci uh a, a mang sum-te pen Relay a kholna sungah om hi ci uh hi. Tuam in leitung gam sum kholna lian-te (sovereign funds) in 2026 kumah America ah a koih sum kiam a, Asia leh AI ah a koih sum khang hi ci-in Reuters in gen hi; AI leh technology ah dollar billion 62.3 a koih uh a, a vekin a koih sum a nga suah khat hi hi.",
+          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi. South Korea in December kha ah gamdang ah a zuakna pen a ma kum tawh a teh leh 103.3% khang in dollar billion 141.3 pha a, a sang pen hi ci-in Reuters in gen hi. AI a ding chip a zuakna pen 258.5% khang in dollar billion 74.45 pha hi. China thukhenna mun in December 31 ni-in Evergrande a inn bawlna company lian pen a sum a pia zo lo hi ci-in a tawp sak uh a, America in January 1 pan a kisiang copper a tungah 15% khamna sum (tariff) a koih hi ci-in Reuters in gen hi. Tuam in Binance Wallet in venna thu a pianna hangin Relay Protocol a huhna pen a khawl sak hi ci-in Reuters in gen hi; Binance Wallet a zang mite sum a mang om lo hi ci uh a, a mang sum-te pen Relay a kholna sungah om hi ci uh hi. Tuam in leitung gam sum kholna lian-te (sovereign funds) in 2026 kumah America ah a koih sum kiam a, Asia leh AI ah a koih sum khang hi ci-in Reuters in gen hi; AI leh technology ah dollar billion 62.3 a koih uh a, a vekin a koih sum a nga suah khat hi hi. Tuam in America in Canada mawtaw leh mawtaw van-te tungah khamna sum (tariff) pen 25% pan 35% ah a khang sak hi ci-in Reuters in gen hi; USMCA thukham a zui mawtaw-te ah America van a kihel lohna tung bekah hih sum a koih ding hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -297,6 +305,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
             }
           ]
         },
@@ -3935,6 +3947,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-01T16:16:36+01:00",
+  "updated": "2027-01-01T18:17:37+01:00",
   "url": "https://zominews.github.io/"
 }
