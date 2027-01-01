@@ -6,13 +6,17 @@
       "items": [
         {
           "category": "Asia",
-          "place": "Gaza City, Gaza",
-          "title": "Gaza ah Israel kahna in mi 9 si ci-in cidamna ukpite in gen uh hi",
-          "text": "Friday ni-in Gaza ah Israel kahna hangin mi 9 si hi ci-in Palestine cidamna ukpite in Reuters kiangah gen uh hi. Gaza City ah innkuan khat inn artillery kahna in naupang khat leh numei khat a kihel mi 7 si a, a tuam kahna khat ah mi nih si hi ci uh hi. October 2025 kidona tawpna a kipat khit mi 1,851 val si khin hi ci-in Hamas a makaih cidamna ukna in gen a, Israel galkapte in hih kahna-te thu a kician in gen lo lai uh hi; a hang kician lo lai hi.",
+          "place": "Gaza City, Gaza / Beirut, Lebanon",
+          "title": "Gaza ah Israel kahna in mi 9 si a, Lebanon lungphona ah mi 24 liam hi",
+          "text": "Friday ni-in Gaza ah Israel kahna hangin mi 9 si hi ci-in Palestine cidamna ukpite in Reuters kiangah gen uh hi. Gaza City ah innkuan khat inn artillery kahna in naupang khat leh numei khat a kihel mi 7 si a, a tuam kahna khat ah mi nih si hi ci uh hi. October 2025 kidona tawpna a kipat khit mi 1,851 val si khin hi ci-in Hamas a makaih cidamna ukna in gen a, Israel galkapte in hih kahna-te thu a kician in gen lo lai uh hi; a hang kician lo lai hi. Tuam in Lebanon galkap ukpite in Kumthak zan Beirut leh a kiim a lungphona-te ah galkap leh venna mi 24 liam a, mi nih a liamna nasia hi ci-in Reuters in gen hi. Lungphona mite in Beirut vanleng mun lampi a kihel lampi lian-te mei kuang tawh khak uh a, mi nih man uh hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests-2027-01-01/"
             }
           ]
         },
@@ -104,7 +108,7 @@
           "category": "AI",
           "place": "California, United States / Leitung bup",
           "title": "America gam li ah AI thukham thak kipan a, Anthropic in a thu etna bawl ding ci hi",
-          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi. Tuam in Anthropic in hapta khat sung a thu a kilangna nih khit a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. Google in Gemini code a gu thu a gen khia a, Mistral in zong venna thu a nei hi; AI company-te venna pen 2027 a thupi pen thu khat hi ta hi. January 1 thuthang ah Anthropic Claude Desktop a thu etna 'Umber Finch' hangin thukhenna munah mawhsakna nih om hi ci uh a, OpenAI in zong a code a khakna pen a khialhna (bug) hi ci-in sang hi. Hih-te hangin AI company-te in mipi a thu venna a kician in a gen khia ding uh a kisam hi. Tuam in xAI Grok 5 pen a teel mite bek a zang theihna (closed beta) ah om a, API man pen token million khat ah dollar 1 hi ci-in AI thuthangte in gen uh hi. OpenAI in tts-1 a zatna-te January 6 ni-in a tawp sak ding a, GPT-4o leh GPT-4.1 a zatna-te January 14 ni-in a tawp sak ding hi ci uh hi; API a zang mite in a zom ding a gel khol ding uh kisam hi. Anthropic in zong Claude Opus 4.5 a zatna pen January 22 ni-in a tawp sak ding hi ci-in AI thuthangte in gen uh hi.",
+          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi. Tuam in Anthropic in hapta khat sung a thu a kilangna nih khit a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. Google in Gemini code a gu thu a gen khia a, Mistral in zong venna thu a nei hi; AI company-te venna pen 2027 a thupi pen thu khat hi ta hi. January 1 thuthang ah Anthropic Claude Desktop a thu etna 'Umber Finch' hangin thukhenna munah mawhsakna nih om hi ci uh a, OpenAI in zong a code a khakna pen a khialhna (bug) hi ci-in sang hi. Hih-te hangin AI company-te in mipi a thu venna a kician in a gen khia ding uh a kisam hi. Tuam in xAI Grok 5 pen a teel mite bek a zang theihna (closed beta) ah om a, API man pen token million khat ah dollar 1 hi ci-in AI thuthangte in gen uh hi. OpenAI in tts-1 a zatna-te January 6 ni-in a tawp sak ding a, GPT-4o leh GPT-4.1 a zatna-te January 14 ni-in a tawp sak ding hi ci uh hi; API a zang mite in a zom ding a gel khol ding uh kisam hi. Anthropic in zong Claude Opus 4.5 a zatna pen January 22 ni-in a tawp sak ding hi ci-in AI thuthangte in gen uh hi. New York AI thukham thak ah company lian guk — Anthropic, Google, Meta, Microsoft, OpenAI leh SpaceX Super Intelligence — kihel a, a lauhuai thu a piang leh nai 72 sungah ukpite kiang a gen ding uh hi ci-in Bloomberg Law in gen hi.",
           "sources": [
             {
               "name": "Kalkazu",
@@ -133,6 +137,10 @@
             {
               "name": "TrendyFlash",
               "url": "https://trendyflash.com/news/gemini-3-8-flash-pricing-doubles-jan-2027-openai-gpt-4o-tts-anthropic-opus-4-5-shutdowns"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/tech-and-telecom-law/new-york-ai-law-covers-six-largest-ai-companies-starting-today"
             }
           ]
         },
@@ -154,9 +162,9 @@
         },
         {
           "category": "Africa",
-          "place": "Uvira, Congo / South Africa / Rwanda",
-          "title": "Congo ah kha khat kidona khawl ding kituak uh hi",
-          "text": "Congo ukpi leh Rwanda a huh galdo pawl FRN in nisuahna-lam Congo ah kha khat sung mipi huhna a ding kidona khawlna kituak uh hi ci-in Reuters in gen hi. Hih khawlna pen Thursday zan nai 10 pan kipan a, a lungkim uh leh a khang sak thei uh hi. November kha pan South Kivu gamah mi 665,000 val kidona hangin a tai uh hi ci-in UN in gen hi; kidona a khawl taktak ding hiam cih kician lo lai hi. Tuam in January 1 pan South Africa leh Rwanda in America ah siah a pia loin a zuak theihna (AGOA) a ngah nawn lo uh hi ci-in Reuters in gen hi; a dang Africa gam-te pen 2028 dong a ngah lai uh hi.",
+          "place": "Uvira, Congo / Niassa, Mozambique / South Africa / Rwanda",
+          "title": "Congo ah kha khat kidona khawl ding kituak uh a, Pope in Mozambique Christian-te ven ding gen hi",
+          "text": "Congo ukpi leh Rwanda a huh galdo pawl FRN in nisuahna-lam Congo ah kha khat sung mipi huhna a ding kidona khawlna kituak uh hi ci-in Reuters in gen hi. Hih khawlna pen Thursday zan nai 10 pan kipan a, a lungkim uh leh a khang sak thei uh hi. November kha pan South Kivu gamah mi 665,000 val kidona hangin a tai uh hi ci-in UN in gen hi; kidona a khawl taktak ding hiam cih kician lo lai hi. Tuam in January 1 pan South Africa leh Rwanda in America ah siah a pia loin a zuak theihna (AGOA) a ngah nawn lo uh hi ci-in Reuters in gen hi; a dang Africa gam-te pen 2028 dong a ngah lai uh hi. Tuam in Pope Leo in Friday ni-in Mozambique ukpite in nisuahna-lam Christian mite a ven ding uh gen hi ci-in Reuters in gen hi. December 20 ni-in Niassa gamah biakinn khat a lut mite in mi 34 a tawm pen that uh hi ci-in Aid to the Church in Need in khua makai-te genna a zui in gen a, Islamic State in a bawl hi ci uh ahi zongin Reuters in a kician in kician sak thei lo lai hi; kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -165,6 +173,10 @@
             {
               "name": "Devdiscourse / Reuters",
               "url": "https://www.devdiscourse.com/article/law-order/4027330-from-car-parts-to-coffee-export-earnings-face-pressure-what-losing-agoa-really-means-for-south-africa-and-rwanda?amp"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/africa/pope-leo-urges-mozambique-protect-christians-after-deadly-attacks-2027-01-01/"
             }
           ]
         },
@@ -236,7 +248,7 @@
           "category": "Sum leh pai",
           "place": "Leitung bup",
           "title": "Brent sathau man dollar 90 val pha a, South Korea sum zuakna a sang pen hi",
-          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi. South Korea in December kha ah gamdang ah a zuakna pen a ma kum tawh a teh leh 103.3% khang in dollar billion 141.3 pha a, a sang pen hi ci-in Reuters in gen hi. AI a ding chip a zuakna pen 258.5% khang in dollar billion 74.45 pha hi. China thukhenna mun in December 31 ni-in Evergrande a inn bawlna company lian pen a sum a pia zo lo hi ci-in a tawp sak uh a, America in January 1 pan a kisiang copper a tungah 15% khamna sum (tariff) a koih hi ci-in Reuters in gen hi.",
+          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi. South Korea in December kha ah gamdang ah a zuakna pen a ma kum tawh a teh leh 103.3% khang in dollar billion 141.3 pha a, a sang pen hi ci-in Reuters in gen hi. AI a ding chip a zuakna pen 258.5% khang in dollar billion 74.45 pha hi. China thukhenna mun in December 31 ni-in Evergrande a inn bawlna company lian pen a sum a pia zo lo hi ci-in a tawp sak uh a, America in January 1 pan a kisiang copper a tungah 15% khamna sum (tariff) a koih hi ci-in Reuters in gen hi. Tuam in Binance Wallet in venna thu a pianna hangin Relay Protocol a huhna pen a khawl sak hi ci-in Reuters in gen hi; Binance Wallet a zang mite sum a mang om lo hi ci uh a, a mang sum-te pen Relay a kholna sungah om hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -253,6 +265,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
             }
           ]
         },
@@ -282,9 +298,9 @@
         },
         {
           "category": "Kimawlna",
-          "place": "London, Britain / Red Deer, Canada",
+          "place": "London, Britain / Red Deer, Canada / Perth, Australia",
           "title": "JVM ah America in Sweden 6-2 in zo a, Arsenal makaih khang hi",
-          "text": "Ice hockey JVM ah America in Sweden pen 6-2 in zo in Group A ah a masa pen hi. Sweden in a masa hun khit 2-1 in makaih ahi zongin America in goal nga a zom in khum a, Brooks Rogowski in goal nih khum hi. Sweden pen a thumna hi a, Saturday ni-in Czechia tawh kimawl ding a, America in Latvia tawh kimawl ding hi. Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi. Canada in Czechia pen 5-1 in zo in Group B ah a masa pen hi a, Finland in Slovakia pen 6-2 in zo a, Switzerland in Latvia pen 7-3 in zo hi. Saturday ni quarter-final ah Sweden in Czechia tawh, America in Latvia tawh kimawl ding uh hi.",
+          "text": "Ice hockey JVM ah America in Sweden pen 6-2 in zo in Group A ah a masa pen hi. Sweden in a masa hun khit 2-1 in makaih ahi zongin America in goal nga a zom in khum a, Brooks Rogowski in goal nih khum hi. Sweden pen a thumna hi a, Saturday ni-in Czechia tawh kimawl ding a, America in Latvia tawh kimawl ding hi. Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi. Canada in Czechia pen 5-1 in zo in Group B ah a masa pen hi a, Finland in Slovakia pen 6-2 in zo a, Switzerland in Latvia pen 7-3 in zo hi. Saturday ni quarter-final ah Sweden in Czechia tawh, America in Latvia tawh kimawl ding uh hi. Tennis United Cup ah Croatia in Perth ah Kazakhstan pen 2-1 in zo a, a kimawlna munah a satna degree 38 pha hi ci-in thuthangte in gen uh hi.",
           "sources": [
             {
               "name": "Sportsnet",
@@ -297,6 +313,10 @@
             {
               "name": "Hockey.com",
               "url": "https://www.hockey.com/news/world-juniors-today-2027-01-01"
+            },
+            {
+              "name": "TerraWorldNews",
+              "url": "https://terraworldnews.com/en/news/2027/01/01/tn-united-cup-2027-auftakt-perth-deutschland-2027-01-01"
             }
           ]
         }
@@ -3887,6 +3907,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-01T12:17:06+01:00",
+  "updated": "2027-01-01T14:18:26+01:00",
   "url": "https://zominews.github.io/"
 }
