@@ -7,16 +7,16 @@
         {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Moscow, Russia",
-          "title": "Kumthak 2027 kipan a, Ukraine kidona tawpna thu kician lo lai hi",
-          "text": "Russia leh Ukraine Kumthak kidona tawpna pen January 2 dong om ding a, thongkia 700 a khek khin uh hi ci-in Reuters in gen hi. Russia in Ukraine in 420 vei palsat hi ci a, Ukraine in dawnna pia lo lai hi; a man taktak hiam cih kician lo lai hi. Ukraine makai Volodymyr Zelenskiy in Kumthak thugenna ah Ukraine mite pen drone, missile leh gamla kahna a bawlna uh hangin a kisaktheih ding gen hi.",
+          "title": "Ukraine in kidona tawpna ah mi 3 si ci a, Russia in Ukraine mawhsak hi",
+          "text": "Ukraine galkap ukpite in Kumthak kidona tawpna a kipat khit Russia in 3,940 vei palsat in mipi mi 3 si a, mi 11 liam hi ci-in Reuters in gen hi. Russia in Ukraine in 420 vei palsat hi ci a, a nih in a khat in a khat a mawhsak uh hi; a zah-te a tuam in kician sakna om lo a, kician lo lai hi. Thongkia 700 a khek khin uh a, kidona tawpna pen January 1 zan dong om ding hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
             },
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/zelenskiy-tells-ukrainians-take-pride-wartime-accomplishments-2026-12-31/"
+              "name": "RFE/RL",
+              "url": "https://config-exception.rferl.mobi/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
             }
           ]
         },
@@ -24,7 +24,7 @@
           "category": "Myanmar / Zogam",
           "place": "Tedim / Rihkhawdar / Kyindwe, Chin State",
           "title": "Tedim pan Rihkhawdar lampi ah kidona om a, Kyindwe kua in uk hiam kician lo lai hi",
-          "text": "PDF-Zoland in December 29 ni-in Tedim pan Rihkhawdar lampi a pai ukpi galkapte tungah mine kahna bawl in mi 10 val si leh liam hi ci a, Mizzima in a si zah a tuam in kician sak thei lo hi. Ukpi in Kyindwe la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. December 31 ni-in SCEF in gam bup galdo gelna a sang uh hi ci-in Centre for Ah Nyar Studies in gen hi.",
+          "text": "PDF-Zoland in December 29 ni-in Tedim pan Rihkhawdar lampi a pai ukpi galkapte tungah mine kahna bawl in mi 10 val si leh liam hi ci a, Mizzima in a si zah a tuam in kician sak thei lo hi. Ukpi in Kyindwe la kik ta hi ci ahi zongin galdo pawlte in a kician in sang lo lai uh a, khuapi kua in uk taktak hiam cih kician lo lai hi. December 31 ni-in SCEF in gam bup galdo gelna a sang uh hi ci-in Centre for Ah Nyar Studies in gen hi. India Mizoram Zokhawthar khua ukpite in Tedim pan kidona a khanna hangin innkuan tampi a tai ding a lungkhampih uh hi ci-in thuthangte in gen uh hi; a tai taktak ding hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Mizzima via CRPH Support Group",
@@ -33,6 +33,10 @@
             {
               "name": "Centre for Ah Nyar Studies",
               "url": "https://ah-nyarstudies.org/what-is-happening-in-ah-nyar-december-2026-issue-12-2026/?utm_source=rss&utm_medium=rss&utm_campaign=what-is-happening-in-ah-nyar-december-2026-issue-12-2026"
+            },
+            {
+              "name": "Headline8",
+              "url": "https://www.headline8.news/northeast/myanmar-juntas-offensive-in-chin-state-fuels-fear-of-fresh-influx-in-mizoram-48472/"
             }
           ]
         },
@@ -40,7 +44,7 @@
           "category": "AI",
           "place": "California, United States / Leitung bup",
           "title": "California AI thukham thak January 1 pan kipan a, Gemini man khang hi",
-          "text": "California AB 853 thukham pen January 1, 2027 pan kipan a, AI model a koih website-te in AI a bawlna a kilang sakna (latent disclosure) om lo model a zuak kham hi ci-in AI thuthangte in gen uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci uh hi. Tuam in SpaceX in Claude AI pen Grok hilhna ah a zang hi cih thu pen kician lo lai a, Elon Musk in a tawm mahmah hi ci-in nial hi.",
+          "text": "California AB 853 thukham pen January 1, 2027 pan kipan a, AI model a koih website-te in AI a bawlna a kilang sakna (latent disclosure) om lo model a zuak kham hi ci-in AI thuthangte in gen uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci uh hi. Tuam in SpaceX in Claude AI pen Grok hilhna ah a zang hi cih thu pen kician lo lai a, Elon Musk in a tawm mahmah hi ci-in nial hi. Anthropic in Claude Desktop ah a gen loin a etna (tracking) a koihna hangin a zang mite a lungkim lo uh a, company in tua a khawl sak ta hi ci-in AI thuthangte in gen uh hi.",
           "sources": [
             {
               "name": "ExplainX AI",
@@ -49,6 +53,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+            },
+            {
+              "name": "AIBriefs",
+              "url": "https://aibriefs.news/briefing/2027-01-01"
             }
           ]
         },
@@ -56,7 +64,7 @@
           "category": "Asia",
           "place": "Strait of Hormuz, Iran / Riyadh, Saudi Arabia",
           "title": "Iran in Hormuz ah long 7 mei kuang hi ci a, Trump kahna thak ngaihsun hi ci uh hi",
-          "text": "Iran thuthangte in Hormuz Tuipi lampi ah sathau puak long 7 in tuipi bomb a khakna hangin mei kuang uh hi ci a, Reuters in a tuam in kician sak thei lo lai hi. New York Times in Trump in Iran tungah kahna lian a bawl kik ding ngaihsun hi ci ahi zongin thukhenna a bawl lo lai hi. Iran in America kahna thak in gam bup a lausak ding hi ci-in hilh hi.",
+          "text": "Iran thuthangte in Hormuz Tuipi lampi ah sathau puak long 7 in tuipi bomb a khakna hangin mei kuang uh hi ci a, Reuters in a tuam in kician sak thei lo lai hi. Trump in Iran tungah kahna lian a bawl kik ding thukhenna a bawl lo lai hi ci-in gen hi ci uh hi. Iran in America kahna thak in gam bup a lausak ding hi ci-in hilh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -83,16 +91,16 @@
         {
           "category": "Europe",
           "place": "Stockholm / Sweden",
-          "title": "Sweden ah 2027 thukham thak kipan a, Norrland ah vuk hilhna om hi",
-          "text": "January 1, 2027 pan Sweden ah siah, pension, inn huhna leh mei man thu ah thukham thak tampi kipan hi. SMHI in Kumthak ni zingsang nai 4 pan sun nai 3 dong Norrland tuipi kongpi ah vuk hilhna pia a, mun pawlkhat ah vuk centimeter 30 dong om thei hi. Police in Kumthak zanin Stockholm laizangah camera drone tawh a et ding uh hi ci-in thuthangte in gen uh hi.",
+          "title": "Sweden ah UND kipan a, thukham thak 549 kipan hi",
+          "text": "January 1, 2027 pan Sweden gamdang thu a etna ukna thak UND kipan a, a masa kum sum pen kron billion 2.8 hi ci-in thuthangte in gen uh hi. Tuni-in thukham thak 549 kipan a, nau piang lohna (abortion) thu pen gam thukham lian sungah kihel a, mei siah leh pension thu zong kikhel hi. SMHI in Norrland tuipi kongpi ah vuk hilhna pia a, mun pawlkhat ah vuk centimeter 30 dong om thei hi.",
           "sources": [
             {
-              "name": "Lendo",
-              "url": "https://www.lendo.se/privatbloggen/stora-planboksguiden-till-2027"
+              "name": "Sverige Varje Dag",
+              "url": "https://sverige-varje-dag.pages.dev/en/article/sveriges-nya-utrikes-underrattelsetjanst-startar-pa-nyarsdagen-med-28-miljarder-i-budget/"
             },
             {
-              "name": "SVT Text via TextTV",
-              "url": "https://texttv.nu/106/smhi-varnar-for-ishalka-och-sno-37566263"
+              "name": "60Nord",
+              "url": "https://60nord.com/s/sweden-549-statutes-take-effect-1-january-2027-electricity-tax-36-2-ore-petrol-tax-4-89-job-tax-deduction-age-67-state-tax-threshold-660300-30-dec/"
             }
           ]
         },
@@ -193,18 +201,14 @@
           ]
         },
         {
-          "category": "Europe",
-          "place": "Paris, France / Crans-Montana, Switzerland",
-          "title": "Macron in a tawpna Kumthak thugenna bawl a, Swiss bar meikuang a phawk kik uh hi",
-          "text": "France makai Emmanuel Macron in a sawmna leh a tawpna Kumthak thugenna ah ama kum 10 ukna pen tangthu in a thukhen ding hi ci-in Reuters in gen hi. Switzerland Crans-Montana ah innkuante leh ukpite in kum khat ma bar meikuang ah a si mi 41 a phawk kik ding uh hi. Friday zingsang nai 10 in Grone khua ah a phawkna kikhopna om ding hi.",
+          "category": "Asia",
+          "place": "Beirut, Lebanon",
+          "title": "Lebanon ah UN galkapte kum 48 khit a tawp a, a ciah ding kipan uh hi",
+          "text": "Lebanon leitaw-lam ah kum 48 sung a om UN galkap pawl UNIFIL pen December 31 ni-in a tawp ta hi ci-in UN in gen hi. Galkap 7,500 kim pen kum khat sung a tawmtawm in a ciah ding uh a, a zomah kua in a la ding hiam cih kician lo lai hi. UN Security Council in March 31, 2027 ma-in a zom huhna thu a thukhen ding hi ci uh hi.",
           "sources": [
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/history-shall-judge-macron-defends-his-record-last-new-year-speech-2026-12-31/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/europe/victims-devastating-swiss-bar-fire-gather-remember-dead-one-year-2026-12-31/"
+              "name": "EIB News",
+              "url": "https://www.eibnews.com/2027/01/unifil-mandate-ends-after-48-years.html"
             }
           ]
         }
@@ -3795,6 +3799,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-01T00:16:36+01:00",
+  "updated": "2027-01-01T02:16:36+01:00",
   "url": "https://zominews.github.io/"
 }
