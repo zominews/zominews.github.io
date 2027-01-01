@@ -43,28 +43,44 @@
         {
           "category": "AI",
           "place": "California, United States / Leitung bup",
-          "title": "California AI thukham thak January 1 pan kipan a, Gemini man khang hi",
-          "text": "California AB 853 thukham pen January 1, 2027 pan kipan a, AI model a koih website-te in AI a bawlna a kilang sakna (latent disclosure) om lo model a zuak kham hi ci-in AI thuthangte in gen uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci uh hi. Tuam in SpaceX in Claude AI pen Grok hilhna ah a zang hi cih thu pen kician lo lai a, Elon Musk in a tawm mahmah hi ci-in nial hi. Anthropic in Claude Desktop ah a gen loin a etna (tracking) a koihna hangin a zang mite a lungkim lo uh a, company in tua a khawl sak ta hi ci-in AI thuthangte in gen uh hi.",
+          "title": "America gam li ah AI thukham thak kipan a, Gemini man khang hi",
+          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi.",
           "sources": [
+            {
+              "name": "Kalkazu",
+              "url": "https://kalkazu.org/en/posts/new-ai-laws-in-four-u-s-states-take-effect-in-2027"
+            },
             {
               "name": "ExplainX AI",
               "url": "https://explainx.ai/catch-up-on-ai/2026-12-31"
             },
             {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+              "name": "Digital Policy Alert",
+              "url": "https://digitalpolicyalert.org/event/44220-artificial-intelligence-transparency-and-governance-sb-1159-chapter-863-of-the-statutes-of-2026-enters-into-force"
+            }
+          ]
+        },
+        {
+          "category": "America",
+          "place": "New York, United States / Leitung bup",
+          "title": "Catherine Pollard in UN makaih kipan a, numei masa pen hi",
+          "text": "January 1, 2027 pan Guyana numei Catherine Pollard in kha nih sung United Nations (UN) a etna makai (caretaker Secretary-General) hi ding hi. António Guterres in kum 10 a makaih khit a tawp a, a zom ding mi a kituak thei lo uh hangin Pollard pen February 28 dong a koih uh hi. Pollard pen UN kum 81 sungah numei masa pen a makaih hi a, a tawpna makai ding mi teelna ah a kihel thei lo ding hi ci uh hi.",
+          "sources": [
+            {
+              "name": "The Hindu BusinessLine",
+              "url": "https://www.thehindubusinessline.com/news/world/un-secretary-general-guterres-wraps-up-his-10-year-tenure-as-worlds-top-diplomat/article71875399.ece"
             },
             {
-              "name": "AIBriefs",
-              "url": "https://aibriefs.news/briefing/2027-01-01"
+              "name": "Ebru Digital",
+              "url": "https://ebru.co.ke/catherine-pollard-un-caretaker/"
             }
           ]
         },
         {
           "category": "Asia",
-          "place": "Strait of Hormuz, Iran / Riyadh, Saudi Arabia",
-          "title": "Iran in Hormuz ah long 7 mei kuang hi ci a, Trump kahna thak ngaihsun hi ci uh hi",
-          "text": "Iran thuthangte in Hormuz Tuipi lampi ah sathau puak long 7 in tuipi bomb a khakna hangin mei kuang uh hi ci a, Reuters in a tuam in kician sak thei lo lai hi. Trump in Iran tungah kahna lian a bawl kik ding thukhenna a bawl lo lai hi ci-in gen hi ci uh hi. Iran in America kahna thak in gam bup a lausak ding hi ci-in hilh hi.",
+          "place": "Strait of Hormuz, Iran / Southern Red Sea, Yemen",
+          "title": "Iran in Hormuz ah long 7 mei kuang hi ci a, Red Sea ah mine 26 la khia uh hi ci uh hi",
+          "text": "Iran thuthangte in Hormuz Tuipi lampi ah sathau puak long 7 in tuipi bomb a khakna hangin mei kuang uh hi ci a, Reuters in a tuam in kician sak thei lo lai hi. Trump in Iran tungah kahna lian a bawl kik ding thukhenna a bawl lo lai hi ci hi. Tuam in Saudi a makaih galkap pawl in leitaw-lam Red Sea ah Houthi-te a koih tuipi bomb (mine) 26 a mu in a la khia uh hi ci a, Houthi-te in mine a koih uh hi lo hi ci-in nial uh hi; kua in a koih taktak hiam cih kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -72,7 +88,7 @@
             },
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+              "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
             }
           ]
         },
@@ -91,12 +107,12 @@
         {
           "category": "Europe",
           "place": "Stockholm / Sweden",
-          "title": "Sweden ah UND kipan a, thukham thak 549 kipan hi",
-          "text": "January 1, 2027 pan Sweden gamdang thu a etna ukna thak UND kipan a, a masa kum sum pen kron billion 2.8 hi ci-in thuthangte in gen uh hi. Tuni-in thukham thak 549 kipan a, nau piang lohna (abortion) thu pen gam thukham lian sungah kihel a, mei siah leh pension thu zong kikhel hi. SMHI in Norrland tuipi kongpi ah vuk hilhna pia a, mun pawlkhat ah vuk centimeter 30 dong om thei hi.",
+          "title": "Sweden ah UND kipan a, Kumthak zanin Malmö ah pasal khat man uh hi",
+          "text": "January 1, 2027 pan Sweden gamdang thu a etna ukna thak UND kipan a, tuni-in thukham thak 549 zong kipan hi. Kumthak zanin Malmö ah police-te tungah mei kuang (rocket) a kap hi ci-in pasal khat man uh a, Lund ah zong police mawtaw tungah rocket kap uh ahi zongin mi a liam om lo hi ci-in thuthangte in gen uh hi. Norrköping ah pasal khat a liam a, mi that sawmna hi ci-in police in et uh a, kua mah man lo lai uh hi. SMHI in Norrland tuipi kongpi ah vuk hilhna pia a, mun pawlkhat ah vuk centimeter 30 dong om thei hi.",
           "sources": [
             {
-              "name": "Sverige Varje Dag",
-              "url": "https://sverige-varje-dag.pages.dev/en/article/sveriges-nya-utrikes-underrattelsetjanst-startar-pa-nyarsdagen-med-28-miljarder-i-budget/"
+              "name": "Sweden Herald",
+              "url": "https://swedenherald.com/article/man-arrested-in-malmo-over-suspected-fireworks-attack-on-police"
             },
             {
               "name": "60Nord",
@@ -155,8 +171,8 @@
         {
           "category": "Sum leh pai",
           "place": "Leitung bup",
-          "title": "Dollar pen 2015 khit a khang pen kum hi a, sathau man khang hi",
-          "text": "America dollar pen 2026 kumah 2015 khit a khang pen kum hi ding hi ci-in Reuters in gen hi. Sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi. Iran kahna thak thu hangin Brent sathau man pen barrel khat dollar 87 kim ah khang hi.",
+          "title": "Brent sathau man dollar 90 val pha a, dollar a khang pen kum hi",
+          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -170,33 +186,33 @@
         },
         {
           "category": "Cidamna",
-          "place": "Bangladesh / United States",
-          "title": "Bangladesh measles ah a si mi 1,505 pha hi",
-          "text": "Bangladesh cidamna ukna in measles a umna tawh a si mi pen 1,505 pha ta a, a kician a si mi 107 hi ci-in The Business Standard in gen hi. America CDC in 2026 kum sung measles a ngah mi 9,934 om a, a si mi 23 pha hi ci hi. Sweden zatui inn pawlkhat ah influenza leh covid-19 hangin nasep khauh hi.",
+          "place": "Ituri / North Kivu, Congo / Bangladesh",
+          "title": "Congo Ebola ah mi 14,000 val ngah a, mi 7,184 si ta hi",
+          "text": "Congo gamah Bundibugyo Ebola natna pen mi 14,000 val in ngah a, mi 7,184 si ta hi ci-in Congo cidamna ukna leh UN in gen uh hi. A ngah mite a lang kim a si uh a, a tam zaw pen nisuahna-lam Ituri leh North Kivu gamah om uh hi. Gam li ah ni 42 sung a ngah thak om lo ta ahi zongin WHO in kidona a omna munah natna khawl sakna haksa hi ci hi. Tuam in Bangladesh measles ah a si mi 1,505 pha hi ci-in cidamna ukna in gen hi.",
           "sources": [
+            {
+              "name": "MapMyTimes via UN News",
+              "url": "https://mapmytimes.com/articles/dr-congo-ebola-outbreak-surpasses-14000-cases-7184-deaths-un-2026"
+            },
             {
               "name": "The Business Standard",
               "url": "https://www.tbsnews.net/bangladesh/health/two-more-children-die-measles-symptoms-death-toll-rises-1505-1647231"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/"
             }
           ]
         },
         {
           "category": "Kimawlna",
           "place": "London, Britain / Red Deer, Canada",
-          "title": "Arsenal makaih point 6 in khang a, Sweden in America tawh kimawl ding hi",
-          "text": "Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi. Liverpool in Aston Villa pen 5-2 in zo a, Manchester United in Sunderland pen 2-0 in zo hi. Ice hockey JVM ah Sweden in January 1 zingsang nai 2:30 Sweden hunin America tawh kimawl ding hi.",
+          "title": "JVM ah Sweden leh America 2-2 hi lai a, Arsenal makaih khang hi",
+          "text": "Ice hockey JVM ah Sweden leh America pen a nihna hun (second period) sungah 2-2 hi lai hi. America in second 33 sungah goal masa khum a, Karl Annborn in second 44 khit ciangin a kikhen sak a, Bosse Meijer in Sweden a makaih sak khit ciangin Ethan Wyttenbach in America a ding a kikhen sak kik hi. Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi.",
           "sources": [
-            {
-              "name": "Arsenal",
-              "url": "https://www.arsenal.com/news/highlights-fulham-1-2-arsenal-amhau2p8JSYI"
-            },
             {
               "name": "USA Today",
               "url": "https://www.usatoday.com/story/sports/hockey/juniors/2026/12/31/world-juniors-usa-sweden-tv-score-results-highlights--live/93420110007/"
+            },
+            {
+              "name": "Arsenal",
+              "url": "https://www.arsenal.com/news/highlights-fulham-1-2-arsenal-amhau2p8JSYI"
             }
           ]
         },
@@ -3799,6 +3815,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-01T02:16:36+01:00",
+  "updated": "2027-01-01T04:16:36+01:00",
   "url": "https://zominews.github.io/"
 }
