@@ -5,6 +5,22 @@
       "label": "1 January 2027",
       "items": [
         {
+          "category": "Asia",
+          "place": "Beijing, China / Washington, United States",
+          "title": "China in America mawtaw khamna a dawng kik ding ci hi",
+          "text": "China ukpite in Friday ni-in America in China mawtaw-te 2042 dong a zuak khamna thukham a sangna tungah a dawng kikna (countermeasures) a bawl ding uh ci-in Reuters in gen hi. China in hih thukham a nial mahmah a, a dawngna-te a gen khia ding uh hi ci uh hi; bang a bawl ding uh hiam cih kician lo lai hi. America thukham in Commerce Department in khamna a sawt zaw in a khang sak thei a, 2032 dong China truck lian leh bus-te zong kihel ding hi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
+            }
+          ]
+        },
+        {
           "category": "Europe",
           "place": "Kyiv, Ukraine / Moscow, Russia",
           "title": "Ukraine in kidona tawpna ah mi 3 si ci a, Russia in Ukraine mawhsak hi",
@@ -43,8 +59,8 @@
         {
           "category": "AI",
           "place": "California, United States / Leitung bup",
-          "title": "America gam li ah AI thukham thak kipan a, Gemini man khang hi",
-          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi.",
+          "title": "America gam li ah AI thukham thak kipan a, Anthropic in a thu etna bawl ding ci hi",
+          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi. Tuam in Anthropic in hapta khat sung a thu a kilangna nih khit a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. Google in Gemini code a gu thu a gen khia a, Mistral in zong venna thu a nei hi; AI company-te venna pen 2027 a thupi pen thu khat hi ta hi.",
           "sources": [
             {
               "name": "Kalkazu",
@@ -57,6 +73,10 @@
             {
               "name": "Digital Policy Alert",
               "url": "https://digitalpolicyalert.org/event/44220-artificial-intelligence-transparency-and-governance-sb-1159-chapter-863-of-the-statutes-of-2026-enters-into-force"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
             }
           ]
         },
@@ -108,7 +128,7 @@
           "category": "Europe",
           "place": "Stockholm / Sweden",
           "title": "Sweden ah UND kipan a, Kumthak zanin Malmö ah pasal khat man uh hi",
-          "text": "January 1, 2027 pan Sweden gamdang thu a etna ukna thak UND kipan a, tuni-in thukham thak 549 zong kipan hi. Kumthak zanin Malmö ah police-te tungah mei kuang (rocket) a kap hi ci-in pasal khat man uh a, Lund ah zong police mawtaw tungah rocket kap uh ahi zongin mi a liam om lo hi ci-in thuthangte in gen uh hi. Norrköping ah pasal khat a liam a, mi that sawmna hi ci-in police in et uh a, kua mah man lo lai uh hi. SMHI in Norrland tuipi kongpi ah vuk hilhna pia a, mun pawlkhat ah vuk centimeter 30 dong om thei hi.",
+          "text": "January 1, 2027 pan Sweden gamdang thu a etna ukna thak UND kipan a, tuni-in thukham thak 549 zong kipan hi. Kumthak zanin Malmö ah police-te tungah mei kuang (rocket) a kap hi ci-in pasal khat man uh a, Lund ah zong police mawtaw tungah rocket kap uh ahi zongin mi a liam om lo hi ci-in thuthangte in gen uh hi. Norrköping ah pasal khat a liam a, mi that sawmna hi ci-in police in et uh a, kua mah man lo lai uh hi. SMHI in Norrland tuipi kongpi ah vuk hilhna pia a, mun pawlkhat ah vuk centimeter 30 dong om thei hi. January 1 pan Sweden thukham lian (grundlag) sungah numei in naupang a paih theihna (aborträtt) kihel a, gam nih a nei mite Sweden mi hi na a lak kik theihna thukham zong kipan hi; ahi zongin mi kuamah a mi hi na a lak pah lo ding hi ci uh hi.",
           "sources": [
             {
               "name": "Sweden Herald",
@@ -122,33 +142,13 @@
         },
         {
           "category": "Asia",
-          "place": "Auckland, New Zealand / Sydney, Australia / Beijing, China",
-          "title": "Auckland leh Sydney in 2027 muak masa uh a, China sum khanna 4.6% kim hi ci hi",
-          "text": "Kiribati Kiritimati in 2027 a muak masa pen a, Auckland pen khuapi lian-te sungah a masa pen hi ci-in AP in gen hi. Sydney in ton 9 val mei kuang a zang in minute 12 sung Kumthak a muak uh hi. China makai Xi Jinping in 2026 kum sum khanna pen 4.6% kim hi ding hi ci a, AI sum zuakna leh gamdang sum thu in 2027 ah lauhuaina om thei hi ci-in Reuters in gen hi.",
-          "sources": [
-            {
-              "name": "AP via WVLT",
-              "url": "https://www.wvlt.tv:443/2026/12/31/south-pacific-islands-first-welcome-2027-fireworks-set-light-up-auckland-sydney/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/"
-            }
-          ]
-        },
-        {
-          "category": "America",
-          "place": "Washington, United States / Havana, Cuba",
-          "title": "Trump in China mawtaw America ah 2042 dong khamna min thuh hi",
-          "text": "America ukpi Donald Trump in China mawtaw-te America ah a zuak khamna thukham min thuh hi ci-in Reuters in gen hi. Hih khamna pen 2042 dong a tawm pen om ding a, 2032 dong China truck lian leh bus-te zong kihel ding hi. Tuam in Cuba a ukna a nial makai Manuel Cuesta Morúa pen inn ah a koih uh hi ci-in ama pawl in gen hi.",
+          "place": "Taipei, Taiwan / Beijing, China",
+          "title": "Taiwan makai in 'Taiwan pen Taiwan hi a, China pen China hi' ci hi",
+          "text": "Taiwan makai Lai Ching-te in Friday ni Kumthak thu a genna ah Trump a genna a dawng in 'Taiwan pen Taiwan hi a, China pen China hi' ci-in Reuters in gen hi. Lai in Taiwan chip bawlna pen kum 40 sung a nasepna a piang hi ci a, China in Taiwan a uk leh America ah TSMC sum a koih ding a sang lo ding hi ci hi. China makai Xi Jinping in a ma ni-in Taiwan thu a gen a, a nih kikapna a khang thei lai hi.",
           "sources": [
             {
               "name": "Reuters",
-              "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/americas/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says-2026-12-31/"
+              "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
             }
           ]
         },
@@ -171,8 +171,8 @@
         {
           "category": "Sum leh pai",
           "place": "Leitung bup",
-          "title": "Brent sathau man dollar 90 val pha a, dollar a khang pen kum hi",
-          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi.",
+          "title": "Brent sathau man dollar 90 val pha a, South Korea sum zuakna a sang pen hi",
+          "text": "Iran kahna thak a piang thei hi cih lungkhampihna hangin Brent sathau man pen barrel khat dollar 90.33 ah khang a, ni khat sung 7.1% kim khang hi ci-in thuthangte in gen uh hi. America dollar pen 2026 kumah 2015 khit a khang pen kum hi a, sum a zuak mite in Federal Reserve in 2027 a masa lang sungah sum man thum vei a khang sak ding um uh ahi zongin hih pen a umna bek hi. South Korea in December kha ah gamdang ah a zuakna pen a ma kum tawh a teh leh 103.3% khang in dollar billion 141.3 pha a, a sang pen hi ci-in Reuters in gen hi. AI a ding chip a zuakna pen 258.5% khang in dollar billion 74.45 pha hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -181,6 +181,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
             }
           ]
         },
@@ -203,12 +207,12 @@
         {
           "category": "Kimawlna",
           "place": "London, Britain / Red Deer, Canada",
-          "title": "JVM ah Sweden leh America 2-2 hi lai a, Arsenal makaih khang hi",
-          "text": "Ice hockey JVM ah Sweden leh America pen a nihna hun (second period) sungah 2-2 hi lai hi. America in second 33 sungah goal masa khum a, Karl Annborn in second 44 khit ciangin a kikhen sak a, Bosse Meijer in Sweden a makaih sak khit ciangin Ethan Wyttenbach in America a ding a kikhen sak kik hi. Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi.",
+          "title": "JVM ah America in Sweden 6-2 in zo a, Arsenal makaih khang hi",
+          "text": "Ice hockey JVM ah America in Sweden pen 6-2 in zo in Group A ah a masa pen hi. Sweden in a masa hun khit 2-1 in makaih ahi zongin America in goal nga a zom in khum a, Brooks Rogowski in goal nih khum hi. Sweden pen a thumna hi a, Saturday ni-in Czechia tawh kimawl ding a, America in Latvia tawh kimawl ding hi. Premier League ah Arsenal in Fulham pen 2-1 in zo in a makaihna point 6 in khang sak hi.",
           "sources": [
             {
-              "name": "USA Today",
-              "url": "https://www.usatoday.com/story/sports/hockey/juniors/2026/12/31/world-juniors-usa-sweden-tv-score-results-highlights--live/93420110007/"
+              "name": "Sportsnet",
+              "url": "https://www.sportsnet.ca/world-juniors/article/world-juniors-roundup-u-s-beats-sweden-as-quarterfinal-matchups-are-set/"
             },
             {
               "name": "Arsenal",
@@ -217,14 +221,14 @@
           ]
         },
         {
-          "category": "Asia",
-          "place": "Beirut, Lebanon",
-          "title": "Lebanon ah UN galkapte kum 48 khit a tawp a, a ciah ding kipan uh hi",
-          "text": "Lebanon leitaw-lam ah kum 48 sung a om UN galkap pawl UNIFIL pen December 31 ni-in a tawp ta hi ci-in UN in gen hi. Galkap 7,500 kim pen kum khat sung a tawmtawm in a ciah ding uh a, a zomah kua in a la ding hiam cih kician lo lai hi. UN Security Council in March 31, 2027 ma-in a zom huhna thu a thukhen ding hi ci uh hi.",
+          "category": "Europe",
+          "place": "Berlin, Germany",
+          "title": "Berlin Kumthak zanin mi 200 val man uh hi",
+          "text": "Berlin ah Kumthak zan a tung ma-in police-te in mi 200 val man uh hi ci-in thuthangte in gen uh hi. Pawlkhat pen mei kuang (fireworks) tawh mite leh huhna nasep mite a kahna hangin man uh a, police 4,000 kim leh mei a phel mite 1,500 val nasep uh hi. Kumthak a kipat khit minute 30 sungah mei huhna a ngenna 160 val om a, Brandenburg Gate kiangah mi 20,000 kim in Kumthak a muak uh hi.",
           "sources": [
             {
-              "name": "EIB News",
-              "url": "https://www.eibnews.com/2027/01/unifil-mandate-ends-after-48-years.html"
+              "name": "The Berlin Spectator",
+              "url": "https://berlinspectator.com/2027/01/01/berlin-welcomes-2027-with-parties-fires-and-arrests/"
             }
           ]
         }
@@ -3815,6 +3819,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-01T04:16:36+01:00",
+  "updated": "2027-01-01T06:16:36+01:00",
   "url": "https://zominews.github.io/"
 }
