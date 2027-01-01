@@ -104,7 +104,7 @@
           "category": "AI",
           "place": "California, United States / Leitung bup",
           "title": "America gam li ah AI thukham thak kipan a, Anthropic in a thu etna bawl ding ci hi",
-          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi. Tuam in Anthropic in hapta khat sung a thu a kilangna nih khit a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. Google in Gemini code a gu thu a gen khia a, Mistral in zong venna thu a nei hi; AI company-te venna pen 2027 a thupi pen thu khat hi ta hi. January 1 thuthang ah Anthropic Claude Desktop a thu etna 'Umber Finch' hangin thukhenna munah mawhsakna nih om hi ci uh a, OpenAI in zong a code a khakna pen a khialhna (bug) hi ci-in sang hi. Hih-te hangin AI company-te in mipi a thu venna a kician in a gen khia ding uh a kisam hi. Tuam in xAI Grok 5 pen a teel mite bek a zang theihna (closed beta) ah om a, API man pen token million khat ah dollar 1 hi ci-in AI thuthangte in gen uh hi. OpenAI in tts-1 a zatna-te January 6 ni-in a tawp sak ding a, GPT-4o leh GPT-4.1 a zatna-te January 14 ni-in a tawp sak ding hi ci uh hi; API a zang mite in a zom ding a gel khol ding uh kisam hi.",
+          "text": "January 1, 2027 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan hi. New York leh Illinois ah AI model lian a bawl company-te in lauhuaina a piang leh a gen khia ding uh a, Colorado ah nasep, inn, sum leh cidamna thu ah AI in a thukhenna a huh leh mite hilh ding uh hi. California ah website lian-te in AI a bawl lim leh video a kilang sak ding uh a, naupang kimawlna sungah AI lawm (companion chatbot) a koih kham uh hi. Google Gemini 3.8 Flash leh 3.6 Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi. Tuam in Anthropic in hapta khat sung a thu a kilangna nih khit a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. Google in Gemini code a gu thu a gen khia a, Mistral in zong venna thu a nei hi; AI company-te venna pen 2027 a thupi pen thu khat hi ta hi. January 1 thuthang ah Anthropic Claude Desktop a thu etna 'Umber Finch' hangin thukhenna munah mawhsakna nih om hi ci uh a, OpenAI in zong a code a khakna pen a khialhna (bug) hi ci-in sang hi. Hih-te hangin AI company-te in mipi a thu venna a kician in a gen khia ding uh a kisam hi. Tuam in xAI Grok 5 pen a teel mite bek a zang theihna (closed beta) ah om a, API man pen token million khat ah dollar 1 hi ci-in AI thuthangte in gen uh hi. OpenAI in tts-1 a zatna-te January 6 ni-in a tawp sak ding a, GPT-4o leh GPT-4.1 a zatna-te January 14 ni-in a tawp sak ding hi ci uh hi; API a zang mite in a zom ding a gel khol ding uh kisam hi. Anthropic in zong Claude Opus 4.5 a zatna pen January 22 ni-in a tawp sak ding hi ci-in AI thuthangte in gen uh hi.",
           "sources": [
             {
               "name": "Kalkazu",
@@ -129,6 +129,10 @@
             {
               "name": "Sift",
               "url": "https://sift.yasint.dev/2027-01-01.html"
+            },
+            {
+              "name": "TrendyFlash",
+              "url": "https://trendyflash.com/news/gemini-3-8-flash-pricing-doubles-jan-2027-openai-gpt-4o-tts-anthropic-opus-4-5-shutdowns"
             }
           ]
         },
@@ -192,11 +196,15 @@
           "category": "Asia",
           "place": "Taipei, Taiwan / Beijing, China",
           "title": "Taiwan makai in 'Taiwan pen Taiwan hi a, China pen China hi' ci hi",
-          "text": "Taiwan makai Lai Ching-te in Friday ni Kumthak thu a genna ah Trump a genna a dawng in 'Taiwan pen Taiwan hi a, China pen China hi' ci-in Reuters in gen hi. Lai in Taiwan chip bawlna pen kum 40 sung a nasepna a piang hi ci a, China in Taiwan a uk leh America ah TSMC sum a koih ding a sang lo ding hi ci hi. China makai Xi Jinping in a ma ni-in Taiwan thu a gen a, a nih kikapna a khang thei lai hi.",
+          "text": "Taiwan makai Lai Ching-te in Friday ni Kumthak thu a genna ah Trump a genna a dawng in 'Taiwan pen Taiwan hi a, China pen China hi' ci-in Reuters in gen hi. Lai in Taiwan chip bawlna pen kum 40 sung a nasepna a piang hi ci a, China in Taiwan a uk leh America ah TSMC sum a koih ding a sang lo ding hi ci hi. China makai Xi Jinping in a ma ni-in Taiwan thu a gen a, a nih kikapna a khang thei lai hi. Friday ni-in European Union (EU) in Taiwan Tuipi lampi ah a omna a khekna pen a khat bek in a bawl ding a sang lo hi ci-in EU gamdang thu genpi Christian Wigand in gen hi ci-in Reuters in gen hi. EU in One China thukham a zui a, a thahatna tawh a khekna a sang lo hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/eu-opposes-any-unilateral-change-across-taiwan-strait-spokesperson-says-2027-01-01/"
             }
           ]
         },
@@ -204,7 +212,7 @@
           "category": "Khuahun",
           "place": "Central Sulawesi, Indonesia / Kashmir, India / California, United States",
           "title": "Indonesia tui phumna ah mi 4 si, mi 14 kimu lo a, Kashmir vuk kiatna ah mi tampi si hi",
-          "text": "Indonesia Central Sulawesi Parigi Moutong gamah Thursday ni guah lian a kiatna hangin tui phum in khua-te a tuum a, mi 4 si a, mi 14 kimu lo lai hi ci-in ukpite genna a zui in Reuters in gen hi. Lei, inn leh lo-te sia a, a honkhia mite in a kimu lo mite a zong lai uh hi. India Kashmir GG Sheikh khua ah vuk lian a kiatna hangin mi 60 kim si thei hi ci-in ukpite in gen uh a, a honkhia mite in a zong lai uh hi. Turkey Erzurum gamah zinna bus a kiatna hangin mi 23 si a, mi 25 liam hi. California ah huihpi leh guah lian a ding hilhna hangin Rose Parade pen a masa pen in Kumthak ni pan Saturday ah a hun khin sak uh hi ci-in Reuters in gen hi.",
+          "text": "Indonesia Central Sulawesi Parigi Moutong gamah Thursday ni guah lian a kiatna hangin tui phum in khua-te a tuum a, mi 4 si a, mi 14 kimu lo lai hi ci-in ukpite genna a zui in Reuters in gen hi. Lei, inn leh lo-te sia a, a honkhia mite in a kimu lo mite a zong lai uh hi. India Kashmir GG Sheikh khua ah vuk lian a kiatna hangin mi 60 kim si thei hi ci-in ukpite in gen uh a, a honkhia mite in a zong lai uh hi. Turkey Erzurum gamah zinna bus a kiatna hangin mi 23 si a, mi 25 liam hi. California ah huihpi leh guah lian a ding hilhna hangin Rose Parade pen a masa pen in Kumthak ni pan Saturday ah a hun khin sak uh hi ci-in Reuters in gen hi. Friday ni-in Kashmir GG Sheikh khua vuk kiatna ah mi 65 a tawm pen si ta hi ci-in Reuters in gen a, a honkhia mite in a si mi 41 a mu khin uh a, mi 13 vuk nuai ah a om lai hi ci-in um uh hi. India Air Force in Friday zingsang Gurez gam pan mi 81 vanleng tawh a honkhia a, a liam mi 7, naupang khat a kihel, Srinagar ah a puak uh hi; vuk thuk leh khuahun votna hangin honkhia nasep haksa hi ci uh hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -217,6 +225,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/us/rose-parade-california-moved-saturday-due-storm-forecast-postponed-first-time-2026-12-31/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
             }
           ]
         },
@@ -246,9 +258,9 @@
         },
         {
           "category": "Cidamna",
-          "place": "Ituri / North Kivu, Congo / Bangladesh",
+          "place": "Ituri / North Kivu, Congo / Bangladesh / London, Britain",
           "title": "Congo Ebola ah mi 14,000 val ngah a, mi 7,184 si ta hi",
-          "text": "Congo gamah Bundibugyo Ebola natna pen mi 14,000 val in ngah a, mi 7,184 si ta hi ci-in Congo cidamna ukna leh UN in gen uh hi. A ngah mite a lang kim a si uh a, a tam zaw pen nisuahna-lam Ituri leh North Kivu gamah om uh hi. Gam li ah ni 42 sung a ngah thak om lo ta ahi zongin WHO in kidona a omna munah natna khawl sakna haksa hi ci hi. Tuam in Bangladesh measles ah a si mi 1,505 pha hi ci-in cidamna ukna in gen hi. WHO in Bundibugyo Ebola a ding vaccine Ervebo a man taktak hiam cih a kician sakna a tawm lai hi ci a, vaccine thak thum a etna-te a zom lai a, 2027 a masa langah a masa pen a piangna a mu thei ding uh hi ci-in UN in gen hi.",
+          "text": "Congo gamah Bundibugyo Ebola natna pen mi 14,000 val in ngah a, mi 7,184 si ta hi ci-in Congo cidamna ukna leh UN in gen uh hi. A ngah mite a lang kim a si uh a, a tam zaw pen nisuahna-lam Ituri leh North Kivu gamah om uh hi. Gam li ah ni 42 sung a ngah thak om lo ta ahi zongin WHO in kidona a omna munah natna khawl sakna haksa hi ci hi. Tuam in Bangladesh measles ah a si mi 1,505 pha hi ci-in cidamna ukna in gen hi. WHO in Bundibugyo Ebola a ding vaccine Ervebo a man taktak hiam cih a kician sakna a tawm lai hi ci a, vaccine thak thum a etna-te a zom lai a, 2027 a masa langah a masa pen a piangna a mu thei ding uh hi ci-in UN in gen hi. Tuam in Britain ah January 1, 2009 khit a piang mite tungah zukham (tobacco) a zuak khamna thukham Friday ni-in kipan a, Europe ah a masa pen hi ci-in Reuters in gen hi. Kum khat ciangin a zuak theihna kum a khang ding a, England ah a palsat dawr-te pound 200 pan 2,500 dong thukhenna a ngah thei uh hi.",
           "sources": [
             {
               "name": "MapMyTimes via UN News",
@@ -261,6 +273,10 @@
             {
               "name": "UN India / WHO",
               "url": "https://india.un.org/en/328246-12-reasons-be-optimistic-about-global-health-2027"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
             }
           ]
         },
@@ -3871,6 +3887,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-01T10:16:36+01:00",
+  "updated": "2027-01-01T12:17:06+01:00",
   "url": "https://zominews.github.io/"
 }
