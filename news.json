@@ -6,9 +6,9 @@
       "items": [
         {
           "category": "Asia",
-          "place": "Tehran / Mashhad, Iran / Jerusalem, Israel / Baghdad, Iraq",
-          "title": "Israel in Iran kahna sawt ding ci a, Iraq ah zong kahna om hi",
-          "text": "Saturday ni-in Israel ukpi Gadi Eisenkot in Iran tungah kahna pen hun sawt ding a, Iran in nuclear galhiam a bawlna a khang sakna hangin a kipan uh hi ci-in Reuters in gen hi; Iran in nuclear galhiam a bawl sawm lo hi ci-in nial hi. Friday zanin America leh Israel in Iran tungah kahna lian a bawl kik uh a, Tehran leh Mashhad a kihel khua tampi ah puakkhapna ging kiza hi ci-in AP thuthang mite in gen uh hi. Iran in Israel lamah missile a kap kik a, Jerusalem ah venna ging (siren) kiza hi. Iran makai lian Mojtaba Khamenei a omna leh a cidamna kician lo lai hi ci-in Reuters in gen a, a si mi zah zong kician lo lai hi. Tuam in Iraq Popular Mobilisation Forces in Saturday ni-in a mun li, Baghdad Green Zone a kihel, kahna a ngah uh a, mi si leh liam om hi ci uh ahi zongin kua in a kap hiam cih a gen lo uh hi; kician lo lai hi ci-in Reuters in gen hi.",
+          "place": "Tehran / Mashhad, Iran / Jerusalem, Israel / Baghdad, Iraq / Al Kharj, Saudi Arabia",
+          "title": "Israel in Iran kahna sawt ding ci a, Saudi in Iran missile nga a kapkhia hi",
+          "text": "Saturday ni-in Israel ukpi Gadi Eisenkot in Iran tungah kahna pen hun sawt ding a, Iran in nuclear galhiam a bawlna a khang sakna hangin a kipan uh hi ci-in Reuters in gen hi; Iran in nuclear galhiam a bawl sawm lo hi ci-in nial hi. Friday zanin America leh Israel in Iran tungah kahna lian a bawl kik uh a, Tehran leh Mashhad a kihel khua tampi ah puakkhapna ging kiza hi ci-in AP thuthang mite in gen uh hi. Iran in Israel lamah missile a kap kik a, Jerusalem ah venna ging (siren) kiza hi. Iran makai lian Mojtaba Khamenei a omna leh a cidamna kician lo lai hi ci-in Reuters in gen a, a si mi zah zong kician lo lai hi. Tuam in Iraq Popular Mobilisation Forces in Saturday ni-in a mun li, Baghdad Green Zone a kihel, kahna a ngah uh a, mi si leh liam om hi ci uh ahi zongin kua in a kap hiam cih a gen lo uh hi; kician lo lai hi ci-in Reuters in gen hi. Saturday ni-in Saudi Arabia venna ukna in Iran pan Riyadh leitaw-lam Al Kharj lam a pai ballistic missile nga a kapkhia uh a, a hun leh a mun a kilawm ciangin a dawng kik thei uh hi ci-in Reuters in gen hi; Al Kharj ah America galkap omna mun om hi. Tuam in Trump in Iran in fentanyl zatui galhiam a bawl sawm hi ci-in a gen a, America thuthang etna a thei mite in hih nasep pen February kahna khit a kipan hi ci-in Reuters kiangah gen uh hi; a man taktak hiam cih a tuam in kician sakna om lo a, kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -21,6 +21,14 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/live/iran-war-live-us-israel-launch-new-wave-major-air-attacks-tehran-2027-01-02/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-2027-01-02/"
             }
           ]
         },
@@ -108,7 +116,7 @@
           "category": "Asia",
           "place": "Dhaka, Bangladesh",
           "title": "Bangladesh ah mi 6 a tawm pen si hi ci uh hi",
-          "text": "Saturday ni-in Bangladesh ah galkap a makaih venna mite in gamdang ah a om ukpi masa Sheikh Hasina a huh mite tungah a kapna hangin mi 6 a tawm pen si a, mi tampi liam hi ci-in khua thuthangte genna a zui in Reuters in gen hi. A si zah taktak leh a pianna a tuam in kician sakna om lo lai a, kician lo lai hi.",
+          "text": "Saturday ni-in Bangladesh ah galkap a makaih venna mite in gamdang ah a om ukpi masa Sheikh Hasina a huh mite tungah a kapna hangin mi 6 a tawm pen si a, mi tampi liam hi ci-in khua thuthangte genna a zui in Reuters in gen hi. A si zah taktak leh a pianna a tuam in kician sakna om lo lai a, kician lo lai hi. Friday ni-in gamdang ah a om ukpi masa Sheikh Hasina a huh Awami League mite a kikhopna ah venna mite in a kap uh hi ci-in khua thuthangte genna a zui in Reuters in gen hi. Hih ma-in lungphona ah mi 17 a tawm pen si khin a, Hasina a pianna Gopalganj ah a hun om lo in inn ah a om ding thukham (curfew) a koih uh hi ci uh hi; a zah-te a tuam in kician sakna om lo a, kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -118,9 +126,9 @@
         },
         {
           "category": "AI",
-          "place": "California, United States / Leitung bup",
-          "title": "AI company-te thu venna thu om a, America gam li ah AI thukham thak kipan hi",
-          "text": "January 2 thuthang ah Anthropic in June 2024 pan December 2026 dong Claude chat, project leh artifact min-te leh mun thu pawlkhat pen a khialhna tawh Sift kiangah a khak hi ci-in sang a, a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. OpenAI in zong Codex Desktop in analytics a khak khit nungah zong code a kilangna (Git diff) a khak hi cih a mu khit a khawl sak hi ci-in AI thuthangte in gen uh hi; a thu a mang taktak hiam cih kician lo lai hi. January 1 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan a, New York ah AI company lian guk in a lauhuai thu a piang leh nai 72 sungah ukpite kiang a gen ding uh hi. Google Gemini Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi.",
+          "place": "Beijing, China / California, United States / Leitung bup",
+          "title": "China in AI thukham gelna khah khia a, America gam li ah AI thukham thak kipan hi",
+          "text": "January 2 thuthang ah Anthropic in June 2024 pan December 2026 dong Claude chat, project leh artifact min-te leh mun thu pawlkhat pen a khialhna tawh Sift kiangah a khak hi ci-in sang a, a thu lakna leh a huh company-te a et kik ding uh ci-in Reuters in gen hi. OpenAI in zong Codex Desktop in analytics a khak khit nungah zong code a kilangna (Git diff) a khak hi cih a mu khit a khawl sak hi ci-in AI thuthangte in gen uh hi; a thu a mang taktak hiam cih kician lo lai hi. January 1 pan America gam li — New York, Illinois, Colorado leh California — ah AI thukham thak kipan a, New York ah AI company lian guk in a lauhuai thu a piang leh nai 72 sungah ukpite kiang a gen ding uh hi. Google Gemini Flash API man zong January 1 pan a nih in khang hi ci-in AI thuthangte in gen uh hi. Tuam in December 31 ni-in China ukpite in AI thukham thak gelna (article 81) mipi et ding in a khah khia uh a, January 29 dong thu a pia thei uh hi. AI pen mihing ukna nuai ah a om tawntung ding a, a lauhuai pen thu ah ukpite in AI a khawl sak thei ding uh hi ci-in AP genna a zui in thuthangte in gen uh hi. Hih pen thukham a piang khin lo lai a, gelna bek hi, kician lo lai hi.",
           "sources": [
             {
               "name": "Reuters",
@@ -133,6 +141,10 @@
             {
               "name": "Mapivo Digital",
               "url": "https://www.mapivodigital.com/2027/01/ai-update-2-january-2027-claude-chat.html"
+            },
+            {
+              "name": "AP via Broadband Breakfast",
+              "url": "https://broadbandbreakfast.com/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/"
             }
           ]
         },
@@ -155,8 +167,8 @@
         {
           "category": "Europe",
           "place": "Vänersborg / Stockholm, Sweden",
-          "title": "Sweden Vänersborg ah mi si mu uh a, pasal khat man uh hi",
-          "text": "Kumthak ni-in Vänersborg ah inn khat ah mi si khat mu uh a, kum 65 kiim pasal khat mi that hi ci-in a muatna tawh man uh hi ci-in thuthangte in gen uh hi. A pianna a kician in kician sakna om lo lai a, kician lo lai hi. January 1 pan Sweden ah pension sum a khang a, mi tampi in kha khat ah kronor 110 pan 670 dong a ngah beh ding uh hi ci-in Pensionsmyndigheten genna a zui in thuthangte in gen uh hi.",
+          "title": "Sweden ah varg licensjakt kipan a, Vänersborg ah mi si mu uh hi",
+          "text": "Kumthak ni-in Vänersborg ah inn khat ah mi si khat mu uh a, kum 65 kiim pasal khat mi that hi ci-in a muatna tawh man uh hi ci-in thuthangte in gen uh hi. A pianna a kician in kician sakna om lo lai a, kician lo lai hi. January 1 pan Sweden ah pension sum a khang a, mi tampi in kha khat ah kronor 110 pan 670 dong a ngah beh ding uh hi ci-in Pensionsmyndigheten genna a zui in thuthangte in gen uh hi. Tuni Saturday ni-in Sweden ah varg licensjakt kipan a, gam bup ah varg 72 dong a that thei ding uh hi ci-in länsstyrelse-te thukhenna a zui in thuthangte in gen uh hi; hih pen a that khin zah hi lo hi.",
           "sources": [
             {
               "name": "Notisen",
@@ -165,6 +177,10 @@
             {
               "name": "Newsberg",
               "url": "https://newsberg.net/en/article/Sweden-raises-pensions-and-changes-how-it-calculates-housing-allowance"
+            },
+            {
+              "name": "Länsstyrelsen Örebro",
+              "url": "http://www.lansstyrelsen.se/orebro/om-oss/nyheter-och-press/nyheter---orebro/2027-01-02-licensjakten-efter-varg-startar.html"
             }
           ]
         },
@@ -188,7 +204,7 @@
           "category": "Sum leh pai",
           "place": "Leitung bup / Saudi Arabia",
           "title": "Iran kahna ni tampi om ding ci uh a, Brent sathau man dollar 90 val ah om hi",
-          "text": "America ukpi khat in Iran tungah kahna pen nai tawm sung bek hi lo in ni tampi sung om ding hi ci-in Fox News genna a zui in thuthangte in gen uh hi. Brent sathau man pen kahna a kipat ma Thursday ni-in barrel khat ah dollar 90.33 in khak a, 7.1% khang hi. Hormuz Tuipi lampi ah long-te a pai theihna leh sathau mun-te a siatna om leh sathau man a khang beh thei a, ahi zongin sathau mun a siatna a kician in kician sakna om lo lai a, kician lo lai hi. Tuam in Saudi Arabia in 2027 kumah dollar billion 67 kiim a leitawi ding gelna a sang hi ci-in Reuters in gen hi.",
+          "text": "America ukpi khat in Iran tungah kahna pen nai tawm sung bek hi lo in ni tampi sung om ding hi ci-in Fox News genna a zui in thuthangte in gen uh hi. Brent sathau man pen kahna a kipat ma Thursday ni-in barrel khat ah dollar 90.33 in khak a, 7.1% khang hi. Hormuz Tuipi lampi ah long-te a pai theihna leh sathau mun-te a siatna om leh sathau man a khang beh thei a, ahi zongin sathau mun a siatna a kician in kician sakna om lo lai a, kician lo lai hi. Tuam in Saudi Arabia in 2027 kumah dollar billion 67 kiim a leitawi ding gelna a sang hi ci-in Reuters in gen hi. Haptal sung a khakna munah America WTI sathau man 8% kim khang hi ci-in Reuters in gen hi; Monday ni sum mun a hong ciangin a khang zah a kician ding hi, kician lo lai hi.",
           "sources": [
             {
               "name": "Gold Dollar Daily",
@@ -197,6 +213,10 @@
             {
               "name": "Reuters",
               "url": "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
             }
           ]
         },
@@ -4015,6 +4035,6 @@
   ],
   "language": "Tedim pau (Zomi)",
   "site": "Zomi News",
-  "updated": "2027-01-02T04:17:56+01:00",
+  "updated": "2027-01-02T06:18:02+01:00",
   "url": "https://zominews.github.io/"
 }
